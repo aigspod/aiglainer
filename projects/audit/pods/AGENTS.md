@@ -42,3 +42,10 @@ Built Nov 26, 2026: `episode/out/podcast/Audit_pod.mp3`, 19:36, 104 lines, 0 fla
 final build found three errors (our leave-one-out explanation, "the storm's picture fades" in Fig. 3, the Patricia
 gap heard as closed by the dials) and eleven risky simplifications; all fixed, and carried into the topic notes and
 the videos. Nobody has listened to the full episode yet.
+
+## Published
+
+Nov 26, 2026 as feed episode 31, "Can you audit an AI weather model by turning its dials?" (archive.org item
+`audit-pod`, uploaded from the aigroup account, verified 200 / audio/mpeg / 28,235,311 bytes; `aigspod.github.io`
+commit 838f6c1 with art `images/ep031.png` and `images/thumbs/ep031.jpg`; kept off /mull/ via `NOT_ON_DESK`, checked
+locally). The owner approved publishing ("it's an extra; cover is ok ... upload to archive.org and then feed.xml").
