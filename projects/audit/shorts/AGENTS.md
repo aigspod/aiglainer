@@ -22,3 +22,10 @@ Related video. Nobody has listened to them yet.
 
 "wrecks two" → "Rex too" (now "makes two of them much worse"); "two and a half" in a short line fails against
 "2.5" (write 2.5). Storm names use the episode's respellings (`Hy-shen`, `Hy-yahn`).
+
+## Published (Nov 26, 2026, The AIGS Pod, public)
+
+youtube.com/shorts/<id>: `mesh` pSlwLXZXeoI (Related video: The Mesh Shows Through), `hindsight` FkTVGf6sgKQ,
+`blurry` iO9sbrN8ldc, `whisper` AiM8evXiIlE, `dose` QpsGPcogQ4I (Related video: Dials Inside a Weather Machine). Each
+has its description (first line "▶ The full story" links the long video), captions.srt as English subtitles, not for
+kids, paid promotion No, altered content No. The owner asked to upload them straight and watch on YouTube.
