@@ -1,0 +1,71 @@
+[
+ {
+  "scene": "DoseScatter",
+  "i": 0,
+  "v": 0.3,
+  "text": "Can a storm tell you how hard to push it, before you know the answer?",
+  "say": "Can a storm tell you how hard to push it, before you know the answer?",
+  "file": "cache/7216b86cafa447fe.wav",
+  "dur": 4.775,
+  "heard": "Can a storm tell you how hard to push it before you know the answer?",
+  "wer": 0.0
+ },
+ {
+  "scene": "DoseScatter",
+  "i": 1,
+  "v": 5.0,
+  "text": "A dial on a convection feature inside GraphCast deepens forecast hurricanes. But the right setting changes from storm to storm, and the wrong one is costly.",
+  "say": "A dial on a convection feature inside GraphCast deepens forecast hurricanes. But the right setting changes from storm to storm, and the wrong one is costly.",
+  "file": "cache/f0aac401a87a8380.wav",
+  "paced": true,
+  "dur": 11.495,
+  "heard": "A dial on a convection feature inside GraphCast deepens forecast hurricanes, but the right setting changes from storm to storm and the wrong one is costly.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DoseScatter",
+  "i": 2,
+  "v": 12.0,
+  "text": "In our reading of the paper's own figure, there's a hint. The two storms where removing that feature took away the most deepening, Haishen and Haiyan, are the two that blew up under a strong push.",
+  "say": "In our reading of the paper's own figure, there's a hint. The two storms where removing that feature took away the most deepening, Hy-shen and Hy-yahn, are the two that blew up under a strong push.",
+  "file": "cache/f731955f0e258902.wav",
+  "paced": true,
+  "dur": 13.269,
+  "heard": "In our reading of the paper's own figure, there's a hint. The two storms where removing that feature took away the most deepening, Haixin and Haian, are the two that blew up under a strong push.",
+  "wer": 0.056
+ },
+ {
+  "scene": "DoseScatter",
+  "i": 3,
+  "v": 21.0,
+  "text": "And removal can be measured at forecast time.",
+  "say": "And removal can be measured at forecast time.",
+  "file": "cache/b89713a74d02dd92.wav",
+  "dur": 3.7,
+  "heard": "and removal can be measured at forecast time.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DoseScatter",
+  "i": 4,
+  "v": 24.0,
+  "text": "A simpler reading fits too. Haiyan was already nearly right, so any push went too far. Seven storms is a hint, not a result.",
+  "say": "A simpler reading fits too. Hy-yahn was already nearly right, so any push went too far. Seven storms is a hint, not a result.",
+  "file": "cache/965fcfde2eb2ca3f.wav",
+  "paced": true,
+  "dur": 10.158,
+  "heard": "A simpler reading fits too. Haiyan was already nearly right, so any push went too far. Seven storms is a hint, not a result.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DoseScatter",
+  "i": 5,
+  "v": 31.0,
+  "text": "The full story is in the ten-minute video.",
+  "say": "The full story is in the ten-minute video.",
+  "file": "cache/6c4cf7f24198bcd4.wav",
+  "dur": 3.5,
+  "heard": "The full story is in the 10-minute video.",
+  "wer": 0.0
+ }
+]

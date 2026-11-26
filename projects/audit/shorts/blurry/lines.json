@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "BlurryKey",
+  "i": 0,
+  "v": 0.3,
+  "text": "Hurricane Patricia, 2015. Its central pressure fell to 872 hectopascals, the lowest on record in the Western Hemisphere.",
+  "say": "Hurricane Patricia, 2015. Its central pressure fell to 872 hectopascals, the lowest on record in the Western Hemisphere.",
+  "file": "cache/71c34b3f897c056d.wav",
+  "paced": true,
+  "dur": 10.86,
+  "heard": "Hurricane Patricia, 2015. Its central pressure fell to 872 hectopascals, the lowest on record in the Western Hemisphere.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BlurryKey",
+  "i": 1,
+  "v": 8.0,
+  "text": "Now find Patricia in the record of past weather that AI forecasters learn from. Reading the paper's chart, its lowest is about 988.",
+  "say": "Now find Patricia in the record of past weather that AI forecasters learn from. Reading the paper's chart, its lowest is about 988.",
+  "file": "cache/437d7a0cfe627b30.wav",
+  "paced": true,
+  "dur": 10.88,
+  "heard": "Now find Patricia in the record of past, weather that AI forecasters learned from. Reading the paper's chart, its lowest is about 988.",
+  "wer": 0.038
+ },
+ {
+  "scene": "BlurryKey",
+  "i": 2,
+  "v": 15.0,
+  "text": "And GraphCast, an AI forecaster trained on that record, predicted about 1,002.",
+  "say": "And GraphCast, an AI forecaster trained on that record, predicted about 1,002.",
+  "file": "cache/d29a0fe42bc8dd88.wav",
+  "dur": 7.15,
+  "heard": "In GraphCast, an AI forecaster trained on that record, predicted about 1,002.",
+  "wer": 0.077
+ },
+ {
+  "scene": "BlurryKey",
+  "i": 3,
+  "v": 20.0,
+  "text": "A new paper turns dials inside GraphCast to deepen storms like this one. Every score is measured against the record, the middle number.",
+  "say": "A new paper turns dials inside GraphCast to deepen storms like this one. Every score is measured against the record, the middle number.",
+  "file": "cache/afd5bfbf8942bc82.wav",
+  "paced": true,
+  "dur": 9.998,
+  "heard": "A new paper turns dials inside GraphCast to deepen storms like this one. Every score is measured against the record, the middle number.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BlurryKey",
+  "i": 4,
+  "v": 26.0,
+  "text": "So the dials work on a gap of about fourteen. The gap between the record and the real storm is more than a hundred.",
+  "say": "So the dials work on a gap of about fourteen. The gap between the record and the real storm is more than a hundred.",
+  "file": "cache/7bceb80a04e4c368.wav",
+  "paced": true,
+  "dur": 8.206,
+  "heard": "So the dials work on a gap of about 14. The gap between the record and the real storm is more than 100.",
+  "wer": 0.042
+ },
+ {
+  "scene": "BlurryKey",
+  "i": 5,
+  "v": 33.0,
+  "text": "If the answer key is blurry, what should we score these models against?",
+  "say": "If the answer key is blurry, what should we score these models against?",
+  "file": "cache/fa7a4305e25178e6.wav",
+  "dur": 5.1,
+  "heard": "If the answer key is blurry, what should we score these models against?",
+  "wer": 0.0
+ }
+]

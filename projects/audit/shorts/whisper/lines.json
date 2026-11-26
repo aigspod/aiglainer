@@ -1,0 +1,79 @@
+[
+ {
+  "scene": "WhisperRemoval",
+  "i": 0,
+  "v": 0.3,
+  "text": "How do you show that a feature inside an AI model really matters? You compare it with features that shouldn't.",
+  "say": "How do you show that a feature inside an AI model really matters? You compare it with features that shouldn't.",
+  "file": "cache/b9a4fc3394adb2ff.wav",
+  "dur": 7.125,
+  "heard": "How do you show that a feature inside an AI model really matters? You compare it with features that shouldn't.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WhisperRemoval",
+  "i": 1,
+  "v": 6.5,
+  "text": "Inside GraphCast, removing the storm excess of a convection feature made forecast storms deepen less, by a median of 2.5 hectopascals.",
+  "say": "Inside GraphCast, removing the storm excess of a convection feature made forecast storms deepen less, by a median of 2.5 hectopascals.",
+  "file": "cache/a45dd5bb2ad4e4cf.wav",
+  "dur": 10.875,
+  "heard": "Inside GraphCast, removing the storm excess of a convection feature made forecast storms deepen less, by a median of 2.5 hectopascals.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WhisperRemoval",
+  "i": 2,
+  "v": 13.0,
+  "text": "Comparison features, matched on how often they fire across the globe, did almost nothing. Typically under a tenth.",
+  "say": "Comparison features, matched on how often they fire across the globe, did almost nothing. Typically under a tenth.",
+  "file": "cache/272101f85a352f10.wav",
+  "dur": 7.975,
+  "heard": "Comparison features, matched on how often they fire across the globe, did almost nothing, typically under a tenth.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WhisperExcess",
+  "i": 0,
+  "v": 0.3,
+  "text": "But inside the storm, those comparison features fired at about two percent of the convection feature's strength.",
+  "say": "But inside the storm, those comparison features fired at about two percent of the convection feature's strength.",
+  "file": "cache/7e6a1fe02a1baed2.wav",
+  "dur": 7.15,
+  "heard": "But inside the storm, those comparison features fired at about 2% of the convection feature's strength.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WhisperExcess",
+  "i": 1,
+  "v": 6.0,
+  "text": "And the dial multiplies the excess above normal.",
+  "say": "And the dial multiplies the excess above normal.",
+  "file": "cache/dd8da3a7951be1bd.wav",
+  "dur": 3.85,
+  "heard": "and the dial multiplies the excess above normal.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WhisperExcess",
+  "i": 2,
+  "v": 10.0,
+  "text": "Multiply a whisper, and you still get a whisper.",
+  "say": "Multiply a whisper, and you still get a whisper.",
+  "file": "cache/8720a0c241a580d4.wav",
+  "dur": 3.625,
+  "heard": "Multiply a whisper and you still get a whisper.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WhisperExcess",
+  "i": 3,
+  "v": 14.0,
+  "text": "A fair control would be just as active in the storm. The full story is in the ten-minute video.",
+  "say": "A fair control would be just as active in the storm. The full story is in the ten-minute video.",
+  "file": "cache/844edfb850f45d9f.wav",
+  "dur": 6.725,
+  "heard": "A fair control would be just as active in the storm. The full story is in the 10-minute video.",
+  "wer": 0.0
+ }
+]

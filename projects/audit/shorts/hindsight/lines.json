@@ -1,0 +1,90 @@
+[
+ {
+  "scene": "HindDose",
+  "i": 0,
+  "v": 0.3,
+  "text": "A dial inside an AI weather model cut hurricane errors by half. Fifty-one percent. Here's the catch.",
+  "say": "A dial inside an AI weather model cut hurricane errors by half. Fifty-one percent. Here's the catch.",
+  "file": "cache/3cb18ad30ae70ac3.wav",
+  "dur": 7.475,
+  "heard": "A dial inside an AI where their model cut hurricane errors by half. 51%. Here's the catch.",
+  "wer": 0.111
+ },
+ {
+  "scene": "HindDose",
+  "i": 1,
+  "v": 6.0,
+  "text": "Researchers turned up a feature associated with convection inside GraphCast, on seven storms that intensified fast.",
+  "say": "Researchers turned up a feature associated with convection inside GraphCast, on seven storms that intensified fast.",
+  "file": "cache/e2e12b27607db2f8.wav",
+  "dur": 8.95,
+  "heard": "Researchers turned up a feature associated with convection inside GraphCast on seven storms that intensified fast.",
+  "wer": 0.0
+ },
+ {
+  "scene": "HindDose",
+  "i": 2,
+  "v": 13.0,
+  "text": "At each storm's best setting, the typical storm's error fell by about half. But each best setting was picked after the fact.",
+  "say": "At each storm's best setting, the typical storm's error fell by about half. But each best setting was picked after the fact.",
+  "file": "cache/c502357aef62d610.wav",
+  "dur": 8.375,
+  "heard": "At each storm's best setting, the typical storm's error fell by about half, but each best setting was picked after the fact.",
+  "wer": 0.0
+ },
+ {
+  "scene": "HindDose",
+  "i": 3,
+  "v": 19.5,
+  "text": "Haishen wanted a gentle push. At three times, its error more than tripled.",
+  "say": "Hy-shen wanted a gentle push. At three times, its error more than tripled.",
+  "file": "cache/308c7efe5f50c9a6.wav",
+  "dur": 5.5,
+  "heard": "Heishen wanted a gentle push. At three times, its error more than tripled.",
+  "wer": 0.077
+ },
+ {
+  "scene": "HindFair",
+  "i": 0,
+  "v": 0.3,
+  "text": "So choose the setting fairly, using the other six storms, and test it on the one left out.",
+  "say": "So choose the setting fairly, using the other six storms, and test it on the one left out.",
+  "file": "cache/98b3a9ec0833e08b.wav",
+  "dur": 6.325,
+  "heard": "So choose the setting fairly, using the other six storms, and test it on the one left out.",
+  "wer": 0.0
+ },
+ {
+  "scene": "HindFair",
+  "i": 1,
+  "v": 5.0,
+  "text": "The typical error gets worse: 7.4 hectopascals, against 6.4 with no dial at all.",
+  "say": "The typical error gets worse: 7.4 hectopascals, against 6.4 with no dial at all.",
+  "file": "cache/f3a0295889512238.wav",
+  "dur": 7.55,
+  "heard": "The typical error gets worse. 7.4 hectopascals against 6.4 with no dial at all.",
+  "wer": 0.0
+ },
+ {
+  "scene": "HindFair",
+  "i": 2,
+  "v": 12.0,
+  "text": "It helps five storms a little, and makes two of them much worse.",
+  "say": "It helps five storms a little, and makes two of them much worse.",
+  "file": "cache/63668aa150644092.wav",
+  "dur": 4.15,
+  "heard": "It helps five storms a little and makes two of them much worse.",
+  "wer": 0.0
+ },
+ {
+  "scene": "HindFair",
+  "i": 3,
+  "v": 15.0,
+  "text": "How would you pick the dose before you know the answer? The full story is in the ten-minute video.",
+  "say": "How would you pick the dose before you know the answer? The full story is in the ten-minute video.",
+  "file": "cache/fbe84e1e41a14c98.wav",
+  "dur": 6.2,
+  "heard": "How would you pick the dose before you know the answer? The full story is in the 10-minute video.",
+  "wer": 0.0
+ }
+]

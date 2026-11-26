@@ -1,0 +1,104 @@
+[
+ {
+  "scene": "MeshSpin",
+  "i": 0,
+  "v": 0.3,
+  "text": "Take an AI weather model, and spin the weather a quarter of the way around the planet.",
+  "say": "Take an AI weather model, and spin the weather a quarter of the way around the planet.",
+  "file": "cache/c9edeb69d932694d.wav",
+  "dur": 6.225,
+  "heard": "Take an AI weather model and spin the weather a quarter of the way around the planet.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MeshSpin",
+  "i": 1,
+  "v": 5.0,
+  "text": "Inside the model, most features slide right along with the weather.",
+  "say": "Inside the model, most features slide right along with the weather.",
+  "file": "cache/2bacd9e86c5405dd.wav",
+  "dur": 4.9,
+  "heard": "Inside the model, most features slide right along with the weather.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MeshSpin",
+  "i": 2,
+  "v": 8.0,
+  "text": "But six stay exactly where they were, stuck to the model's own mesh.",
+  "say": "But six stay exactly where they were, stuck to the model's own mesh.",
+  "file": "cache/ecb6143eb59d8333.wav",
+  "dur": 5.05,
+  "heard": "But six stay exactly where they were, stuck to the model's own mesh.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MeshPrints",
+  "i": 0,
+  "v": 0.3,
+  "text": "Look where they fire. Whole triangles. Regular dots. A fine lattice.",
+  "say": "Look where they fire. Whole triangles. Regular dots. A fine lattice.",
+  "file": "cache/3be8cf13a0c73275.wav",
+  "paced": true,
+  "dur": 7.161,
+  "heard": "Look where they fire. Whole triangles. Regular dots. A fine lattice.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MeshPrints",
+  "i": 1,
+  "v": 6.0,
+  "text": "In our reading, that's the mesh itself, showing through.",
+  "say": "In our reading, that's the mesh itself, showing through.",
+  "file": "cache/108803a79ac3fa50.wav",
+  "dur": 3.85,
+  "heard": "In our reading, that's the mesh itself, showing through.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MeshOff",
+  "i": 0,
+  "v": 0.3,
+  "text": "Set the lattice feature to zero, and two-day forecasts of the mid-atmosphere get nineteen percent worse.",
+  "say": "Set the lattice feature to zero, and two-day forecasts of the mid-atmosphere get nineteen percent worse.",
+  "file": "cache/b9100498fb246084.wav",
+  "dur": 7.275,
+  "heard": "Set the lattice feature to zero, and two-day forecasts of the mid-atmosphere get 19% worse.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MeshOff",
+  "i": 1,
+  "v": 5.0,
+  "text": "Its near twin, an even denser lattice, does nothing at all.",
+  "say": "Its near twin, an even denser lattice, does nothing at all.",
+  "file": "cache/40beb584f2a44699.wav",
+  "dur": 4.525,
+  "heard": "Its near-twin and even denser lattice does nothing at all.",
+  "wer": 0.091
+ },
+ {
+  "scene": "MeshOff",
+  "i": 2,
+  "v": 10.5,
+  "text": "But zero isn't neutral. It may be a state the model has hardly ever seen.",
+  "say": "But zero isn't neutral. It may be a state the model has hardly ever seen.",
+  "file": "cache/f3c11736aa4ac6d4.wav",
+  "paced": true,
+  "dur": 5.989,
+  "heard": "But zero isn't neutral. It may be a state the model has hardly ever seen.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MeshOff",
+  "i": 3,
+  "v": 15.0,
+  "text": "Why would a weather model need scaffolding? The full story is in the eight-minute video.",
+  "say": "Why would a weather model need scaffolding? The full story is in the eight-minute video.",
+  "file": "cache/563870157ee2645b.wav",
+  "paced": true,
+  "dur": 6.526,
+  "heard": "Why would a weather model need scaffolding? The full story is in the 8-minute video.",
+  "wer": 0.0
+ }
+]
