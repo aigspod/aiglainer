@@ -1,0 +1,26 @@
+{
+ "source": "Fig. 2a, vector dots",
+ "unit": "hPa of deepening removed at alpha = 0",
+ "conv_2401": {
+  "Ida": 2.46,
+  "Wilma": 2.68,
+  "Goni": 1.75,
+  "Michael": 1.81,
+  "Patricia": -0.02,
+  "Haiyan": 6.62,
+  "Haishen": 6.76
+ },
+ "vort_3316": {
+  "Ida": 7.36,
+  "Wilma": 7.35,
+  "Goni": 3.51,
+  "Michael": 2.95,
+  "Patricia": 1.9,
+  "Haiyan": 1.42,
+  "Haishen": 0.98
+ },
+ "controls_range": [
+  -0.61,
+  0.19
+ ]
+}
