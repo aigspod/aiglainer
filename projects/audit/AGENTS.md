@@ -47,7 +47,8 @@ them can cut central-pressure error, but the best strength is storm-dependent, a
 - **Grid-locked (§2, §3.1, App. C):** rotate the atmospheric input by 45, 90, 135, 180, 270° of longitude; s_f =
   corr(rotated, stays) − corr(rotated, follows); grid-locked if s_f ≥ 0.5 at all five; **six features** qualify.
   Ablation = **set to zero** at every step of a +48 h rollout, six initial conditions ~2 months apart in **2020**
-  (outside GraphCast's training period). Matched control: a non-grid-locked feature matched on spatial coverage and
+  (the paper calls this outside GraphCast's training period; but §2's "operational 0.25°, 37-level GraphCast" is ambiguous:
+  DeepMind's operational model is 13-level, fine-tuned on HRES 2016-2021, so don't lean on it). Matched control: a non-grid-locked feature matched on spatial coverage and
   mesh connectivity; d = RMSE(feature ablated) − RMSE(control ablated).
   - 2954 (score 0.84): **+1.50 m z500 (19 % of baseline)** in Fig. 1 and §3.1; **Fig. 6 says "global mean +1.98 m"** for
     the same ablation. Unexplained (perhaps a map mean vs a global RMSE). Fig. 1's comparison: land-locked 3404 +0.00 m,
