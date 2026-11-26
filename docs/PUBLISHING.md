@@ -44,6 +44,8 @@ If the call times out on a big file (archive.org did), start the fetch without a
   - If the row still says "English by YouTube (automatic)", open Languages → Edit subtitles: if it shows our timed
     lines, it's saved.
 - **Publish:** `#next-button` until the Visibility step, click radio `PUBLIC`, then the Publish button (a real click).
+  If YouTube says "We're still checking your content", choose **Publish anyway**: the owner prefers not to wait (Nov 26,
+  2026); the check usually completes with no issues within minutes.
   The "Video published" dialog shows the youtu.be / youtube.com/shorts link: record it in the topic's `AGENTS.md`.
 
 ## archive.org (the podcast MP3)
