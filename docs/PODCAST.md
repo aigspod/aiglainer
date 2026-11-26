@@ -33,26 +33,42 @@ SEGMENTS = [
   episode-only respelling to `SAY` in `episode.py`.
 - **Show notes** come from `DESCRIPTION` in `project.py`: `{chapters}`, `{questions}` and `{voice}` are filled in.
 
-## Pacing: let the host rest
+## Pacing: natural flow, not inserted silence
 
-A synthetic host reads without breathing: Kokoro barely pauses between sentences inside a line, and the default gaps
-between lines are short (0.38 s). Episode 28 ran at 172 words a minute while speaking, 92% of it speech, and felt
-rushed. For new episodes, set in `episode.py`:
+**Being tried on episode 31 (Nov 26, 2026): a mix of episodes 28 and 29.** `PACE` *without* its `sentence` key (lines are voiced whole, as in episode 28), slightly longer gaps and a few rests at real turns (from 29):
+
+```python
+SPEED = 0.96
+PACE = dict(same=0.5, turn=0.3, segment=1.3, question=0.35, rest=0.9)   # no 'sentence'
+```
+
+The owner thought episode 29 "wasn't too bad" and episode 30 "obviously off sync"; both used the same settings, so the per-sentence splitting under longer sentences (30) is the suspect. Settle it by ear with the A/B in `projects/audit/pods/ab*`, then update this section. The fallback is the episode 28 layout: Kokoro voices each line whole, so its intonation
+carries across sentences the way a speaker's does, and the engine's short gaps (0.38 s between lines, 0.9 s at a
+segment) sit where the script breaks lines.
 
 ```python
 HOSTS = {'H': 'bella-nicole-heart'} # Bella 85 / Nicole 10 / Heart 5 (owner's pick, Nov 17, 2026); 'michael-onyx' for Michael
-SPEED = 0.92                        # unhurried
-PACE = dict(sentence=0.45, same=0.7, turn=0.35, segment=1.8, question=0.5, rest=1.2)
+# no SPEED, no PACE
 ```
 
-- `sentence`: each line is voiced sentence by sentence with this rest between (the transcript keeps the line as one
-  paragraph).
-- `same`, `turn`, `segment`: the gaps before a line from the same host, a new host, a new segment.
-- `question`: extra silence after any line ending in "?", so a question can land.
-- `('~', 'rest')` in a segment's lines: `rest` seconds of silence where one idea ends and the next begins (or
-  `('~', 'rest', 2.0)`). Use one at every turn of the story and after every reveal; that is where listeners think.
+**Why (Nov 26, 2026):** episodes 29 and 30 used `PACE` (each sentence voiced on its own, 0.45 s after every one, 1.2 s
+rests, `SPEED = 0.92`). Listeners said the pauses made those episodes *more* distracting: "way less human and more
+robotic", with pauses that were "very unnatural" and confusing. The same rest after every sentence is metronomic, and
+voicing sentences separately resets the intonation each time, so every sentence sounds like a fresh announcement.
+Measured from placements.json: episode 28 ran 160 wpm overall (93% speech, line gaps median 0.39 s, six over 1 s);
+episodes 29 and 30 ran 132 and 139 wpm (85 to 87% speech, more than 20 gaps over 1 s, plus the sentence rests inside lines).
 
-Episodes without `PACE` are laid out exactly as before.
+**Episode 28 felt rushed, though (172 wpm while speaking).** Fix that in the script, not with silence:
+
+- **Fewer words**, not slower audio: budget ~150 to 160 wpm of finished audio (~3,300 words for 21 minutes).
+- **Break lines where a person would breathe**: one thought per line, so the 0.38 s gaps fall at natural places.
+  Commas and dashes inside a line give Kokoro's own short pauses, which sound natural because the model makes them.
+- **Hand-placed pauses only at real moments**: a line's third element (`('H', 'text', 0.9)`) after a question to the
+  listener or before the one big reveal of a segment. A handful per episode, of varied length, never on a rule.
+- **`PACE` stays in the engine** as an opt-in, but don't use it on podcasts without a fresh A/B the owner approves.
+
+Before building a whole episode, A/B the cold open (no `PACE` against any new humanizing tweak) and let the owner
+listen; judge the way a listener would, not by the numbers.
 
 ## A story, told to one listener
 
@@ -66,12 +82,11 @@ tension; and you write as if speaking to one listener wearing headphones.
   surprise), then the payoff and what it means for us. Each segment answers the question the last one raised.
 - **One listener.** "You", not "listeners". "Imagine you're…" for thought experiments. Contractions. Short sentences
   with the occasional long one; one idea each.
-- **Rest at the turns.** A `('~', 'rest')` after a reveal and before a new idea; a question gets its silence.
+- **Room at the turns.** A question to the listener or a big reveal may get a hand-placed pause; everything else flows.
 - **Ease and honesty.** Admit what's unclear, say what's surprising, keep asides warm and brief. The host is a
   synthetic voice: no invented personal anecdotes ("when I was a student…"). Stories come from the paper itself,
   how the authors set up their problem, the history of the idea, or "imagine…" scenarios.
-- **Budget ~130–140 words per minute** of finished audio with `PACE` (pauses and music included): ~3,000 words for
-  23 minutes.
+- **Budget ~150–160 words per minute** of finished audio (pauses and music included): ~3,300 words for 21 minutes.
 
 ## Writing for the ear
 
@@ -89,7 +104,7 @@ Listeners can't rewind or see a figure, and the voice reads literally, with no e
 - **No visuals.** Describe what a figure shows in words; never "as you can see". Spell out numbers and symbols.
 - **Questions for the room** go at the ends of sections, never mid-explanation, and stay brief: evidence on embedded
   reflection prompts is mixed, and they can break the flow (Menon et al. 2025). Repeat them all in the wrap-up.
-- **Budget ~145–165 words per minute** without `PACE` (older episodes); with it, ~130–140 (see above).
+- **Budget ~150–160 words per minute** (see Pacing above).
 
 ## Review before building
 
@@ -99,8 +114,8 @@ well it sets up the discussion. The ear reviewer also checks:
 
 - Is there a hook in the first 30 seconds, and one question carried through to a payoff?
 - Does it talk to one listener ("you"), with no invented personal anecdotes?
-- Is there a `('~', 'rest')` at every turn and after every reveal, and does each question get its silence?
-- Words per minute: with `PACE`, under ~140 of finished audio. Then listen to the whole episode once: nobody has heard it until a person has.
+- Do pauses sit only where a person would naturally pause, with nothing metronomic?
+- Words per minute: ~150 to 160 of finished audio. Then listen to the whole episode once: nobody has heard it until a person has.
 
 Sources: [Wistia: how to write a podcast script](https://wistia.com/blog/podcasting-part-2-how-to-write-a-script-with-jay-acunzo),
 [NPR: writing a script in your own voice](https://www.npr.org/2023/02/17/1156597697/how-to-write-script-speech-podcast-voice),
