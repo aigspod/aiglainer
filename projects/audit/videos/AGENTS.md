@@ -28,3 +28,5 @@ the simpler Haiyan reading of the dose hint). On screen, the journey chip on Tab
 - `mesh`: https://youtu.be/vuAA3ydb85s ("The Mesh Shows Through: hidden scaffolding inside an AI weather model"),
   Nov 26, 2026, The AIGS Pod, public; description, thumbnail, captions.srt as English subtitles ("English by you"); not
   for kids, paid promotion No, altered content No.
+- `journey`: https://youtu.be/WRcH17em5rI ("Dials Inside a Weather Machine: auditing GraphCast's learned dynamics"),
+  Nov 26, 2026, same settings (published with "Publish anyway" during YouTube's check, as the owner prefers).
