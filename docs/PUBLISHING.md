@@ -47,6 +47,11 @@ If the call times out on a big file (archive.org did), start the fetch without a
     "English by YouTube (automatic)"). Merge such cues into the one before before uploading (Nov 27, 2026: the epiguide
     `map` short's "shelf.", 0.42 s). Fetch the SRT with a cache-busting query (`?v=` + time) after editing it, or the
     browser serves the old one.
+- **Stagger the shorts** (owner, Nov 27, 2026): publish the long videos together, then schedule the shorts about a
+  day apart (Visibility → Schedule), strongest hook first, rather than publishing all five within minutes. In the
+  three same-hour batches so far, one short took most of the views: the newest twice (epiguide `cola` 129 vs 0-11;
+  weatherdreamer 106 vs 49-80) and the first once (audit `mesh` 27 vs 5-9). That's a hint, not proof; compare
+  first-48 h views per short against those batches.
 - **Publish:** `#next-button` until the Visibility step, click radio `PUBLIC`, then the Publish button (a real click).
   If YouTube says "We're still checking your content", choose **Publish anyway**: the owner prefers not to wait (Nov 26,
   2026); the check usually completes with no issues within minutes.
