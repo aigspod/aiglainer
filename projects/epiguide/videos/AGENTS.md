@@ -59,3 +59,12 @@ say "extra correction terms".
 
 Nov 27, 2026: `journey/out/narrated/what_should_a_model_read_next.mp4`, 648.6 s, 57 lines, 0 flagged, mix WER 0.008
 over 1,523 words, worst late start 0.45 s, −14.0 LUFS, true peak −1.7 dBTP.
+
+## Published (Nov 27, 2026, The AIGS Pod, public)
+
+- `journey`: https://youtu.be/-4snOR8DvkE ("What Should a Model Read Next? Epiplexity-guided data selection and generation")
+- `writer`: https://youtu.be/LsOSjQnKNm0 ("Reward the Lesson, Not the Cram: can an AI write its own textbook?")
+
+Both with their description (links to the epiplexity video, ep 29 audio and arXiv:2601.03220), thumbnail,
+captions.srt as English subtitles ("English by you"); not for kids, paid promotion No, altered content No; published
+with "Publish anyway" during YouTube's check.

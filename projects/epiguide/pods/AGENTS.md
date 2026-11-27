@@ -36,3 +36,10 @@ independent fact-check before the final build found five errors (the zero-gradie
 nothing", the lazy option compared with EpiSelect, "behaved" for "scored", "two changes" vs ADO, Fig. 10's 25 %) and
 seventeen risky simplifications; all fixed, carried into the topic notes and forwarded to both video forks. Nobody
 has listened to it yet.
+
+## Published
+
+Nov 27, 2026: archive.org item `epiguide-pod` (uploaded from the aigroup account; `Epiguide_pod.mp3`, 25,609,820
+bytes, verified 200 / audio/mpeg on the storage server); feed episode 32, "What should a model read next?", with art
+`images/ep032.png` / `images/thumbs/ep032.jpg`, kept off /mull/ via `NOT_ON_DESK` (`ep32` and the arXiv link). The
+feed description links episode 29 (audio and video), at the owner's request.

@@ -1,6 +1,6 @@
 """epiguide short: cheats (9:16). Build with: make P=epiguide/shorts/cheats
 Native vertical scenes in ../guideshorts.py. An aigs pod extra: see ../../AGENTS.md.
-Before upload, replace LONG_VIDEO_URL with the writer video's link and set it as the Related video."""
+Links the writer video (also its Related video)."""
 import os, sys
 sys.path.insert(1, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))     # shorts/: guideshorts.py
 
@@ -11,7 +11,7 @@ CITE = 'su, potapczynski et al. · arxiv 2608.11746'
 OUTPUT_NAME = 'epiguide_short_cheats.mp4'
 TITLE = 'Two ways to cheat a teacher'
 MUSIC = dict(style='daylight', duck_db=9, duck_ramp=1.2)
-DESCRIPTION = """▶ The full story: LONG_VIDEO_URL
+DESCRIPTION = """▶ The full story (10-minute video): https://youtu.be/LsOSjQnKNm0
 
 Reward a writer for easy text and it loops. Reward it for the student's progress on one batch and it games that too. Reward lessons that also help on everything written before, and it stays natural.
 

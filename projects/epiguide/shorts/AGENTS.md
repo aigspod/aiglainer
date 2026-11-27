@@ -21,3 +21,13 @@ Nobody has listened to them yet.
 
 "lessons" → "lessens" (now "learning that sticks, not cramming"); "writer" → "rider" in a short list (now "taught by
 the frozen model", "by looping text"). `GPT-2` is in `SAY` as "G P T two".
+
+## Published (Nov 27, 2026, The AIGS Pod, public)
+
+youtube.com/shorts/<id>: `lazy` hKTj0c5mR9A, `map` 6etzf55lIdI (Related video: What Should a Model Read Next?),
+`ownwriting` 5KuRbku6IUs, `cheats` o4FTV8KGE8s, `cola` P9xw3SLr0ws (Related video: Reward the Lesson, Not the Cram).
+Each description's first line links its long video; captions as English subtitles ("English by you").
+**Caption gotcha:** YouTube's subtitle editor silently refuses to save a file with a cue under about half a second
+(`map`'s "shelf.", 0.42 s, showed red and the row stayed "English by YouTube (automatic)"). The uploaded files merged
+any cue under 0.8 s into the one before it (map 15 → 13 cues, ownwriting 13 → 12); `captions.srt` in `out/` is the
+unmerged original. Shorts also open with YouTube's automatic transcript already in place: Edit → ⋮ → Upload file.

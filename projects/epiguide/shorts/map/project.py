@@ -1,6 +1,6 @@
 """epiguide short: map (9:16). Build with: make P=epiguide/shorts/map
 Native vertical scenes in ../guideshorts.py. An aigs pod extra: see ../../AGENTS.md.
-Before upload, replace LONG_VIDEO_URL with the journey video's link and set it as the Related video."""
+Links the journey video (also its Related video)."""
 import os, sys
 sys.path.insert(1, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))     # shorts/: guideshorts.py
 
@@ -11,7 +11,7 @@ CITE = 'su, potapczynski et al. · arxiv 2608.11746'
 OUTPUT_NAME = 'epiguide_short_map.mp4'
 TITLE = 'Learned, or just the first guess?'
 MUSIC = dict(style='mysterium', duck_db=9, duck_ramp=1.2)
-DESCRIPTION = """▶ The full story: LONG_VIDEO_URL
+DESCRIPTION = """▶ The full story (11-minute video): https://youtu.be/-4snOR8DvkE
 
 The paper's map of how much each shelf of text helps the others looks a lot like the random guess its fit starts from. Our check, not the paper's.
 

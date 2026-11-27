@@ -1,6 +1,6 @@
 """epiguide short: lazy (9:16). Build with: make P=epiguide/shorts/lazy
 Native vertical scenes in ../guideshorts.py. An aigs pod extra: see ../../AGENTS.md.
-Before upload, replace LONG_VIDEO_URL with the journey video's link and set it as the Related video."""
+Links the journey video (also its Related video)."""
 import os, sys
 sys.path.insert(1, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))     # shorts/: guideshorts.py
 
@@ -11,7 +11,7 @@ CITE = 'su, potapczynski et al. · arxiv 2608.11746'
 OUTPUT_NAME = 'epiguide_short_lazy.mp4'
 TITLE = 'Just read the web pages'
 MUSIC = dict(style='analog', duck_db=9, duck_ramp=1.2)
-DESCRIPTION = """▶ The full story: LONG_VIDEO_URL
+DESCRIPTION = """▶ The full story (11-minute video): https://youtu.be/-4snOR8DvkE
 
 Researchers built clever ways to choose what a language model reads next. Then they tried the lazy way: read only the biggest shelf, plain web pages. It matched the leading selector.
 
