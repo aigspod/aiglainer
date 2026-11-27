@@ -1,0 +1,263 @@
+{
+ "fig2_left": {
+  "pearson": 0.912,
+  "p": 0.031,
+  "spearman": 0.9,
+  "epi_order": [
+   "ArXiv",
+   "GitHub",
+   "PubMed",
+   "Wikipedia",
+   "PileCC"
+  ],
+  "acc_order": [
+   "GitHub",
+   "ArXiv",
+   "PubMed",
+   "Wikipedia",
+   "PileCC"
+  ],
+  "points": {
+   "GitHub": [
+    849,
+    0.3299
+   ],
+   "PubMed": [
+    904,
+    0.3787
+   ],
+   "PileCC": [
+    1301,
+    0.427
+   ],
+   "ArXiv": [
+    782,
+    0.35
+   ],
+   "Wikipedia": [
+    1053,
+    0.3801
+   ]
+  }
+ },
+ "fig7_left": {
+  "pearson": 0.878,
+  "p": 0.05,
+  "spearman": 0.9,
+  "epi_order": [
+   "ArXiv",
+   "GitHub",
+   "Wikipedia",
+   "PubMed",
+   "PileCC"
+  ],
+  "acc_order": [
+   "GitHub",
+   "ArXiv",
+   "Wikipedia",
+   "PubMed",
+   "PileCC"
+  ],
+  "points": {
+   "ArXiv": [
+    750,
+    0.3809
+   ],
+   "GitHub": [
+    918,
+    0.3519
+   ],
+   "Wikipedia": [
+    1043,
+    0.4129
+   ],
+   "PubMed": [
+    1177,
+    0.4139
+   ],
+   "PileCC": [
+    1428,
+    0.4719
+   ]
+  }
+ },
+ "fig7_weight_norm": {
+  "pearson": 0.005,
+  "p": 0.994,
+  "spearman": 0.2,
+  "epi_order": [
+   "ArXiv",
+   "PileCC",
+   "GitHub",
+   "Wikipedia",
+   "PubMed"
+  ],
+  "acc_order": [
+   "GitHub",
+   "ArXiv",
+   "Wikipedia",
+   "PubMed",
+   "PileCC"
+  ]
+ },
+ "table1": {
+  "124M": {
+   "recomputed_avg": {
+    "Natural": 38.66,
+    "ADO": 39.41,
+    "EpiSelect": 39.56
+   },
+   "epi_minus_ado": {
+    "ARC": 0.9,
+    "BBQ": 2.9,
+    "CSQA": -0.2,
+    "HSwag": 0.2,
+    "LAM": -0.7,
+    "LogiQA2": -0.3,
+    "OBQA": -0.6,
+    "PIQA": 0.1,
+    "SciQ": 0.0,
+    "WinoG": -0.8
+   },
+   "epi_minus_ado_avg": 0.15,
+   "epi_minus_ado_avg_without_BBQ": -0.16,
+   "BBQ_share_of_gap": 1.93,
+   "tasks_within_3pts_of_guessing": [
+    "CSQA",
+    "LogiQA2",
+    "OBQA",
+    "WinoG"
+   ],
+   "avg_on_other_tasks": {
+    "Natural": 46.4,
+    "ADO": 46.98,
+    "EpiSelect": 47.55
+   }
+  },
+  "1.3B": {
+   "recomputed_avg": {
+    "Natural": 42.21,
+    "ADO": 42.82,
+    "EpiSelect": 43.27
+   },
+   "epi_minus_ado": {
+    "ARC": 0.9,
+    "BBQ": 1.9,
+    "CSQA": 0.2,
+    "HSwag": 0.0,
+    "LAM": 0.0,
+    "LogiQA2": 0.3,
+    "OBQA": -0.6,
+    "PIQA": 0.5,
+    "SciQ": 0.4,
+    "WinoG": 0.9
+   },
+   "epi_minus_ado_avg": 0.45,
+   "epi_minus_ado_avg_without_BBQ": 0.29,
+   "BBQ_share_of_gap": 0.42,
+   "tasks_within_3pts_of_guessing": [
+    "BBQ",
+    "CSQA",
+    "LogiQA2",
+    "OBQA"
+   ],
+   "avg_on_other_tasks": {
+    "Natural": 54.5,
+    "ADO": 55.28,
+    "EpiSelect": 55.73
+   }
+  }
+ },
+ "table3": {
+  "Pretrained": {
+   "avg": 73.94,
+   "avg_without_CoLA": 81.92,
+   "gain": 0.0,
+   "CoLA_share_of_gain": null
+  },
+  "FrozenGen": {
+   "avg": 76.03,
+   "avg_without_CoLA": 82.27,
+   "gain": 2.09,
+   "CoLA_share_of_gain": 0.86
+  },
+  "EpiGen": {
+   "avg": 76.69,
+   "avg_without_CoLA": 82.55,
+   "gain": 2.74,
+   "CoLA_share_of_gain": 0.8
+  },
+  "PPL": {
+   "avg": 75.89,
+   "avg_without_CoLA": 82.28,
+   "gain": 1.94,
+   "CoLA_share_of_gain": 0.84
+  },
+  "NoBuffer": {
+   "avg": 76.29,
+   "avg_without_CoLA": 82.48,
+   "gain": 2.34,
+   "CoLA_share_of_gain": 0.79
+  },
+  "note": "CoLA pretrained std 9.5 over 3 fine-tuning seeds (Table 3)"
+ },
+ "fig4_vs_init": {
+  "K": 31,
+  "observed": {
+   "diag 0.2-0.5": 27,
+   "diag 0.1-0.2": 4,
+   "off-diag >= 0.1": 13,
+   "off-diag >= 0.2": 0
+  },
+  "init_mean": {
+   "diag 0.2-0.5": 23.5,
+   "diag 0.1-0.2": 7.3,
+   "off-diag >= 0.1": 15.3,
+   "off-diag >= 0.2": 0.2
+  },
+  "init_90pct_range": {
+   "diag 0.2-0.5": [
+    20,
+    27
+   ],
+   "diag 0.1-0.2": [
+    4,
+    11
+   ],
+   "off-diag >= 0.1": [
+    10,
+    21
+   ],
+   "off-diag >= 0.2": [
+    0,
+    1
+   ]
+  },
+  "note": "a single draw of the initial gamma (before any fitting) binned like Fig. 4; Fig. 4 is drawn with 31 rows and columns although the text says 30 domains"
+ },
+ "fig9": {
+  "reward_start": -0.1298,
+  "reward_end": 0.0176,
+  "reward_crosses_zero_step": 2501,
+  "loss_frozen_start_end": [
+   4.1562,
+   4.2599
+  ],
+  "loss_epigen_start_end": [
+   4.2948,
+   3.858
+  ],
+  "generator_entropy_table2": {
+   "FrozenGen": 4.16,
+   "EpiGen": 4.05
+  },
+  "note": "a learner trained on samples from an identical model has zero expected gradient (E_p[grad log p] = 0): FrozenGen starts with nothing to learn on average"
+ },
+ "repetition": {
+  "train_tokens": 15700000000.0,
+  "per_domain_if_uniform": 523333333.3333333,
+  "passes_over_5M_token_domain_if_uniform": 105,
+  "softmax_tau1_ratio_for_score_gap_1": 2.72,
+  "note": "App. E: smallest domains hold \"single-millions of tokens\"; Sec. 3.1 says repeated tokens violate the prequential estimator"
+ }
+}

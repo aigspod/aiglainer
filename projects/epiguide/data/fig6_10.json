@@ -1,0 +1,40 @@
+{
+ "source": "Fig. 6 p. 10 and Fig. 10 p. 20 (v2)",
+ "fig6_glue": {
+  "pretrained_init": [
+   0.74,
+   0.764
+  ],
+  "random_init": [
+   0.596,
+   0.593
+  ],
+  "order": [
+   "no training",
+   "epiplexity training"
+  ]
+ },
+ "fig10_owt_in_buffer": [
+  "0%",
+  "25%",
+  "50%",
+  "100%"
+ ],
+ "fig10_ppl": [
+  27.07,
+  26.56,
+  26.29,
+  25.88
+ ],
+ "fig10_zero_shot_acc": [
+  0.2753,
+  0.275,
+  0.2799,
+  0.2821
+ ],
+ "fig10_pretrained": {
+  "ppl": 24.7,
+  "acc_line": 0.2798
+ },
+ "note": "Fig. 10 right (bars) read by eye: 25% tokens EpiGen 0.275 vs OWT 0.281; 50% 0.280 vs 0.279"
+}

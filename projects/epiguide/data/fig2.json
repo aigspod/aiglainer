@@ -1,0 +1,54 @@
+{
+ "source": "Fig. 2, p. 4 (v2); marker centres mapped with tick labels",
+ "note": "left: 124M models, 15B tokens on one Pile domain each, mean of 7 zero-shot tasks (Sec. 3.1); middle: Common Pile 124M (Table 1); right: GLUE average (Table 3) vs epiplexity gain",
+ "left": {
+  "GitHub": [
+   849,
+   0.3299
+  ],
+  "PubMed": [
+   904,
+   0.3787
+  ],
+  "PileCC": [
+   1301,
+   0.427
+  ],
+  "ArXiv": [
+   782,
+   0.35
+  ],
+  "Wikipedia": [
+   1053,
+   0.3801
+  ]
+ },
+ "middle": {
+  "Natural": [
+   957,
+   0.3871
+  ],
+  "ADO": [
+   950,
+   0.3941
+  ],
+  "EpiSelect": [
+   1371,
+   0.3951
+  ]
+ },
+ "right": {
+  "FrozenGen": [
+   -19795,
+   0.7602
+  ],
+  "Pretrained": [
+   2,
+   0.7392
+  ],
+  "EpiGen": [
+   32896,
+   0.7672
+  ]
+ }
+}
