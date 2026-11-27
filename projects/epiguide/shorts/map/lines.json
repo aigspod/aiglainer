@@ -1,0 +1,57 @@
+[
+ {
+  "scene": "MapFig",
+  "i": 0,
+  "v": 0.3,
+  "text": "This grid says how much reading one shelf of text helps a model on every other shelf. It's fitted during training.",
+  "say": "This grid says how much reading one shelf of text helps a model on every other shelf. It's fitted during training.",
+  "file": "cache/a090706ec7683ccd.wav",
+  "dur": 7.9,
+  "heard": "This grid says how much reading one shelf of text helps a model on every other shelf. It's fitted during training.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MapFig",
+  "i": 1,
+  "v": 6.5,
+  "text": "A bright diagonal, each shelf helping itself, and thirteen faint links, by our count. The paper calls it sparse and directional.",
+  "say": "A bright diagonal, each shelf helping itself, and thirteen faint links, by our count. The paper calls it sparse and directional.",
+  "file": "cache/5265a1ddfd092cd0.wav",
+  "dur": 8.925,
+  "heard": "A bright diagonal, each shelf helping itself, and 13 faint links by our count. The paper calls it sparse and directional.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MapPrior",
+  "i": 0,
+  "v": 0.3,
+  "text": "But the fit starts from a random guess that already favours the diagonal. So we drew those starting guesses ourselves.",
+  "say": "But the fit starts from a random guess that already favours the diagonal. So we drew those starting guesses ourselves.",
+  "file": "cache/42118423e4b058bf.wav",
+  "dur": 7.925,
+  "heard": "But the fit starts from a random guess that already favors the diagonal. So we drew those starting guesses ourselves.",
+  "wer": 0.05
+ },
+ {
+  "scene": "MapPrior",
+  "i": 1,
+  "v": 8.0,
+  "text": "A typical guess has about twenty-three strong diagonal cells and fifteen faint links. The paper's grid has twenty-seven and thirteen. Both inside the usual range.",
+  "say": "A typical guess has about twenty-three strong diagonal cells and fifteen faint links. The paper's grid has twenty-seven and thirteen. Both inside the usual range.",
+  "file": "cache/f0e2fb3b0f6eba65.wav",
+  "dur": 11.375,
+  "heard": "A typical guess has about 23 strong diagonal cells and 15 faint links. The paper's grid has 27 and 13, both inside the usual range.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MapPrior",
+  "i": 2,
+  "v": 15.0,
+  "text": "That doesn't prove nothing was learned. It means this figure can't show us what was. More in the full video.",
+  "say": "That doesn't prove nothing was learned. It means this figure can't show us what was. More in the full video.",
+  "file": "cache/88613770c13b1fcc.wav",
+  "dur": 7.3,
+  "heard": "That doesn't prove nothing was learned. It means this figure can't show us what was. More in the full video.",
+  "wer": 0.0
+ }
+]

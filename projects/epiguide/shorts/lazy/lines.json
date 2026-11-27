@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "LazyShelf",
+  "i": 0,
+  "v": 0.3,
+  "text": "Researchers built clever ways to choose what a language model reads next. Then they tried the lazy way.",
+  "say": "Researchers built clever ways to choose what a language model reads next. Then they tried the lazy way.",
+  "file": "cache/a92ed594bed33287.wav",
+  "paced": true,
+  "dur": 7.795,
+  "heard": "Researchers built clever ways to choose what a language model reads next. Then they tried the lazy way.",
+  "wer": 0.0
+ },
+ {
+  "scene": "LazyShelf",
+  "i": 1,
+  "v": 5.0,
+  "text": "Their collection of text, the Pile, has seventeen shelves. One shelf, ordinary web pages, is forty-one percent of it.",
+  "say": "Their collection of text, the Pile, has seventeen shelves. One shelf, ordinary web pages, is forty-one percent of it.",
+  "file": "cache/14031507c808e74a.wav",
+  "paced": true,
+  "dur": 8.926,
+  "heard": "Their collection of text, The Pile, has 17 shelves. One shelf ordinary web pages is 41% of it.",
+  "wer": 0.0
+ },
+ {
+  "scene": "LazyBars",
+  "i": 0,
+  "v": 0.3,
+  "text": "They trained a small model on that one shelf alone, and compared it with the leading clever selector.",
+  "say": "They trained a small model on that one shelf alone, and compared it with the leading clever selector.",
+  "file": "cache/3a9810e7b63f8d52.wav",
+  "dur": 7.075,
+  "heard": "They trained a small model on that one shelf alone and compared it with the leading clever selector.",
+  "wer": 0.0
+ },
+ {
+  "scene": "LazyBars",
+  "i": 1,
+  "v": 4.0,
+  "text": "The selector scored zero point four two on seven held-out tests. Web pages alone scored zero point four three.",
+  "say": "The selector scored zero point four two on seven held-out tests. Web pages alone scored zero point four three.",
+  "file": "cache/fe7ad0fa9cffa426.wav",
+  "paced": true,
+  "dur": 8.179,
+  "heard": "The selector scored 0.42 on seven held-out tests. Web pages alone scored 0.43.",
+  "wer": 0.0
+ },
+ {
+  "scene": "LazyBars",
+  "i": 2,
+  "v": 8.0,
+  "text": "So the authors drew the right lesson. A test that one shelf can match can't rank the clever methods. They moved to a more balanced collection.",
+  "say": "So the authors drew the right lesson. A test that one shelf can match can't rank the clever methods. They moved to a more balanced collection.",
+  "file": "cache/ac1e9c3ea1cfabf8.wav",
+  "paced": true,
+  "dur": 9.809,
+  "heard": "So the authors drew the right lesson. A test that one shelf can match can't rank the clever methods. They moved to a more balanced collection.",
+  "wer": 0.0
+ },
+ {
+  "scene": "LazyBars",
+  "i": 3,
+  "v": 14.0,
+  "text": "What happened there is in the full video.",
+  "say": "What happened there is in the full video.",
+  "file": "cache/262c5f7f6e8b4413.wav",
+  "dur": 3.375,
+  "heard": "What happened there is in the full video.",
+  "wer": 0.0
+ }
+]

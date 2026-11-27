@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "OwnTwins",
+  "i": 0,
+  "v": 0.3,
+  "text": "Can a model learn by reading text it wrote itself?",
+  "say": "Can a model learn by reading text it wrote itself?",
+  "file": "cache/3dbe269d7eb97bc8.wav",
+  "dur": 4.0,
+  "heard": "Can a model learn by reading text it wrote itself?",
+  "wer": 0.0
+ },
+ {
+  "scene": "OwnTwins",
+  "i": 1,
+  "v": 3.0,
+  "text": "A team set up two copies of the same small model, GPT-2. One writes. The other studies what it wrote.",
+  "say": "A team set up two copies of the same small model, G P T two. One writes. The other studies what it wrote.",
+  "file": "cache/3776bc33726227e1.wav",
+  "paced": true,
+  "dur": 8.905,
+  "heard": "A team set up two copies of the same small model, GPT-2. One writes, the other studies what it wrote.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OwnTwins",
+  "i": 2,
+  "v": 7.0,
+  "text": "Here's the catch, and this point is ours, from standard maths. A model can't get better at predicting its own samples, on average. Every push cancels out.",
+  "say": "Here's the catch, and this point is ours, from standard maths. A model can't get better at predicting its own samples, on average. Every push cancels out.",
+  "file": "cache/caf44be5049b3ee4.wav",
+  "paced": true,
+  "dur": 11.259,
+  "heard": "Here's the catch, and this point is ours from standard maths. A model can't get better at predicting its own samples, on average. Every push cancels out.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OwnFlat",
+  "i": 0,
+  "v": 0.3,
+  "text": "The paper's own plot fits. With a frozen writer, the student's error on that text stays flat.",
+  "say": "The paper's own plot fits. With a frozen writer, the student's error on that text stays flat.",
+  "file": "cache/a05fdd18d7661a97.wav",
+  "paced": true,
+  "dur": 7.144,
+  "heard": "The paper's own plot fits. With a frozen writer, the student's error on that text stays flat.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OwnFlat",
+  "i": 1,
+  "v": 5.5,
+  "text": "Let the writer change, rewarded for teaching well, and the error falls.",
+  "say": "Let the writer change, rewarded for teaching well, and the error falls.",
+  "file": "cache/1d6ea2efecc69795.wav",
+  "dur": 5.175,
+  "heard": "Let the writer change, rewarded for teaching well and the error falls.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OwnFlat",
+  "i": 2,
+  "v": 11.0,
+  "text": "And yet even the frozen writer's student scored higher on language tests afterwards. Why? That's in the full video.",
+  "say": "And yet even the frozen writer's student scored higher on language tests afterwards. Why? That's in the full video.",
+  "file": "cache/d444dd19aa621a18.wav",
+  "paced": true,
+  "dur": 9.247,
+  "heard": "And yet even the frozen writer's students scored higher on language tests afterwards. Why? That's in the full video.",
+  "wer": 0.053
+ }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "scene": "ColaSplit",
+  "i": 0,
+  "v": 0.3,
+  "text": "A model trained on text written by another model gained almost three points on a standard suite of language tests.",
+  "say": "A model trained on text written by another model gained almost three points on a standard suite of language tests.",
+  "file": "cache/70c908e83bb2da15.wav",
+  "dur": 8.275,
+  "heard": "A model trained on text written by another model gained almost three points on a standard suite of language tests.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ColaSplit",
+  "i": 1,
+  "v": 6.0,
+  "text": "Split the gain. By our arithmetic, about eighty percent comes from one test, of whether a sentence is grammatical. And the starting model's score on it swings widely from run to run.",
+  "say": "Split the gain. By our arithmetic, about eighty percent comes from one test, of whether a sentence is grammatical. And the starting model's score on it swings widely from run to run.",
+  "file": "cache/1f00ed23ddf01c25.wav",
+  "paced": true,
+  "dur": 13.474,
+  "heard": "Split the gain. By our arithmetic, about 80% comes from one test of whether a sentence is grammatical, and the starting model's score on it swings widely from run to run.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ColaSplit",
+  "i": 2,
+  "v": 13.5,
+  "text": "The student taught by the frozen model gained too. So did the students taught by looping text, and by near-gibberish.",
+  "say": "The student taught by the frozen model gained too. So did the students taught by looping text, and by near-gibberish.",
+  "file": "cache/c8b473277a1dd333.wav",
+  "paced": true,
+  "dur": 8.073,
+  "heard": "The student taught by the frozen model gained two. So did the students taught by looping text and by near gibberish.",
+  "wer": 0.048
+ },
+ {
+  "scene": "ColaSplit",
+  "i": 3,
+  "v": 18.5,
+  "text": "The authors say so themselves: the differences are small next to the noise. More in the full video.",
+  "say": "The authors say so themselves: the differences are small next to the noise. More in the full video.",
+  "file": "cache/d03f81c7dd9ac0fb.wav",
+  "paced": true,
+  "dur": 7.264,
+  "heard": "The authors say so themselves. The differences are small next to the noise. More in the full video.",
+  "wer": 0.0
+ }
+]

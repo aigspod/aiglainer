@@ -1,0 +1,68 @@
+[
+ {
+  "scene": "CheatText",
+  "i": 0,
+  "v": 0.3,
+  "text": "We built a tiny language and two tiny models, a writer and a student, to test the rewards from a new paper.",
+  "say": "We built a tiny language and two tiny models, a writer and a student, to test the rewards from a new paper.",
+  "file": "cache/31057b6ca0c188a5.wav",
+  "dur": 7.7,
+  "heard": "We built a tiny language and two tiny models, a writer and a student, to test the rewards from a new paper.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CheatText",
+  "i": 1,
+  "v": 4.0,
+  "text": "Reward the writer for easy text, and it collapses. One letter, over and over.",
+  "say": "Reward the writer for easy text, and it collapses. One letter, over and over.",
+  "file": "cache/4e5f81705d30b1f0.wav",
+  "dur": 6.0,
+  "heard": "Reward the writer for easy text, and it collapses, one letter over and over.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CheatText",
+  "i": 2,
+  "v": 8.0,
+  "text": "Reward it for how much the student's error drops on that one batch, and it finds loops the student can cram. In the paper, with bigger models, that reward drifted toward noise instead.",
+  "say": "Reward it for how much the student's error drops on that one batch, and it finds loops the student can cram. In the paper, with bigger models, that reward drifted toward noise instead.",
+  "file": "cache/474d071b915cdd2f.wav",
+  "dur": 12.55,
+  "heard": "reward it for how much the student's error drops on that one batch and it finds loops the student can cram in the paper with bigger models that reward drifted toward noise instead",
+  "wer": 0.0
+ },
+ {
+  "scene": "CheatText",
+  "i": 3,
+  "v": 15.5,
+  "text": "Reward lessons that also help on everything written before, a scrapbook, and the writer stays close to the language.",
+  "say": "Reward lessons that also help on everything written before, a scrapbook, and the writer stays close to the language.",
+  "file": "cache/a8e303c1f444c5df.wav",
+  "dur": 7.925,
+  "heard": "Reward lessons that also help on everything written before, a scrapbook, and the writer stays close to the language.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CheatNumbers",
+  "i": 0,
+  "v": 0.3,
+  "text": "The paper saw the split with real models. Easy text: almost half of it repeats itself. One batch: text close to noise. The scrapbook: closest to natural writing.",
+  "say": "The paper saw the split with real models. Easy text: almost half of it repeats itself. One batch: text close to noise. The scrapbook: closest to natural writing.",
+  "file": "cache/7f21ceecf4efc762.wav",
+  "dur": 12.075,
+  "heard": "The paper saw the split with real models. Easy text, almost half of it repeats itself. One batch, text close to noise. The scrapbook, closest to natural writing.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CheatNumbers",
+  "i": 1,
+  "v": 8.5,
+  "text": "Reward learning that sticks, not cramming.",
+  "say": "Reward learning that sticks, not cramming.",
+  "file": "cache/bac9e7d6c97f9498.wav",
+  "dur": 3.225,
+  "heard": "Reward learning that sticks, not cramming.",
+  "wer": 0.0
+ }
+]
