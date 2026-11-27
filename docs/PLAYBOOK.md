@@ -22,6 +22,9 @@ session, and what we learned doing it. Written after the WeatherDreamer set (Nov
    as a detective story opened on the strangest figure and closed on its explanation; the podcast as one listener and
    one image ("a dark room": predict, then correct) returned to at the end; shorts as one idea each with the hook in
    the first line.
+   **Then check every opening against "context first"** ([projects/AGENTS.md](../projects/AGENTS.md) house rules):
+   why it matters, the problem and the question come before any detail, and no piece assumes the viewer saw another
+   (the epiguide `journey` video broke this; the `writer` video got it right). Put the rule in every fork's brief.
 5. **Podcast script first, then start its build in the background** (synthesis + Whisper take ~5-10 min), and send the
    script to an independent fact-checker at the same time (see below). Fixes only re-synthesize changed lines.
 6. **Videos in parallel:** write one video yourself and fork the other (`Agent` with `subagent_type: "fork"`), with a

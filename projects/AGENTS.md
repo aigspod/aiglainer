@@ -35,6 +35,13 @@ Add the piece to the lists in its kind's `AGENTS.md` when you add it.
 
 These are the pod's. The dark /mull/ look and our scores are the default; [docs/STYLES.md](../docs/STYLES.md) says how to change them.
 
+- **Context first, and keep the viewer with you** (owner, Nov 27, 2026). The first 30-60 s set the stage for a
+  newcomer: why this matters in everyday terms, the problem, and the one question the piece answers; only then the
+  hook detail or a figure. Never rely on an earlier episode or video: re-explain any prerequisite in the piece itself.
+  Define each term before using it, one new idea per scene, and signpost every turn ("so far…, but…, so now…"). Check
+  each scene: would a newcomer know why they're looking at this? (The epiguide `writer` video did this well, opening
+  on "good text is running out"; the `journey` cut opened on the Pile's shelves and "the picture from an earlier
+  episode" and lost viewers.)
 - **Endings:** leave 1-2 s after the last line for the picture and music to fade out; set the last scene's `hold`.
 - **Short titles:** 5-6 words at most, on screen (`headline`) and in the upload title.
 - **Music sits well under the host, and moves gently.** Raise it only rarely, on purpose: a title card, a turn, the
