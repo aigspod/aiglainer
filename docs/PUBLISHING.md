@@ -43,6 +43,10 @@ If the call times out on a big file (archive.org did), start the fetch without a
     ⋮ menu → "Upload file" to reach the same modal, then set `#captions-file-loader` as above.
   - If the row still says "English by YouTube (automatic)", open Languages → Edit subtitles: if it shows our timed
     lines, it's saved.
+  - **A cue shorter than about half a second blocks the save** (its times show red; Done closes but the row stays
+    "English by YouTube (automatic)"). Merge such cues into the one before before uploading (Nov 27, 2026: the epiguide
+    `map` short's "shelf.", 0.42 s). Fetch the SRT with a cache-busting query (`?v=` + time) after editing it, or the
+    browser serves the old one.
 - **Publish:** `#next-button` until the Visibility step, click radio `PUBLIC`, then the Publish button (a real click).
   If YouTube says "We're still checking your content", choose **Publish anyway**: the owner prefers not to wait (Nov 26,
   2026); the check usually completes with no issues within minutes.

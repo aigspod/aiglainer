@@ -111,6 +111,7 @@ it's organized and how to commit; each folder has its own `AGENTS.md`. Build any
 | [`epiplexity`](projects/epiplexity/AGENTS.md) | *From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence* (Finzi, Qiu, Jiang et al., 2026, [arXiv:2601.03220](https://arxiv.org/abs/2601.03220)); an aigs pod extra, not a journal-club paper | two ~10-min videos, a ~26-min episode, five shorts, and a small laptop lab (`lab/`) |
 | [`weatherdreamer`](projects/weatherdreamer/AGENTS.md) | *WeatherDreamer: Learning a World Model from Multimodal Earth Observations* (Duffy, Penn, Ballard, Posch & Vandal, 2026, [arXiv:2611.18393](https://arxiv.org/abs/2611.18393)); an aigs pod extra | two videos (8:21 `loop`, 10:41 `trust`), a 22-min episode (ep. 30), five shorts
 | [`audit`](projects/audit/AGENTS.md) | *Auditing Learned Dynamics in Weather Models* (Gu & Last, 2026, [arXiv:2611.25119](https://arxiv.org/abs/2611.25119)); an aigs pod extra | two videos (9:41 `journey`, 7:36 `mesh`), a 20-min episode (ep. 31), five shorts |
+| [`epiguide`](projects/epiguide/AGENTS.md) | *Epiplexity Guided Data Selection and Generation for Out-of-Distribution Generalization* (Su, Potapczynski et al., 2026, [arXiv:2608.11746](https://arxiv.org/abs/2608.11746)); an aigs pod extra, sequel to `epiplexity` | two videos (10:49 `journey`, 10:10 `writer`), an 18-min episode (ep. 32), five shorts, our checks and a toy run |
 | [`examples`](projects/examples/AGENTS.md) | how to use the engine | `videos/light`: a different look from settings alone |
 
 ## Layout
