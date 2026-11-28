@@ -18,6 +18,8 @@ doesn't replace it).
 - `projects/<topic>/{videos,shorts,pods}/<name>/` is one piece, and **[projects/AGENTS.md](projects/AGENTS.md) says how to organize
   and commit them**. Every level has an `AGENTS.md`: read the ones on your path. A video has `project.py` (settings), `narration.py`, `scenes*.py`, `margin_notes.py`,
   `thumbnail.py`, `eqs.py`, `data/`. `projects/lawful/videos/explainer/` is the complete reference video.
+- Before writing any script (video, short or podcast), read [docs/CONTEXT.md](docs/CONTEXT.md): the owner's
+  "context first" rule and the cold-reader pass.
 - `aiglainer/template/` is the starter project copied by `make new`.
 - A project with `KIND = 'podcast'` is an audio-only episode (`episode.py` instead of scenes); see
   [docs/PODCAST.md](docs/PODCAST.md). `projects/lawful/pods/episode/` is the reference episode.

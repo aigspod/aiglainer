@@ -35,13 +35,16 @@ Add the piece to the lists in its kind's `AGENTS.md` when you add it.
 
 These are the pod's. The dark /mull/ look and our scores are the default; [docs/STYLES.md](../docs/STYLES.md) says how to change them.
 
-- **Context first, and keep the viewer with you** (owner, Nov 27, 2026). The first 30-60 s set the stage for a
-  newcomer: why this matters in everyday terms, the problem, and the one question the piece answers; only then the
-  hook detail or a figure. Never rely on an earlier episode or video: re-explain any prerequisite in the piece itself.
-  Define each term before using it, one new idea per scene, and signpost every turn ("so far…, but…, so now…"). Check
-  each scene: would a newcomer know why they're looking at this? (The epiguide `writer` video did this well, opening
-  on "good text is running out"; the `journey` cut opened on the Pile's shelves and "the picture from an earlier
-  episode" and lost viewers.)
+- **Context first, and keep the newcomer with you** (owner, Nov 27, 2026, on the epiguide podcast and `journey`
+  video; full guide: [docs/CONTEXT.md](../docs/CONTEXT.md), read it before drafting). Explain the problem before the
+  paper: the first 30-60 s give the familiar world, the snag and the one plain question (a hook is fine if its point
+  is clear at once; no titles, dataset names or "sequel" in the first 30 s). Lay the one foundation from scratch and
+  never rely on an earlier piece. Concept before label; keep ~3-4 technical terms and translate the rest, as strictly
+  in the results half as in the opening. Story beat first, audit beat second: only the 2-3 caveats that change the
+  verdict stay in the narration (cut the claim, not the hedge). Signpost the logic at act turns. Audio is not video:
+  no geometry or decimal lists by ear. One thread per video. Write the explanation plan first, and run the
+  cold-reader pass before the fact-check. (Good: the `writer` video's opening and toy. Bad: `journey` opening on the
+  Pile and "the picture from an earlier episode"; the podcast's minutes 4-10.)
 - **Endings:** leave 1-2 s after the last line for the picture and music to fade out; set the last scene's `hold`.
 - **Short titles:** 5-6 words at most, on screen (`headline`) and in the upload title.
 - **Music sits well under the host, and moves gently.** Raise it only rarely, on purpose: a title card, a turn, the

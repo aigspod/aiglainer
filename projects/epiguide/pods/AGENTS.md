@@ -37,6 +37,17 @@ nothing", the lazy option compared with EpiSelect, "behaved" for "scored", "two 
 seventeen risky simplifications; all fixed, carried into the topic notes and forwarded to both video forks. Nobody
 has listened to it yet.
 
+## Owner's feedback (Nov 27, 2026)
+
+"The context was lacking... we not assume they follow or understand" (same as for the `journey` video). Two outside
+reviews of this transcript (Gemini 4 Neon high, GPT-6.2 Sol high) are in [../reviews/](../reviews/); what we changed
+is in [docs/CONTEXT.md](../../../docs/CONTEXT.md). In short: the twist came before the stakes ("good text is running
+out" only at 1:29), "this one's a sequel" in line two, next-word prediction never explained, the area, the sliver and
+the grid described by shape for a listener who can't see them, and minutes 4-10 read as a peer review (about fifteen
+caveats, lists of decimals), with jargon returning in the last third (fine-tuning, zero-shot, random weights,
+perplexity). What held up: the scrapbook, "cramming vs learning", "rich, or does it just look like the exam?", and
+the closing return to the lazy option.
+
 ## Published
 
 Nov 27, 2026: archive.org item `epiguide-pod` (uploaded from the aigroup account; `Epiguide_pod.mp3`, 25,609,820

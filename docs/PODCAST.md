@@ -93,24 +93,32 @@ tension; and you write as if speaking to one listener wearing headphones.
 Listeners can't rewind or see a figure, and the voice reads literally, with no emphasis or emotion of its own.
 
 - **Hook in the first 30 seconds.** Open on the puzzle, not the title.
-- **Say where we're going, then signpost every turn** ("Step two, cause."), and tease what's next. Recap after any
-  dense stretch ("Quick recap."), and recap the whole thing at the end.
-- **Short sentences, one idea each.** Follow a long sentence with a short one. Everyday words; define a term the
-  first time it appears and reuse the same word afterwards.
+- **Say where we're going, then signpost the logic at each turn**: what we now know, what's open, why the next step
+  follows (not just "Now, step two"). Recap after any dense stretch ("Quick recap."), and recap the whole thing at
+  the end.
+- **Short sentences, one idea each.** Follow a long sentence with a short one. Everyday words; give the idea
+  before its name, keep only the few names you need, and reuse the same word afterwards.
 - **Emphasis comes from wording**: a short sentence on its own ("They're not."), a pause before a reveal
   (`, 0.6`), repetition of the key three words.
 - **Sound like a person.** Normal transitions ("Okay.", "Here's the catch.", "Now, the physics."), the occasional
   aside and opinion ("Now the part I like most"), and admitting what's unclear.
-- **No visuals.** Describe what a figure shows in words; never "as you can see". Spell out numbers and symbols.
+- **No visuals.** Never "as you can see", "look at", or a curve, grid or shaded area described by its shape: say
+  what it means, in time and experience ("mistakes the model makes along the way but outgrows"). Spell out numbers
+  and symbols, one number per breath, rounded, with a scale and a baseline; never a list of decimals.
+- **Context first** ([CONTEXT.md](CONTEXT.md)): the problem before the paper, the foundation from scratch (no
+  "sequel"), concept before label, ~3-4 technical terms, only verdict-changing caveats aloud, a mid-show reset in a
+  two-act episode. Write the podcast from the topic notes, never by adapting a video script.
 - **Questions for the room** go at the ends of sections, never mid-explanation, and stay brief: evidence on embedded
   reflection prompts is mixed, and they can break the flow (Menon et al. 2025). Repeat them all in the wrap-up.
 - **Budget ~150–160 words per minute** (see Pacing above).
 
 ## Review before building
 
-Have the script reviewed before synthesizing: one adversarial reviewer checks every claim against the source (numbers,
-hedges the source makes, simplifications that become false), another checks tone, clarity for beginners and how
-well it sets up the discussion. The ear reviewer also checks:
+Have the script reviewed before synthesizing. First the **cold-reader pass** ([CONTEXT.md](CONTEXT.md)): a fresh agent
+given only the script, playing a newcomer who can't see or rewind, stopping at ~220 and ~450 words to say what the
+piece is about; revise once. Then one adversarial reviewer checks every claim against the source (numbers, hedges the
+source makes, simplifications that become false); fix by simplifying, not by stacking qualifiers. The ear reviewer
+also checks:
 
 - Is there a hook in the first 30 seconds, and one question carried through to a payoff?
 - Does it talk to one listener ("you"), with no invented personal anecdotes?

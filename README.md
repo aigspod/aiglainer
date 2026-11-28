@@ -92,6 +92,7 @@ folder (see the project's `extract_paper.py`). Run `make doctor` any time to see
 - **[docs/PODCAST.md](docs/PODCAST.md)**: audio-only episodes (`KIND = 'podcast'`): scripts, hosts, pronunciation, writing for the ear.
 - **[sketches/scores/](sketches/scores/README.md)**: the prototypes of five score styles after music we love (Richter, Jarrett, Martin Roth, Hammock), now `MUSIC['style']` options.
 - **[docs/NEW_VIDEO.md](docs/NEW_VIDEO.md)**: making a new video step by step (written for a paper; most steps apply to any topic).
+- **[docs/CONTEXT.md](docs/CONTEXT.md)**: context first: keeping a newcomer with us (explanation plan, opening template, the cold-reader pass). Read before writing any script.
 - **[docs/PLAYBOOK.md](docs/PLAYBOOK.md)**: one paper to a whole set (videos with different angles, shorts, an episode) in one session, and what we learned.
 - **[docs/PUBLISHING.md](docs/PUBLISHING.md)**: uploading to YouTube and archive.org and adding the episode to the feed.
 - **[AGENTS.md](AGENTS.md)**: orientation and ground rules for AI agents (and people) picking up the work.

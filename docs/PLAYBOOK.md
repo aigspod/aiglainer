@@ -22,9 +22,10 @@ session, and what we learned doing it. Written after the WeatherDreamer set (Nov
    as a detective story opened on the strangest figure and closed on its explanation; the podcast as one listener and
    one image ("a dark room": predict, then correct) returned to at the end; shorts as one idea each with the hook in
    the first line.
-   **Then check every opening against "context first"** ([projects/AGENTS.md](../projects/AGENTS.md) house rules):
-   why it matters, the problem and the question come before any detail, and no piece assumes the viewer saw another
-   (the epiguide `journey` video broke this; the `writer` video got it right). Put the rule in every fork's brief.
+   **Then apply [CONTEXT.md](CONTEXT.md)** (context first): write each piece's explanation plan (audience, problem,
+   question, mental model, payoff) before its narration; a two-part paper gets one thread per video; the podcast is
+   written from the topic notes, not from a video script. Put CONTEXT.md in every fork's brief. Before any build, run
+   the cold-reader pass on each script (podcast and videos; shorts' first lines too) and revise once.
 5. **Podcast script first, then start its build in the background** (synthesis + Whisper take ~5-10 min), and send the
    script to an independent fact-checker at the same time (see below). Fixes only re-synthesize changed lines.
 6. **Videos in parallel:** write one video yourself and fork the other (`Agent` with `subagent_type: "fork"`), with a
@@ -48,7 +49,10 @@ in the WeatherDreamer episode but eight real problems. Expect these kinds every 
 - **Hedges dropped** ("ignores" for a gain of 0.1-0.26; "better calibrated" without "all three still overconfident").
 - **Caveats that cut only one way**: list the ones that favour the baseline too.
 - **Missing prior work** that makes the novelty claim sound bigger than it is.
-Apply the fixes to every piece, not only the one checked.
+Apply the fixes to every piece, not only the one checked. **Fix by simplifying, not by stacking qualifiers:** epiguide's
+seventeen fixed "risky simplifications" made the podcast denser and harder to follow. If a sentence needs several
+hedges to be true, say a simpler true thing or move the detail to the show notes; keep only the caveats that change
+the verdict in the narration ([CONTEXT.md](CONTEXT.md), rule 5).
 
 ## Figures
 
