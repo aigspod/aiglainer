@@ -1,0 +1,84 @@
+[
+ {
+  "scene": "SwapPlanet",
+  "i": 0,
+  "v": 0.2,
+  "text": "Researchers swapped a planet's whole ocean for a different one. The AI didn't seem to notice.",
+  "say": "Researchers swapped a planet's whole ocean for a different one. The AI didn't seem to notice.",
+  "file": "cache/be9afaf7613fe251.wav",
+  "paced": true,
+  "dur": 6.651,
+  "heard": "Researchers swapped a planet's whole ocean for a different one. The AI didn't seem to notice.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapPlanet",
+  "i": 1,
+  "v": 6.0,
+  "text": "It's a tiny, made-up planet. Eight slow numbers play the ocean, and they drive a crowd of fast ones, the air.",
+  "say": "It's a tiny, made-up planet. Eight slow numbers play the ocean, and they drive a crowd of fast ones, the air.",
+  "file": "cache/a8ab185a00cca9b0.wav",
+  "paced": true,
+  "dur": 8.181,
+  "heard": "It's a tiny, made-up planet. Eight slow numbers play the ocean, and they drive a crowd of fast ones the air.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapPlanet",
+  "i": 2,
+  "v": 12.5,
+  "text": "The AI plays the air. It's shown the ocean, and predicts the next step.",
+  "say": "The AI plays the air. It's shown the ocean, and predicts the next step.",
+  "file": "cache/d306183b92faf5fd.wav",
+  "paced": true,
+  "dur": 5.661,
+  "heard": "The AI plays the air. It's shown the ocean and predicts the next step.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapCurves",
+  "i": 0,
+  "v": 0.3,
+  "text": "Now drop in a different ocean, mid-run. The true air plunges almost at once.",
+  "say": "Now drop in a different ocean, mid-run. The true air plunges almost at once.",
+  "file": "cache/ece8f6996f6f7b0b.wav",
+  "paced": true,
+  "dur": 6.186,
+  "heard": "Now drop in a different ocean, mid-run. The true air plunges almost at once.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapCurves",
+  "i": 1,
+  "v": 6.6,
+  "text": "The AI carries on as if the old ocean were still there, for about fifty steps.",
+  "say": "The AI carries on as if the old ocean were still there, for about fifty steps.",
+  "file": "cache/d573387682ac4ccc.wav",
+  "dur": 6.05,
+  "heard": "The AI carries on as if the old ocean were still there, for about 50 steps.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapCurves",
+  "i": 2,
+  "v": 12.5,
+  "text": "One reason: the ocean leaves its mark on the air. In training, the AI could read that mark, and hardly needed to look at the ocean itself.",
+  "say": "One reason: the ocean leaves its mark on the air. In training, the AI could read that mark, and hardly needed to look at the ocean itself.",
+  "file": "cache/46e38b89c3d3656f.wav",
+  "paced": true,
+  "dur": 10.106,
+  "heard": "One reason, the ocean leaves its mark on the air. In training, the AI could read that mark and hardly needed to look at the ocean itself.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapCurves",
+  "i": 3,
+  "v": 20.5,
+  "text": "The full story is in the long video.",
+  "say": "The full story is in the long video.",
+  "file": "cache/832e4c784d77b6b5.wav",
+  "dur": 3.2,
+  "heard": "The full story is in the long video.",
+  "wer": 0.0
+ }
+]

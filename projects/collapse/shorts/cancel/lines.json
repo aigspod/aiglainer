@@ -1,0 +1,90 @@
+[
+ {
+  "scene": "CancelPush",
+  "i": 0,
+  "v": 0.2,
+  "text": "Researchers built the right physics into an AI. And the AI learned to cancel it.",
+  "say": "Researchers built the right physics into an AI. And the AI learned to cancel it.",
+  "file": "cache/d21f478897b40ba4.wav",
+  "dur": 5.875,
+  "heard": "Researchers built the right physics into an AI, and the AI learned to cancel it.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CancelPush",
+  "i": 1,
+  "v": 5.2,
+  "text": "It plays the air on a tiny, made-up planet, where we know exactly how hard the ocean pushes.",
+  "say": "It plays the air on a tiny, made-up planet, where we know exactly how hard the ocean pushes.",
+  "file": "cache/44c567437e57459a.wav",
+  "dur": 6.5,
+  "heard": "It plays the air on a tiny, made-up planet, where we know exactly how hard the ocean pushes.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CancelPush",
+  "i": 2,
+  "v": 11.4,
+  "text": "Trained the usual way, it feels about a third of that push.",
+  "say": "Trained the usual way, it feels about a third of that push.",
+  "file": "cache/1fe2b383b7f25afe.wav",
+  "dur": 4.275,
+  "heard": "Train the usual way. It feels about a third of that push.",
+  "wer": 0.083
+ },
+ {
+  "scene": "CancelBars",
+  "i": 0,
+  "v": 0.2,
+  "text": "So they gave it a helper, which adds exactly the right push from the ocean. But the AI could still see the ocean, too.",
+  "say": "So they gave it a helper, which adds exactly the right push from the ocean. But the AI could still see the ocean, too.",
+  "file": "cache/a02ccebaad1dacc6.wav",
+  "dur": 8.075,
+  "heard": "So they gave it a helper, which adds exactly the right push from the ocean. But the AI could still see the ocean, too.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CancelBars",
+  "i": 1,
+  "v": 7.2,
+  "text": "In training, it learned to aim low, and canceled more than half of that push.",
+  "say": "In training, it learned to aim low, and canceled more than half of that push.",
+  "file": "cache/15825dc0078706fc.wav",
+  "dur": 5.35,
+  "heard": "In training, it learned to aim low and canceled more than half of that push.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CancelBars",
+  "i": 2,
+  "v": 12.3,
+  "text": "Why? Part of the air is hidden from it, and the weaker answer makes slightly better forecasts.",
+  "say": "Why? Part of the air is hidden from it, and the weaker answer makes slightly better forecasts.",
+  "file": "cache/ed018ecb795dc40e.wav",
+  "dur": 6.175,
+  "heard": "Why? Part of the air is hidden from it, and the weaker answer makes slightly better forecasts.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CancelBars",
+  "i": 3,
+  "v": 18.0,
+  "text": "Hide the ocean from it, and the response comes out right. But for that, you need to know the answer already.",
+  "say": "Hide the ocean from it, and the response comes out right. But for that, you need to know the answer already.",
+  "file": "cache/a733b9b9a8a5f519.wav",
+  "dur": 7.225,
+  "heard": "Hide the ocean from it, and the response comes out right. But for that, you need to know the answer already.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CancelBars",
+  "i": 4,
+  "v": 26.5,
+  "text": "What else did they try? See the full video.",
+  "say": "What else did they try? See the full video.",
+  "file": "cache/fc651354bfc5f226.wav",
+  "dur": 3.25,
+  "heard": "What else did they try? See the full video.",
+  "wer": 0.0
+ }
+]

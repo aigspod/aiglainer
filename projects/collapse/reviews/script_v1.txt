@@ -1,0 +1,128 @@
+## Cold open
+Imagine a computer program that plays the part of the Earth's atmosphere.
+You give it the weather right now, and it gives you the weather a few hours later. Feed that back in, and it takes another step, and another, until it has dreamed up years of weather.
+There are AI models that do this today, and they're fast. So fast that scientists would love to use them as a laboratory. A place to try things you can't try on the real planet.
+Here's the kind of thing I mean. Reach in, and warm the ocean. Then watch what the air does.
+That's a question about El Niño. It's a question about a warmer world.
+And you'd expect a model that forecasts beautifully to get it right. After all, the ocean is one of the things it's shown.
+But a new paper gives us a reason to worry. A model like this can forecast beautifully, and hardly be listening to the ocean at all.
+So how can a model be right about what comes next, and wrong about what causes it? That's our question today.
+
+## Welcome
+Hi, and welcome.
+The paper is by Elizabeth Barnes and Lucas Howard at Boston University, and Karen McKinnon at Johns Hopkins. It came out this week, as a preprint, so other scientists haven't formally reviewed it yet.
+We'll start in an ordinary room, because the whole idea fits in one. Then we'll visit a tiny made-up planet, where the right answer is known. Then we'll see what fixes the problem, and what the fix breaks.
+We also rebuilt a small piece of the experiment ourselves, and I'll tell you what we found.
+
+## The room and the stove
+So, picture a room in winter. In the corner there's a big, heavy, iron stove. It warms up slowly, and it cools down slowly.
+In the middle of the room sits a guesser. The guesser has one job. Every minute, look at the thermometer, look at the stove, and guess what the thermometer will say a minute from now.
+At first the guesses are terrible. But after each one, the guesser sees the true answer, and adjusts. Guess, check, adjust. Thousands of times.
+That's how these AI models learn, too. Nobody tells them any physics. They see a long record of the past, and practice predicting the next step until the mistakes get small.
+In our story, the room is the atmosphere, and the stove is the ocean. Slow, heavy, and quietly in charge.
+After enough practice, our guesser is superb. And now you ask a different sort of question.
+What happens if I reach over and turn the stove up?
+Notice that this isn't a forecast. Nobody asked what usually happens next. You asked what your hand on the dial would do. The first kind of question is about watching. The second is about acting.
+And practice at the first doesn't have to make you any good at the second.
+
+## A tiny planet
+To catch a model making this mistake, you need to know the right answer. On the real Earth, we mostly don't. Nobody can nudge the Pacific, rewind, and try again.
+So the authors use a toy planet. It's a famous set of equations from Edward Lorenz, one of the founders of chaos theory.
+It has just eight slow numbers, arranged in a ring. Those play the ocean. Each one drives a crowd of fast, jittery numbers around it. Those play the atmosphere.
+It isn't the Earth, and the authors are careful to say so. But it's chaotic, the two parts push on each other, and here's the beauty of it. You have the equations. So you can nudge one piece of ocean, and compute exactly how the air should respond.
+Then they train AI models on a record of this planet. The model sees the air and the ocean now, and predicts the air one small step later. And like a real climate model, it only sees a blurred version of the air. The finest details are averaged away. Remember that blur. It matters later.
+
+## Passing every test
+First, they give the models the usual exams, the kind people give real ones.
+Does it predict the next step? Yes, better than assuming nothing changes.
+When the ocean is high, is the air high too, by the right amount? Yes. Almost exactly the right amount.
+When the ocean has a big warm spell, the toy version of an El Niño, does the air look right? Yes again.
+You would sign off on this model. I would.
+Then they try something sneaky. They train the same model again, and this time they hide the ocean from it completely. It never sees the stove.
+And its next-step forecasts are almost as good.
+That's a strange result. In this planet, the ocean drives the air. It's right there in the equations. How can you throw away the driver, and barely notice?
+
+## The poke
+So now, the real exam. Nudge the ocean, hold the air exactly as it was, and see how much the model's next step changes.
+Call the true response one hundred percent. The standard model gives thirty-four.
+It feels about a third of the push it should.
+Then they make the model better. They let it see two moments of air instead of one, now and just before, which many of the best weather models do. And its forecast error drops, by more than five times.
+Its response to the ocean drops too. To about eleven percent.
+Let that sit for a second. The better forecaster is the worse experimenter.
+They tried other designs, including the kind of network behind today's chatbots. Every one kept less than half of the true response. The authors call this causal collapse.
+My favourite test is the swap. In the middle of a run, they yank out the whole ocean, and drop in a completely different one. The true air reacts almost at once. The model carries on as if nothing had happened. It keeps following the old ocean, one that no longer exists, for about fifty steps.
+It's as if you put the stove out, and the guesser kept saying: still warm, still warm, still warm.
+
+## The stove leaves a mark
+Why? There are two reasons, and the first one you may have guessed already.
+Go back to the room. The stove has been warming that air for hours. So the air already tells you about the stove. If the room is toasty, the stove must be hot. Our guesser can read the thermometer, and never turn around.
+The authors call this an imprint. The ocean has left its mark on every snapshot of the air.
+They measured how strong that mark is. Show a network only the blurred air, and ask it to work out the ocean. It can recover about ninety-four percent of the ocean's ups and downs.
+So when you also hand the model the ocean itself, that's mostly old news. Only a sliver is new. And practice rewards good guesses, not good reasons. If ignoring the stove costs almost nothing, nothing pushes the model to look.
+That's also why two moments of air make things worse. With two glances at the thermometer, you can see which way it's heading. Now you need the stove even less.
+One thing to keep in mind. For forecasting, this is wonderful. The authors say it's part of why these models work so well. The ocean's influence comes free, baked into the air. It only hurts when you reach for the dial.
+
+## The window you cannot see
+If that were the whole story, there'd be an easy cure. Practice longer, squeeze out that last sliver, and the model would learn the stove's true strength.
+The second reason is stranger. And to me, it's the heart of the paper.
+Put some windows in the room. But put them behind our guesser, where they can't be seen. And suppose the people who live here do what people do. When the stove runs hot, they tend to crack a window.
+Now look at the record from the guesser's chair. The stove runs hot, and the room warms up only a little. Every time. The stove's push is real, and a hidden draft cancels part of it.
+So what should a good guesser learn? That a hot stove means a little warming. And as a forecast, that's correct! It's the most accurate guess you could make.
+But it isn't what the stove does. If you turn up the dial yourself, and nobody has touched the window, the room will warm a lot more than the guesser says.
+That's what the blur does on the toy planet. The fine details of the air are hidden, and when the ocean is high, those hidden details tend to pull the other way. So the model treats the ocean as a clue about what it can't see.
+Statisticians have known this trap for a long time. They call it omitted-variable bias. Leave something out, and whatever travels with it takes the blame, or the credit.
+And here's the unsettling part. The authors took a model that already had the right answer, close to a hundred percent, and simply let it keep practicing on the record. Within a few passes through the data, it had slid to about fifty-eight.
+Practice didn't fail to teach it the truth. Practice pulled it away from the truth, because the truth made slightly worse forecasts.
+
+## Six good ideas
+Let's take stock. We have a model that reads the stove's mark in the air, and treats the stove as a clue about hidden windows. Both habits make it a better forecaster. Both make it a poor laboratory. So, how would you fix it?
+The authors try six sensible ideas. I'll give you three.
+More data. They gave it seventeen times more. Barely a change. And now you can see why. It's more of the same record, with the same open windows.
+One network for both, ocean and air together, so it learns the whole system. That came out slightly worse.
+And the one climate scientists might reach for first. Train on runs where the ocean is fixed in advance, and the air can't push back on it. No change. The air can't change the stove any more, but the stove still warms the air. The mark is still there.
+None of the six gets past half of the true response.
+There's even a seventh, and I love it. Write the true rule on the wall. Build the correct push from the ocean right into the model, so it can't be missed. But leave the stove in view.
+The model learns to subtract it.
+It finds its own way to look at the stove, and cancels most of the physics you gave it, because the record rewards the weaker answer. Take the stove out of view, so the rule on the wall is all it has, and then it works.
+But that needs you to know the answer already. And if you knew the answer, you might not need the model.
+
+## Roll the dice
+So here's the fix that doesn't need the answer. Go back to the room, and take the dial away from the people who live there. Every minute, roll dice, and set the stove to whatever comes up.
+It's a ridiculous way to heat a house. But look what it does to the record. Yesterday's air says nothing about the stove's next setting. And nobody has time to answer it by opening a window. The only way to guess well is to look at the stove, and learn what it truly does.
+That's what the authors do to their planet. They take the ocean's history, shuffle it like a deck of cards, and run the equations again, with the ocean jumping to a random state at every step. They train a fresh model on that.
+The response comes back. From thirty-four percent, to about ninety-seven. And when you swap the ocean, the model notices right away.
+Notice what that took. Not a cleverer network. Not a longer record. Someone had to go back to the planet, and touch the dial.
+You can't shuffle the history we already have. By the time you get it, the marks are already in it. You have to run the world again, and for that you need a model built from physics.
+It's the same reason doctors run trials. You can watch for a very long time who takes a medicine, and who gets better. At some point, you have to flip a coin.
+
+## The catch
+It would be a lovely place to stop. But there's a catch, and it's tucked into the discussion.
+All those percentages are about the very next step. Suppose you turn the ocean up and hold it there, for hundreds of steps. That's closer to what we mean by a warmer world.
+The ordinary model slowly catches up. The held ocean leaves its mark on the air, and the model reads the mark. In the end it gets to sixty percent of the true response, or about eighty for the version that sees two moments.
+And the dice-trained model, the one that was right at step one? It sails past. It ends up at about one and a half times the true response.
+Right about the first minute. Wrong about the evening.
+The authors say plainly that they don't know why. It only happens when part of the air is hidden. Give the model every detail, and the overshoot goes away.
+Our room suggests a reason, though it's a guess, and it's ours. In the dice house, the stove never stays hot long enough for anyone to open a window. So the model never learns that people do.
+OURS_PLACEHOLDER
+
+## What about the real ones?
+So, does this happen in the AI models people use for the real Earth?
+The honest answer is that nobody has shown it cleanly. A toy planet can't tell you how big the problem is for us. In the real atmosphere, the hidden part might even push the other way, and make a model too sensitive.
+But the authors point to some suspicious signs. One well-known AI atmosphere was connected to a full ocean model, and its El Niño came out extremely weak. Several AI models, asked about a uniformly warmer ocean, warmed too little, and even cooled over land.
+Those could have other causes. The authors don't claim this explains everything. They do believe it's lurking in every model of this kind. I'd put it more gently. Any of them could have it, and the usual tests wouldn't tell you.
+There's an encouraging example, too. One team had a model that misbehaved when the ocean was warmed, because in its training data, ocean temperature and carbon dioxide rose together. They added simulations where the two varied separately, and that fixed it. That's the dice idea, in a gentler form.
+And it hints at a middle road. You may not need a whole world run by dice. Perhaps a modest number of small, careful nudges in a physics model, mixed in with ordinary history, would be enough. This paper doesn't test that. I hope someone does.
+
+## Watching and acting
+Let's gather it up.
+An AI model trained on the past can learn to read the marks that causes leave behind. That makes it a superb forecaster. It doesn't make it a laboratory.
+First, the mark makes the cause look like old news. Then, whatever is hidden turns the cause into a clue. And more of the same record fixes neither one completely.
+What helps is acting. Somebody has to reach into a world, change one thing, and write down what happens.
+Here are a few things to think about.
+If a model predicts almost perfectly, but answers what-if questions wrongly, has it learned how the world works?
+If you could run only a handful of experiments on a climate model, which dial would you touch first?
+And where else do we trust something that has only ever watched, to tell us what would happen if we acted?
+Back to the room.
+The guesser is still there, eyes on the thermometer, right almost every time. If all you want to know is how warm it will be in a minute, ask away.
+But if you're about to put your hand on the dial, ask one more thing first. Has anyone ever made you turn around, and look at the stove?
+Thanks for listening.

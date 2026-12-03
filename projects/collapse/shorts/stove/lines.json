@@ -1,0 +1,84 @@
+[
+ {
+  "scene": "StoveRoom",
+  "i": 0,
+  "v": 0.2,
+  "text": "The most accurate guess can be the wrong answer.",
+  "say": "The most accurate guess can be the wrong answer.",
+  "file": "cache/df71f3f2a5cf09a2.wav",
+  "dur": 3.575,
+  "heard": "The most accurate guess can be the wrong answer.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StoveRoom",
+  "i": 1,
+  "v": 4.3,
+  "text": "Picture a room with a big, slow stove. A guesser watches both the stove and the thermometer, and predicts the next minute.",
+  "say": "Picture a room with a big, slow stove. A guesser watches both the stove and the thermometer, and predicts the next minute.",
+  "file": "cache/0b31aacc811b2b96.wav",
+  "paced": true,
+  "dur": 8.573,
+  "heard": "Picture a room with a big, slow stove. A guesser watches both the stove and the thermometer and predicts the next minute.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StoveRoom",
+  "i": 2,
+  "v": 12.0,
+  "text": "The stove is roaring, yet the thermometer reads only eighteen. Something unseen must be cooling the room. Probably an open window.",
+  "say": "The stove is roaring, yet the thermometer reads only eighteen. Something unseen must be cooling the room. Probably an open window.",
+  "file": "cache/ef2310d534e53350.wav",
+  "paced": true,
+  "dur": 9.797,
+  "heard": "The stove is roaring, yet the thermometer reads only 18. Something unseen must be cooling the room, probably an open window.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StoveRoom",
+  "i": 3,
+  "v": 19.3,
+  "text": "So the guesser expects only a little warming. As a forecast, that's a good bet.",
+  "say": "So the guesser expects only a little warming. As a forecast, that's a good bet.",
+  "file": "cache/ce24ea1c9c94214d.wav",
+  "paced": true,
+  "dur": 5.928,
+  "heard": "So the guesser expects only a little warming. As a forecast, that's a good bet.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StoveDial",
+  "i": 0,
+  "v": 0.5,
+  "text": "But turn up the stove yourself, and the window stays as it was. The room warms more than the guess.",
+  "say": "But turn up the stove yourself, and the window stays as it was. The room warms more than the guess.",
+  "file": "cache/daedf1025f2bf493.wav",
+  "paced": true,
+  "dur": 7.229,
+  "heard": "But turn up the stove yourself and the window stays as it was. The room warms more than the guests.",
+  "wer": 0.05
+ },
+ {
+  "scene": "StovePlanet",
+  "i": 0,
+  "v": 0.3,
+  "text": "In a new study, AI models playing the air on a tiny, made-up planet fell into this trap. The stove is the ocean. The window is fine detail in the air that the AI can't see.",
+  "say": "In a new study, AI models playing the air on a tiny, made-up planet fell into this trap. The stove is the ocean. The window is fine detail in the air that the AI can't see.",
+  "file": "cache/db616598c5fe0dbd.wav",
+  "paced": true,
+  "dur": 12.778,
+  "heard": "In a new study, AI models playing the air on a tiny, made-up planet fell into this trap. The stove is the ocean. The window is fine detail in the air that the AI can't see.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StovePlanet",
+  "i": 1,
+  "v": 10.0,
+  "text": "The full story is in the long video.",
+  "say": "The full story is in the long video.",
+  "file": "cache/832e4c784d77b6b5.wav",
+  "dur": 3.2,
+  "heard": "The full story is in the long video.",
+  "wer": 0.0
+ }
+]

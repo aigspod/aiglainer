@@ -1,0 +1,90 @@
+[
+ {
+  "scene": "WorseOne",
+  "i": 0,
+  "v": 0.2,
+  "text": "The better this AI got at forecasting, the worse it got at answering: what if?",
+  "say": "The better this AI got at forecasting, the worse it got at answering: what if?",
+  "file": "cache/77f5345d5fd35298.wav",
+  "dur": 5.475,
+  "heard": "The better this AI got at forecasting, the worse it got at answering. What if?",
+  "wer": 0.0
+ },
+ {
+  "scene": "WorseOne",
+  "i": 1,
+  "v": 5.0,
+  "text": "It plays the air on a tiny, made-up planet, where the ocean drives the air, and the right answer can be computed.",
+  "say": "It plays the air on a tiny, made-up planet, where the ocean drives the air, and the right answer can be computed.",
+  "file": "cache/e7fd03de7c613409.wav",
+  "dur": 7.85,
+  "heard": "It plays the air on a tiny, made-up planet, where the ocean drives the air, and the right answer can be computed.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WorseOne",
+  "i": 2,
+  "v": 11.2,
+  "text": "Show it one snapshot of the air, then nudge the ocean. It responds with about a third of what it should.",
+  "say": "Show it one snapshot of the air, then nudge the ocean. It responds with about a third of what it should.",
+  "file": "cache/fc861b9374c1082e.wav",
+  "dur": 6.95,
+  "heard": "Show it one snapshot of the air, then nudge the ocean. It responds with about a third of what it should.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WorseTwo",
+  "i": 0,
+  "v": 0.2,
+  "text": "Now show it two snapshots, so it can tell where the air is heading.",
+  "say": "Now show it two snapshots, so it can tell where the air is heading.",
+  "file": "cache/4f4778126d738ecb.wav",
+  "dur": 4.55,
+  "heard": "Now show it to snapshots so it can tell where the air is heading.",
+  "wer": 0.071
+ },
+ {
+  "scene": "WorseTwo",
+  "i": 1,
+  "v": 4.0,
+  "text": "Its typical forecast error drops by more than half.",
+  "say": "Its typical forecast error drops by more than half.",
+  "file": "cache/ae8c54f9bade3b05.wav",
+  "dur": 3.825,
+  "heard": "Its typical forecast error drops by more than half.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WorseTwo",
+  "i": 2,
+  "v": 8.4,
+  "text": "And its response to the ocean? Down to about eleven percent.",
+  "say": "And its response to the ocean? Down to about eleven percent.",
+  "file": "cache/fda1a452e56bfc3d.wav",
+  "dur": 4.625,
+  "heard": "and its response to the ocean, down to about 11%.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WorseTwo",
+  "i": 3,
+  "v": 13.3,
+  "text": "The more the air tells it, the less it needs the ocean. Fine for a forecast. Not for asking what happens if the ocean warms.",
+  "say": "The more the air tells it, the less it needs the ocean. Fine for a forecast. Not for asking what happens if the ocean warms.",
+  "file": "cache/d4608988b4d9c857.wav",
+  "dur": 8.625,
+  "heard": "The more the air tells it, the less it needs the ocean. Fine for a forecast, not for asking what happens if the ocean warms.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WorseTwo",
+  "i": 4,
+  "v": 21.5,
+  "text": "See why, and what helps, in the full video.",
+  "say": "See why, and what helps, in the full video.",
+  "file": "cache/bde6ebf917b6386f.wav",
+  "dur": 3.2,
+  "heard": "See why and what helps in the full video.",
+  "wer": 0.0
+ }
+]

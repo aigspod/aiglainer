@@ -1,0 +1,82 @@
+[
+ {
+  "scene": "DiceMark",
+  "i": 0,
+  "v": 0.2,
+  "text": "To teach an AI what the ocean really does, researchers scrambled the ocean.",
+  "say": "To teach an AI what the ocean really does, researchers scrambled the ocean.",
+  "file": "cache/46e805970c3c89fd.wav",
+  "dur": 5.8,
+  "heard": "To teach an AI what the ocean really does, researchers scrambled the ocean.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DiceMark",
+  "i": 1,
+  "v": 5.0,
+  "text": "Their AI plays the air on a tiny, made-up planet. Trained on ordinary history, it gives about a third of the right response to a nudge.",
+  "say": "Their AI plays the air on a tiny, made-up planet. Trained on ordinary history, it gives about a third of the right response to a nudge.",
+  "file": "cache/77c661d6a36255d8.wav",
+  "paced": true,
+  "dur": 9.862,
+  "heard": "Their AI plays the air on a tiny, made-up planet. Trained on ordinary history, it gives about a third of the right response to a nudge.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DiceShuffle",
+  "i": 0,
+  "v": 0.2,
+  "text": "So they shuffled the ocean's history like a deck of cards, and ran the air's equations again, with a random ocean at every step.",
+  "say": "So they shuffled the ocean's history like a deck of cards, and ran the air's equations again, with a random ocean at every step.",
+  "file": "cache/da37c6424b5ec461.wav",
+  "dur": 9.4,
+  "heard": "So they shuffled the ocean's history like a deck of cards and ran the air's equations again with a random ocean at every step.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DiceShuffle",
+  "i": 1,
+  "v": 7.8,
+  "text": "Now the air says nothing about the ocean's next state. The AI has to look.",
+  "say": "Now the air says nothing about the ocean's next state. The AI has to look.",
+  "file": "cache/3a4f05eea125fac6.wav",
+  "paced": true,
+  "dur": 5.941,
+  "heard": "Now the air says nothing about the ocean's next state. The AI has to look.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DiceBars",
+  "i": 0,
+  "v": 0.4,
+  "text": "Its response jumps to about ninety-seven percent, for a small price in forecast error.",
+  "say": "Its response jumps to about ninety-seven percent, for a small price in forecast error.",
+  "file": "cache/4d4bd2443a4e0d7c.wav",
+  "dur": 6.675,
+  "heard": "Its response jumps to about 97% for a small price in forecast error.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DiceBars",
+  "i": 1,
+  "v": 7.2,
+  "text": "But there's a catch. Keep the ocean one notch higher, and this AI ends up at one and a half times the true response. The authors don't know why yet.",
+  "say": "But there's a catch. Keep the ocean one notch higher, and this AI ends up at one and a half times the true response. The authors don't know why yet.",
+  "file": "cache/c0490f830914d544.wav",
+  "paced": true,
+  "dur": 10.928,
+  "heard": "But there's a catch. Keep the ocean one notch higher, and this AI ends up at one and a half times the true response. The authors don't know why yet.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DiceBars",
+  "i": 2,
+  "v": 19.0,
+  "text": "The full story is in the long video.",
+  "say": "The full story is in the long video.",
+  "file": "cache/832e4c784d77b6b5.wav",
+  "dur": 3.2,
+  "heard": "The full story is in the long video.",
+  "wer": 0.0
+ }
+]
