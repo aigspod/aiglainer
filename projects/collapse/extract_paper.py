@@ -33,7 +33,12 @@ def main():
     X, Yx, Yy = lin(219.7, 0, 370.8, 120), lin(153.6 - .9, 0, 93.2 - .9, 15), lin(284.4 - .9, 0, 244.2 - .9, .2)
     f9 = dict(X_noswap=pts(d[16], X, Yx), X_swap=pts(d[17], X, Yx), Y_truth_noswap=pts(d[33], X, Yy),
               Y_truth_swap=pts(d[34], X, Yy), Y_standard=pts(d[35], X, Yy), Y_shuffled=pts(d[36], X, Yy))
+    d = doc[13].get_drawings()                                      # Fig. 14: dot centres, shifted 0.65 to match the printed 34.0 / 102.6 / 11.5 / 86.5
+    V = lambda i: round((249.8 - .9 - (d[i]['rect'].y0 + d[i]['rect'].y1) / 2) * 25 / 37.02 + .65, 1)
+    f14 = dict(note='sensitivity retained vs coarsening factor; factors 2 and 8 are read off the vector figure (about +/- 1)', factor=[1, 2, 4, 8],
+               s1=[102.6, V(34), 34.0, V(36)], s2=[86.5, V(59), 11.5, V(61)])
     out = dict(
+        fig14=f14,
         fig8=dict(note='held +1 in one X: ring-summed region-mean Y response vs emulator step', **f8),
         fig9=dict(note='X swap at step 0: means over 492 cases; emulators are 1-state', **f9),
         fig5=dict(note='MSE, % of Y variance (printed labels)', coarse_1step=dict(persistence=3.32, s1=3.07, s1_noX=3.12, s2=.56, s2_noX=.58),

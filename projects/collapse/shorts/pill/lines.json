@@ -1,0 +1,79 @@
+[
+ {
+  "scene": "PillClinic",
+  "i": 0,
+  "v": 0.2,
+  "text": "An AI read all the hospital charts, and decided that a good pill hardly helps.",
+  "say": "An AI read all the hospital charts, and decided that a good pill hardly helps.",
+  "file": "cache/50cf0a85ee0fd092.wav",
+  "dur": 6.1,
+  "heard": "An AI read all the hospital charts and decided that a good pill hardly helps.",
+  "wer": 0.0
+ },
+ {
+  "scene": "PillClinic",
+  "i": 1,
+  "v": 5.2,
+  "text": "This is our made-up clinic. Every dot is a patient. The charts say each pill adds about three points.",
+  "say": "This is our made-up clinic. Every dot is a patient. The charts say each pill adds about three points.",
+  "file": "cache/d11704d45941a690.wav",
+  "dur": 6.975,
+  "heard": "This is our made-up clinic. Every dot is a patient. The charts say each pill adds about three points.",
+  "wer": 0.0
+ },
+ {
+  "scene": "PillClinic",
+  "i": 2,
+  "v": 16.5,
+  "text": "But we built this clinic, and each pill really adds ten.",
+  "say": "But we built this clinic, and each pill really adds ten.",
+  "file": "cache/7c5dbdda46e3a828.wav",
+  "dur": 4.075,
+  "heard": "But we built this clinic, and each pill really adds 10.",
+  "wer": 0.0
+ },
+ {
+  "scene": "PillClinic",
+  "i": 3,
+  "v": 20.3,
+  "text": "The charts leave out how sick people were. And the sickest took the most pills.",
+  "say": "The charts leave out how sick people were. And the sickest took the most pills.",
+  "file": "cache/8afe0fba39ac60e7.wav",
+  "dur": 5.15,
+  "heard": "The charts leave out how sick people were, and the sickest took the most pills.",
+  "wer": 0.0
+ },
+ {
+  "scene": "PillPlanet",
+  "i": 0,
+  "v": 0.2,
+  "text": "AI climate models learn from records, too. On a toy planet, one gave only a third of the right response to a nudge of the ocean.",
+  "say": "AI climate models learn from records, too. On a toy planet, one gave only a third of the right response to a nudge of the ocean.",
+  "file": "cache/3827a50a0b5a34b1.wav",
+  "dur": 9.2,
+  "heard": "AI climate models learn from records, too. On a toy planet, one gave only a third of the right response to a nudge of the ocean.",
+  "wer": 0.0
+ },
+ {
+  "scene": "PillPlanet",
+  "i": 1,
+  "v": 8.3,
+  "text": "There, the air is the patient, and the ocean is the pill.",
+  "say": "There, the air is the patient, and the ocean is the pill.",
+  "file": "cache/a6f95e4b56a5ab07.wav",
+  "dur": 4.05,
+  "heard": "There the air is the patient, and the ocean is the pill.",
+  "wer": 0.0
+ },
+ {
+  "scene": "PillPlanet",
+  "i": 2,
+  "v": 12.8,
+  "text": "So how do you fix it? See the full video.",
+  "say": "So how do you fix it? See the full video.",
+  "file": "cache/7dbbe37ecc38b40e.wav",
+  "dur": 3.15,
+  "heard": "So how do you fix it? See the full video.",
+  "wer": 0.0
+ }
+]

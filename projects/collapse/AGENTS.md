@@ -53,6 +53,8 @@ bring in information from outside the record.
   the true sensitivity 97.5 / 102.9; **shuffled-X record** 96.6 / 100.7. Enforce the coupling but *also* give X as input:
   43.9 / 13.3: the network learns to cancel the physics.
 - **Nothing hidden (full resolution):** 1-state 102.6 %, 2-state 86.5 % (Table S5). Every-other-y: 27.5 / 13.1.
+- **How much is hidden (Fig. 14):** averaging groups of 1 / 2 / 4 / 8: 1-state 102.6 / ~81 / 34.0 / ~20; 2-state 86.5 / ~16 / 11.5 / ~12
+  (groups of 2 and 8 are read off the vector figure by `extract_paper.py`). So "every detail → right" holds for the one-snapshot model only.
 - **Started at the truth (Fig. 15):** a coarse 1-state emulator started at ~97 % falls to ~58 % within 1-4 epochs: training
   itself pulls it away. Its estimated lowest-error sensitivity is 39.5 % (1-state).
 - **Coupled runs (Fig. 19):** 2-state emulators with two-way feedback wander to X-Y combinations the truth never visits; the
@@ -82,6 +84,14 @@ bring in information from outside the record.
 - "One step" matters: R is a one-step number. Over long, held changes the standard emulators recover much (60 / 81 %).
 - Not new as statistics (confounding, closed-loop identification); new is showing it for emulators and that usual checks miss it. Closest
   prior work they cite: Falasca (2025).
+
+- **Clark et al. 2026 (arXiv:2606.07928), used by `clinic` and `dials`:** an AI atmosphere trained on simulations where ocean temperature and
+  CO2 rose together; with the ocean warmed 4 K it cooled the land. Adding new physics simulations with CO2 drawn at random (ocean temperature
+  varied independently) made a new model that closely matches the *physics model*, not "the real Earth". The new model also has a newer design.
+- **1948 streptomycin trial (MRC, BMJ 2:769):** "often called the first modern randomized trial"; historians debate "first".
+  [PMC2091872](https://pmc.ncbi.nlm.nih.gov/articles/PMC2091872/), [James Lind Library](https://www.jameslindlibrary.org/articles/why-the-1948-mrc-trial-of-streptomycin-used-treatment-allocation-based-on-random-numbers/).
+- **More data:** 34 → 37 % and our clinic's 2.9 → 3.4 *do* move a little closer. Say "surer, but still wrong", not "no closer".
+- **Route 2 is conditional:** at the *same visible air*, a higher ocean hints at the hidden part pushing back. Not "a high ocean causes it".
 
 ## The owner's three reviews, checked
 

@@ -1,0 +1,68 @@
+[
+ {
+  "scene": "DialsTogether",
+  "i": 0,
+  "v": 0.2,
+  "text": "They warmed only the ocean, and this climate AI said the land would get colder.",
+  "say": "They warmed only the ocean, and this climate AI said the land would get colder.",
+  "file": "cache/c61b8b43cb69c723.wav",
+  "dur": 5.45,
+  "heard": "They warmed only the ocean, and this climate AI said the land would get colder.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DialsTogether",
+  "i": 1,
+  "v": 6.0,
+  "text": "It had learned from simulations of recent decades, when the ocean's temperature and carbon dioxide rose together.",
+  "say": "It had learned from simulations of recent decades, when the ocean's temperature and carbon dioxide rose together.",
+  "file": "cache/56b827a80afc9027.wav",
+  "dur": 7.925,
+  "heard": "It had learned from simulations of recent decades, when the ocean's temperature and carbon dioxide rose together.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DialsTogether",
+  "i": 2,
+  "v": 12.3,
+  "text": "So it never got to see what each one does by itself.",
+  "say": "So it never got to see what each one does by itself.",
+  "file": "cache/4845d8a0bb45c771.wav",
+  "dur": 3.6,
+  "heard": "So it never got to see what each one does by itself.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DialsRandom",
+  "i": 0,
+  "v": 0.2,
+  "text": "The fix was a kind of trial. The team ran new physics simulations, where the carbon dioxide was drawn at random.",
+  "say": "The fix was a kind of trial. The team ran new physics simulations, where the carbon dioxide was drawn at random.",
+  "file": "cache/ce9d3cc0f1433bb0.wav",
+  "dur": 8.4,
+  "heard": "The fix was a kind of trial. The team ran new physics simulations where the carbon dioxide was drawn at random.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DialsRandom",
+  "i": 1,
+  "v": 8.8,
+  "text": "A new model, trained with those in the mix, closely matched the physics simulation.",
+  "say": "A new model, trained with those in the mix, closely matched the physics simulation.",
+  "file": "cache/a16bb0da409c0b36.wav",
+  "dur": 5.875,
+  "heard": "A new model, trained with those in the mix, closely matched the physics simulation.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DialsRandom",
+  "i": 2,
+  "v": 14.5,
+  "text": "It's the same trick medicine uses to find out if a pill works. See the full video.",
+  "say": "It's the same trick medicine uses to find out if a pill works. See the full video.",
+  "file": "cache/a9aff7ad18a54469.wav",
+  "dur": 5.925,
+  "heard": "It's the same trick medicine uses to find out if a pill works. See the full video.",
+  "wer": 0.0
+ }
+]

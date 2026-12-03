@@ -1,0 +1,68 @@
+[
+ {
+  "scene": "HideStrip",
+  "i": 0,
+  "v": 0.2,
+  "text": "Blur what an AI can see, and it can get cause and effect wrong.",
+  "say": "Blur what an AI can see, and it can get cause and effect wrong.",
+  "file": "cache/3d2f1b4bcf0589c6.wav",
+  "dur": 4.725,
+  "heard": "Blur what an AI can see, and it can get cause and effect wrong.",
+  "wer": 0.0
+ },
+ {
+  "scene": "HideStrip",
+  "i": 1,
+  "v": 5.2,
+  "text": "This is the air on a toy planet. Show this AI every detail, and it responds to the ocean correctly.",
+  "say": "This is the air on a toy planet. Show this AI every detail, and it responds to the ocean correctly.",
+  "file": "cache/c01e760916b9c219.wav",
+  "dur": 7.525,
+  "heard": "This is the air on a toy planet. Show this AI every detail, and it responds to the ocean correctly.",
+  "wer": 0.0
+ },
+ {
+  "scene": "HideStrip",
+  "i": 2,
+  "v": 13.0,
+  "text": "Average each pair of neighbors, and the response drops to about eighty percent. In fours, to a third. In eights, to about a fifth.",
+  "say": "Average each pair of neighbors, and the response drops to about eighty percent. In fours, to a third. In eights, to about a fifth.",
+  "file": "cache/edf1bff1a9837747.wav",
+  "dur": 8.95,
+  "heard": "Average each pair of neighbors, and the response drops to about 80%. In fours, to a third. In eights, to about a fifth.",
+  "wer": 0.0
+ },
+ {
+  "scene": "HideWhy",
+  "i": 0,
+  "v": 0.2,
+  "text": "Why? When the air looks the same, a higher ocean hints that the hidden part is pushing back. The ocean becomes a clue.",
+  "say": "Why? When the air looks the same, a higher ocean hints that the hidden part is pushing back. The ocean becomes a clue.",
+  "file": "cache/e76f9854141b7367.wav",
+  "dur": 8.25,
+  "heard": "Why, when the air looks the same, a higher ocean hints that the hidden part is pushing back. The ocean becomes a clue.",
+  "wer": 0.0
+ },
+ {
+  "scene": "HideWhy",
+  "i": 1,
+  "v": 8.6,
+  "text": "Using that clue makes better forecasts, and wrong what-ifs.",
+  "say": "Using that clue makes better forecasts, and wrong what-ifs.",
+  "file": "cache/8e522d978f0731f3.wav",
+  "dur": 4.15,
+  "heard": "Using that clue makes better forecasts and wrong what-ifs.",
+  "wer": 0.0
+ },
+ {
+  "scene": "HideWhy",
+  "i": 2,
+  "v": 13.0,
+  "text": "Can you fix it? See the full video.",
+  "say": "Can you fix it? See the full video.",
+  "file": "cache/c9a572312d302124.wav",
+  "dur": 2.875,
+  "heard": "Can you fix it? See the full video.",
+  "wer": 0.0
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "scene": "DataPlanet",
+  "i": 0,
+  "v": 0.2,
+  "text": "Researchers gave an AI seventeen times more data. It still got the wrong answer.",
+  "say": "Researchers gave an AI seventeen times more data. It still got the wrong answer.",
+  "file": "cache/0455a81da6b48785.wav",
+  "dur": 6.275,
+  "heard": "Researchers gave an AI 17 times more data. It still got the wrong answer.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DataPlanet",
+  "i": 1,
+  "v": 5.6,
+  "text": "On their toy planet, we know exactly how the air should respond to the ocean. This AI gives thirty-four percent of that.",
+  "say": "On their toy planet, we know exactly how the air should respond to the ocean. This AI gives thirty-four percent of that.",
+  "file": "cache/c4a5343ad6435c5d.wav",
+  "dur": 8.175,
+  "heard": "On their toy planet, we know exactly how the air should respond to the ocean. This AI gives 34% of that.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DataPlanet",
+  "i": 2,
+  "v": 13.0,
+  "text": "With seventeen times more history? Thirty-seven.",
+  "say": "With seventeen times more history? Thirty-seven.",
+  "file": "cache/8d8bcf5d8e9dd0a2.wav",
+  "dur": 3.75,
+  "heard": "With 17 times more history, 37.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DataClinic",
+  "i": 0,
+  "v": 0.2,
+  "text": "Picture a clinic where the sickest patients get the most pills. The charts make a good pill look weak.",
+  "say": "Picture a clinic where the sickest patients get the most pills. The charts make a good pill look weak.",
+  "file": "cache/56e56e0d90a990ff.wav",
+  "dur": 6.85,
+  "heard": "Picture a clinic where the sickest patients get the most pills. The charts make a good pill look weak.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DataClinic",
+  "i": 1,
+  "v": 8.4,
+  "text": "Now add thousands more charts. You get surer of the line, but the line is still wrong.",
+  "say": "Now add thousands more charts. You get surer of the line, but the line is still wrong.",
+  "file": "cache/1360e37aa5785331.wav",
+  "dur": 6.225,
+  "heard": "Now add thousands more charts. You get surer of the line, but the line is still wrong.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DataClinic",
+  "i": 2,
+  "v": 15.5,
+  "text": "Something else has to change. The full video shows what.",
+  "say": "Something else has to change. The full video shows what.",
+  "file": "cache/42b684165f5e1923.wav",
+  "dur": 4.075,
+  "heard": "Something else has to change. The full video shows what.",
+  "wer": 0.0
+ }
+]

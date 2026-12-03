@@ -1,0 +1,100 @@
+## ColdOpen
+Imagine an AI that learns medicine by reading old hospital charts. It never treats anyone. It just reads, and it gets very good at guessing how each patient will do tomorrow.
+Then you ask it about one strong pill. And it says, that pill hardly helps.
+But the pill works. The charts fooled it, because the sickest patients were given the most pills.
+Now swap the patient for the Earth's atmosphere, and the pill for a warmer ocean. A new paper shows how AI climate models can fall into the same trap. So how do you get one out?
+
+## Title
+The paper is by Elizabeth Barnes, Lucas Howard and Karen McKinnon. It's a preprint from December 2026. The clinic is our own way of explaining it.
+
+## Charts
+Here's a small clinic we made up, so we know exactly how it works. Every dot is a patient. Further right means more pills today. Higher up means a bigger improvement by tomorrow.
+Draw the best line through the dots, and each extra pill seems to add about three points.
+But we built this clinic. And in it, every pill adds ten.
+What's missing from the charts is how sick each patient really was. Let's color that in.
+The sickest patients took the most pills, and they would have done worst without them. So most of the pill's help is hidden.
+
+## TwoQuestions
+Here's the strange part. For forecasting, that shallow line isn't a mistake.
+If all you know is that someone takes five pills, that's also a hint that they're very sick. So three points a pill really is your best guess.
+It only goes wrong when you ask a different question. What if I give this patient one more pill? That adds ten.
+What will happen, and what would happen if I stepped in, are two different questions. And a record can be great for the first, and misleading for the second.
+
+## StandIn
+Climate scientists have the same problem. There are now AI models that play the atmosphere. Give one the air and the ocean right now, and it predicts the air a few hours later. Then it does that again, from its own answer, over and over.
+They're fast, so people would love to run experiments on them. Warm the ocean. What does the air do?
+But these models learned from a record, just like our chart reader. And in that record, the ocean is the pill.
+
+## AnswerKey
+To grade a model like this, you need to know the right answer. So the authors use a toy planet, made entirely of equations. A few slow numbers in the middle play the ocean. Many fast numbers around them play the air.
+Nudge the ocean, leave the air as it was, and the equations tell you exactly how hard the air gets pushed, one step later. Call that one hundred percent.
+Then they train an AI on this planet's history, and nudge the ocean for it, too. It gives thirty-four percent.
+The authors call this causal collapse. So, let's try to fix it.
+
+## MoreData
+The first idea is the one you'd probably try, too. More data. The authors give the model a history seventeen times longer.
+Thirty-four percent becomes thirty-seven.
+Our clinic shows why. Here are the four hundred patients. And here are seventeen times as many.
+The line is more certain now. But it's hardly any steeper. More charts just make you more sure of the wrong answer.
+
+## FiveMore
+Next idea. In this planet's history, the air also pushes back on the ocean. So cut that link, and let the influence run only one way. No change.
+Use one model for the air and the ocean together. That's worse.
+Give the ocean its own separate entrance into the network. Forty-three percent, the best of the six.
+Show the model only the part of the ocean it couldn't have guessed from the air. Or make it practice harder on the unusual moments. Neither one helps.
+Six sensible ideas, and not one gets even halfway. Why not?
+
+## OldNews
+There are two reasons. The first is that the ocean is old news.
+Say a patient has been on the same pills for weeks. Today's blood test already shows it. So the line that says how many pills adds almost nothing, and the AI can do very well without learning to read it.
+It's the same on the toy planet. The ocean changes slowly, and it's been pushing on the air all along. From the air alone, you can work out about ninety-four percent of the ocean's ups and downs.
+
+## HideMore
+The second reason is what the record leaves out. In our clinic, that was how sick people were. On the toy planet, it's the fine detail of the air. The model only sees averages.
+So the authors change how much is hidden, and train again. Show the model every detail, and it answers correctly, at about one hundred percent.
+Average the air in pairs, and it falls to about eighty. In groups of four, it's the thirty-four we saw. In groups of eight, it's about twenty.
+The more you hide, the more the ocean becomes a clue about what's hidden, just like a big dose is a clue that someone's very sick. And the model leans on that clue, because it makes better forecasts.
+
+## TellIt
+So why not just tell it the answer? In our clinic, we build it in. Every guess automatically gets ten points per pill, and the AI only has to learn the rest.
+But the AI can still see the pills, and it still wants the best forecast. So what does it learn? Take away seven points per pill.
+Ten, minus seven. We're right back at three.
+The authors tried this on the toy planet, with exactly the right push built in. And the model learned to cancel more than half of it.
+Hide the ocean from the model, so that only the built-in push is left, and the answer comes out right. But we had to know the answer before we started.
+
+## TheTrial
+Medicine met this problem long before AI did. How do you find out what a treatment does, when the sickest people are the ones who get it?
+In 1948, a British team published a trial of a new drug for tuberculosis. Doctors didn't choose who got it. Random numbers did, sealed in envelopes. It's often called the first modern randomized trial.
+So let's do that in our clinic. Same patients, same pill. But now, we roll dice to decide how many pills each person gets.
+The dice don't know who's sick. So the sickest patients end up spread out evenly.
+And the line swings up, to nine and a half points a pill. That's close to the true ten. All we changed is who decides.
+
+## Shuffle
+That's the fix that worked without knowing the answer. The authors take the history of the toy ocean, and shuffle it like a deck of cards.
+Then comes the important part. They run the air's equations again, under that shuffled ocean, and train a new model on what happens.
+You can't skip that step. Shuffling the old charts wouldn't teach you anything about the pill. The patients have to actually take the new dose.
+It's a ridiculous planet, where the ocean can jump from cold to hot in a single step. But the air no longer gives away what the ocean does next. The model has to look.
+And thirty-four percent becomes ninety-seven.
+
+## SideEffect
+There's a side effect. Everything so far was about the very next step. Now hold one patch of ocean a notch higher, and keep it there, for hundreds of steps.
+We trained a small version ourselves, to see this happen. Here's the true response. The ordinary model starts too weak.
+The model trained on the shuffled ocean starts out right. Then it climbs past the truth, and stays there.
+In the paper, it ends up at about one and a half times the right response. The authors say the cause is an open question.
+So it passed the test it was trained for. That doesn't mean it passes every test.
+
+## RealTrial
+What about the real Earth? We can't run history again with a shuffled ocean. But we can run a climate model that's built from physics. And earlier this year, another team did something like that.
+Their older AI atmosphere had learned from the recent past, when the ocean and carbon dioxide rose together. When they warmed only the ocean, by four degrees, it said the land would get colder.
+So they ran new physics simulations, where the carbon dioxide was drawn at random, whatever the ocean was doing. A new model, with those simulations in its training, closely matched the physics model.
+It isn't quite the same tangle. There, it was the ocean and carbon dioxide. But the cure is the same kind. Somebody ran the experiment.
+How badly today's models suffer from causal collapse, nobody knows yet. The authors suspect it's in all of them.
+
+## Questions
+Two questions to think about.
+If the experiments happen inside a physics model, and that model has flaws of its own, what does the AI learn?
+And where else do we ask an AI, what if, when all it has ever seen is what happened?
+
+## End
+You can read every chart in the hospital, and still not know what the pill does.
+For that, you need to know how the pill works. Or you need to roll the dice.
