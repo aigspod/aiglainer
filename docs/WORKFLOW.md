@@ -99,7 +99,9 @@ each scene's speed range; anything above ~2× in the tail column is content flas
 sentence by sentence and joined back into one clip with `sentence` seconds of rest, `question` more after a "?", and
 `gap` seconds between lines (default 0.3). A line is still one clip, so beats, captions and checks work as before;
 sentence clips are cached, so editing one sentence re-synthesizes only that one. Pair it with `SPEED` around 0.94 for a
-voice that runs fast (Michael). Default hosts for new pieces: `bella-nicole-heart` and `michael-onyx` (aiglainer/hosts.py). Projects without `PACE` are unchanged. Podcasts have their own `PACE` (docs/PODCAST.md).
+voice that runs fast (Michael). Default hosts for new pieces: `bella-nicole-heart` and `michael-onyx` (aiglainer/hosts.py). `bella-vox` and `michael-vox` are the same
+voices spoken by VoxCPM2 (MLX only, opt-in, being trialled since Dec 6, 2026): each line is voiced whole, so PACE doesn't apply, and
+synthesis takes about half the clip's length; respell for it in `VOX_SAY` (ARPAbet in braces), since `SAY`'s Kokoro phonemes don't apply (tts.py docstring). Projects without `PACE` are unchanged. Podcasts have their own `PACE` (docs/PODCAST.md).
 
 **Look.** The aigspod site's dark /mull/ style: Fraunces headings with one amber italic word and a hand-drawn swash
 (`header(..., 'The plan: *three* steps')`), Inter body text, lowercase Space Mono labels, Caveat handwriting for

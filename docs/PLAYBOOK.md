@@ -1,6 +1,6 @@
 # Playbook: one paper, a whole set
 
-How a full set (two videos with different angles, ~5 shorts, a podcast episode) gets made from one paper in one
+How a full set (two videos with different angles, or several short ones: see "Next sets"; ~5 shorts; a podcast episode) gets made from one paper in one
 session, and what we learned doing it. Written after the WeatherDreamer set (Nov 17, 2026); the epiplexity set
 (Nov 13-14) used most of the same steps. [NEW_VIDEO.md](NEW_VIDEO.md), [SHORTS.md](SHORTS.md) and
 [PODCAST.md](PODCAST.md) cover each kind; [PUBLISHING.md](PUBLISHING.md) covers the uploads.
@@ -34,6 +34,30 @@ session, and what we learned doing it. Written after the WeatherDreamer set (Nov
 7. **Look at every frame**: `make preview` per scene while building, then `make frames` sheets after the build. Then
    shorts (they can import the first video's kit via `SOURCES`) and `safe_*.png`.
 8. **Publish** ([PUBLISHING.md](PUBLISHING.md)) and update the topic's `AGENTS.md` files with ids and links.
+
+## Next sets: more variety (owner, Dec 6, 2026)
+
+The owner wants the next sets to vary more than the last few, which all followed the same recipe (two ~10-minute videos,
+a few shorts, one episode, the same look, voices and score family). Lessons and what to try:
+
+- **Try several ~5-minute videos instead of two ~10-minute ones.** Viewers watch about 2 minutes of our 10-minute videos
+  and the first 30 s carry each one (the memory on YouTube performance), so shorter pieces lose less. Each one gets one
+  question and one payoff, can stand alone, and links to the others as a short series. Publishing them 2-4 days
+  apart also avoids the second-same-day video that gets almost no impressions, and each still gets its shorts.
+- **Change one thing per piece, and write it down.** Each set should try something new: a score style or instrument
+  never used before (STYLES.md), a different visual treatment, a different story shape (journey, detective, a letter,
+  a debate, a walk through one figure), a different host. Keep it to one experiment per piece so feedback can be traced
+  to it. Record what was tried and how it landed in the topic's `AGENTS.md`, and ask the owner which experiments to keep.
+- **Voices (blind listening tests, Dec 6).** Keep one steady voice per piece: in a version where the voice drifted line
+  to line, the owner said "having multiple voices here can be quite confusing and weird". They like Bella best. Kokoro
+  at SPEED 1.0 rated worst for cadence; 0.92-0.96 is right. VoxCPM2 cloning Bella (`bella-vox` in hosts.py) rated
+  higher than Kokoro-Bella for voice in a 7-minute test, and an episode is being tested with it. Kokoro stays the default
+  until the owner decides.
+- **Cadence is more melody than pauses.** Re-timing Kokoro's pauses never beat the published version. Splitting lines
+  into sentences sounded stitched (episodes 29 and 30). What the voices the owner preferred had in common was pitch that
+  moves more and rests that vary.
+- **Pronunciation.** Run `make pronounce` on every script before synthesis, since Whisper forgives mispronunciations.
+  With VoxCPM2 hosts, listen for "aigs" in particular.
 
 ## Accuracy: what an independent fact-check catches
 

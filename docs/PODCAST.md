@@ -48,6 +48,7 @@ segment) sit where the script breaks lines.
 
 ```python
 HOSTS = {'H': 'bella-nicole-heart'} # Bella 85 / Nicole 10 / Heart 5 (owner's pick, Nov 17, 2026); 'michael-onyx' for Michael
+                                    # 'bella-vox' / 'michael-vox': the same voices via VoxCPM2 (on trial)
 # no SPEED, no PACE
 ```
 
