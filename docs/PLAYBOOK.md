@@ -50,9 +50,9 @@ a few shorts, one episode, the same look, voices and score family). Lessons and 
   to it. Record what was tried and how it landed in the topic's `AGENTS.md`, and ask the owner which experiments to keep.
 - **Voices (blind listening tests, Dec 6).** Keep one steady voice per piece: in a version where the voice drifted line
   to line, the owner said "having multiple voices here can be quite confusing and weird". They like Bella best. Kokoro
-  at SPEED 1.0 rated worst for cadence; 0.92-0.96 is right. VoxCPM2 cloning Bella (`bella-vox` in hosts.py) rated
-  higher than Kokoro-Bella for voice in a 7-minute test, and an episode is being tested with it. Kokoro stays the default
-  until the owner decides.
+  at SPEED 1.0 rated worst for cadence; 0.92-0.96 is right. Both Bellas are in the lineup: on the full ReRoute episode
+  the owner rated Kokoro-Bella (`bella-nicole-heart`) and VoxCPM2 cloning Bella (`bella-vox`) 5/5 each, "great in their
+  own unique ways". Kokoro stays the default; `bella-vox` is one of the voices a piece can try (and listen for "aigs").
 - **Cadence is more melody than pauses.** Re-timing Kokoro's pauses never beat the published version. Splitting lines
   into sentences sounded stitched (episodes 29 and 30). What the voices the owner preferred had in common was pitch that
   moves more and rests that vary.

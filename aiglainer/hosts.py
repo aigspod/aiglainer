@@ -17,8 +17,8 @@ HOSTS = {
     # new pieces. Bella with a touch of Nicole and Heart; Michael with a little Onyx, a touch slower (pair with PACE).
     'bella-nicole-heart': dict(voice='af_bella:0.85,af_nicole:0.1,af_heart:0.05', name='Bella', lang='a', speed=1.0),
     'michael-onyx': dict(voice='am_michael:0.85,am_onyx:0.15', name='Michael', lang='a', speed=0.94),
-    # VoxCPM2 cloning those Kokoro voices (tts.py): the owner's top pick in a blind test on Dec 6, 2026 (voice 5, cadence 5 vs
-    # Kokoro-Bella's 4 and 5). 'voxcpm2/<kokoro voice>' = VoxCPM2 speaks, prompted with a reference clip of that Kokoro voice
+    # VoxCPM2 cloning those Kokoro voices (tts.py): rated 5/5 like Kokoro-Bella on a full episode (Dec 6, 2026);
+    # opt-in, Kokoro stays the default. 'voxcpm2/<kokoro voice>' = VoxCPM2 speaks, prompted with a reference clip of that Kokoro voice
     # read at `speed`; VoxCPM2 has no speed control of its own, so the reference's pace sets the pace.
     'bella-vox':   dict(voice='voxcpm2/af_bella:0.85,af_nicole:0.1,af_heart:0.05', name='Bella', lang='a', speed=0.92),
     'michael-vox': dict(voice='voxcpm2/am_michael:0.85,am_onyx:0.15', name='Michael', lang='a', speed=0.94),
