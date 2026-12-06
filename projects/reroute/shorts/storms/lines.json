@@ -1,0 +1,49 @@
+[
+ {
+  "scene": "StormMaps",
+  "i": 0,
+  "v": 0.2,
+  "text": "The real record has about forty tropical cyclones a year. This AI model of the atmosphere made about fifty.",
+  "say": "The real record has about forty tropical cyclones a year. This AI model of the atmosphere made about fifty.",
+  "file": "cache/f7c95285a6e4b56f.wav",
+  "paced": true,
+  "dur": 8.573,
+  "heard": "The real record has about 40 tropical cyclones a year. This AI model of the atmosphere made about 50.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StormMaps",
+  "i": 1,
+  "v": 6.5,
+  "text": "Same years, and the same storm tracker, so the counts can be compared.",
+  "say": "Same years, and the same storm tracker, so the counts can be compared.",
+  "file": "cache/45128247de5b55e8.wav",
+  "dur": 5.425,
+  "heard": "Same years and the same storm tracker, so the counts can be compared.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StormBars",
+  "i": 0,
+  "v": 0.3,
+  "text": "Then a cheap fix: hide carbon dioxide from the network, and add its known heating instead. Now it makes about forty-four. Closer.",
+  "say": "Then a cheap fix: hide carbon dioxide from the network, and add its known heating instead. Now it makes about forty-four. Closer.",
+  "file": "cache/89822a55bc48ad2f.wav",
+  "paced": true,
+  "dur": 10.415,
+  "heard": "Then a cheap fix. Hide carbon dioxide from the network and add its known heating instead. Now it makes about 44. Closer.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StormBars",
+  "i": 1,
+  "v": 12.0,
+  "text": "But the paper never retrains it without the fix. So some of that might just be extra practice. The full video is linked.",
+  "say": "But the paper never retrains it without the fix. So some of that might just be extra practice. The full video is linked.",
+  "file": "cache/d0406a9048cae2a2.wav",
+  "paced": true,
+  "dur": 9.173,
+  "heard": "but the paper never retrains it without the fix, so some of that might just be extra practice. The full video is linked.",
+  "wer": 0.0
+ }
+]

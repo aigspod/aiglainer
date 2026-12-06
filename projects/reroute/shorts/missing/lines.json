@@ -1,0 +1,38 @@
+[
+ {
+  "scene": "MissingBars",
+  "i": 0,
+  "v": 0.2,
+  "text": "A cheap fix cut an AI climate model's error by about a third on the hardest test. A third better than what?",
+  "say": "A cheap fix cut an AI climate model's error by about a third on the hardest test. A third better than what?",
+  "file": "cache/34364d68de6d1f64.wav",
+  "paced": true,
+  "dur": 8.466,
+  "heard": "A cheap fix cut in AI climate models error by about a third on the hardest test. A third better than what?",
+  "wer": 0.045
+ },
+ {
+  "scene": "MissingBars",
+  "i": 1,
+  "v": 7.0,
+  "text": "There's an expensive way to fix the same problem: train on physics runs with carbon dioxide set at random. That model exists. It isn't on this chart.",
+  "say": "There's an expensive way to fix the same problem: train on physics runs with carbon dioxide set at random. That model exists. It isn't on this chart.",
+  "file": "cache/46c8f575708b57fb.wav",
+  "paced": true,
+  "dur": 11.668,
+  "heard": "There's an expensive way to fix the same problem. Train on physics runs with carbon dioxide set at random. That model exists. It isn't on this chart.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MissingBars",
+  "i": 2,
+  "v": 17.0,
+  "text": "Neither is the same retraining without the fix. Without those two, you can't tell if the cheap fix gets you all the way there, or just gave the model extra practice. The full video is linked.",
+  "say": "Neither is the same retraining without the fix. Without those two, you can't tell if the cheap fix gets you all the way there, or just gave the model extra practice. The full video is linked.",
+  "file": "cache/9c86092ac69563ec.wav",
+  "paced": true,
+  "dur": 13.589,
+  "heard": "Neither is the same retraining without the fix. Without those two, you can't tell if the cheap fix gets you all the way there or just gave the model extra practice. The full video is linked.",
+  "wer": 0.0
+ }
+]

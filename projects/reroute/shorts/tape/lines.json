@@ -1,0 +1,82 @@
+[
+ {
+  "scene": "TapeHide",
+  "i": 0,
+  "v": 0.2,
+  "text": "To fix an AI climate model, these researchers hid carbon dioxide from it.",
+  "say": "To fix an AI climate model, these researchers hid carbon dioxide from it.",
+  "file": "cache/93c2f75b147164f5.wav",
+  "dur": 5.85,
+  "heard": "To fix an AI climate model, these researchers hid carbon dioxide from it.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TapeHide",
+  "i": 1,
+  "v": 3.0,
+  "text": "The network is always told one fixed amount, whatever the real number is.",
+  "say": "The network is always told one fixed amount, whatever the real number is.",
+  "file": "cache/944a1108e6fb9501.wav",
+  "dur": 5.375,
+  "heard": "The network is always told one fixed amount, whatever the real number is.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TapeHeat",
+  "i": 0,
+  "v": 0.2,
+  "text": "Then they add carbon dioxide's first effect, the extra heating of each layer of air, on top of the network's prediction.",
+  "say": "Then they add carbon dioxide's first effect, the extra heating of each layer of air, on top of the network's prediction.",
+  "file": "cache/cfeedbe4dc5d9211.wav",
+  "dur": 8.475,
+  "heard": "Then they add carbon dioxide's first effect, the extra heating of each layer of air, on top of the network's prediction.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TapeHeat",
+  "i": 1,
+  "v": 11.0,
+  "text": "And they retrain on the same old records. No new training runs.",
+  "say": "And they retrain on the same old records. No new training runs.",
+  "file": "cache/7fc7af61997460fb.wav",
+  "paced": true,
+  "dur": 4.742,
+  "heard": "And they retrain on the same old records. No new training runs.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TapeIf",
+  "i": 0,
+  "v": 0.2,
+  "text": "Why can that work? Subtract the heat that's handed in, and if that heat is right, nothing left in the records moves with carbon dioxide.",
+  "say": "Why can that work? Subtract the heat that's handed in, and if that heat is right, nothing left in the records moves with carbon dioxide.",
+  "file": "cache/dfe277d31ddd0594.wav",
+  "paced": true,
+  "dur": 9.966,
+  "heard": "Why can that work? Subtract the heat that's handed in, and if that heat is right, nothing left in the records moves with carbon dioxide.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TapeIf",
+  "i": 1,
+  "v": 10.8,
+  "text": "That if is the catch.",
+  "say": "That if is the catch.",
+  "file": "cache/e583b16ea39a1566.wav",
+  "dur": 1.925,
+  "heard": "That if is the catch",
+  "wer": 0.0
+ },
+ {
+  "scene": "TapeIf",
+  "i": 2,
+  "v": 14.0,
+  "text": "The heating was worked out once, on one average atmosphere. The whole idea is in the full video.",
+  "say": "The heating was worked out once, on one average atmosphere. The whole idea is in the full video.",
+  "file": "cache/888f96cec0c55042.wav",
+  "paced": true,
+  "dur": 6.786,
+  "heard": "The heating was worked out once, on one average atmosphere. The whole idea is in the full video.",
+  "wer": 0.0
+ }
+]

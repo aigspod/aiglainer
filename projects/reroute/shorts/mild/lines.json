@@ -1,0 +1,58 @@
+[
+ {
+  "scene": "MildIdea",
+  "i": 0,
+  "v": 0.2,
+  "text": "A cheap fix made an AI climate model better at the extreme tests, and slightly worse at a mild one.",
+  "say": "A cheap fix made an AI climate model better at the extreme tests, and slightly worse at a mild one.",
+  "file": "cache/0766da6a13fbee72.wav",
+  "dur": 7.475,
+  "heard": "A cheap fix made an AI climate model better at the extreme tests and slightly worse at a mild one.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MildIdea",
+  "i": 1,
+  "v": 6.5,
+  "text": "The fix: hide the carbon dioxide number from the network, and add carbon dioxide's known heating on top.",
+  "say": "The fix: hide the carbon dioxide number from the network, and add carbon dioxide's known heating on top.",
+  "file": "cache/21c2c9be1684798a.wav",
+  "dur": 8.075,
+  "heard": "The fix, hide the carbon dioxide number from the network, and add carbon dioxides known heating on top.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MildBars",
+  "i": 0,
+  "v": 0.3,
+  "text": "Graded against a physics model: about a third less error with carbon dioxide set at random.",
+  "say": "Graded against a physics model: about a third less error with carbon dioxide set at random.",
+  "file": "cache/9c0993a1d34bbb08.wav",
+  "dur": 6.975,
+  "heard": "Graded against a physics model, about a third less error with carbon dioxide set at random.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MildBars",
+  "i": 1,
+  "v": 4.5,
+  "text": "Eighteen percent less, in the three months after quadrupling it.",
+  "say": "Eighteen percent less, in the three months after quadrupling it.",
+  "file": "cache/32879fe6e383f4c1.wav",
+  "dur": 4.85,
+  "heard": "18% less in the three months after quadrupling it.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MildBars",
+  "i": 2,
+  "v": 11.0,
+  "text": "But with carbon dioxide simply held fixed, six percent worse. And that's the same kind of question as its real-world test. The full video is linked.",
+  "say": "But with carbon dioxide simply held fixed, six percent worse. And that's the same kind of question as its real-world test. The full video is linked.",
+  "file": "cache/85ef3697e6b5459e.wav",
+  "paced": true,
+  "dur": 11.23,
+  "heard": "but with carbon dioxide simply held fixed 6% worse. And that's the same kind of question as its real-world test. The full video is linked.",
+  "wer": 0.0
+ }
+]

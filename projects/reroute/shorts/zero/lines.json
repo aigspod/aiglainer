@@ -1,0 +1,60 @@
+[
+ {
+  "scene": "ZeroMaps",
+  "i": 0,
+  "v": 0.2,
+  "text": "An AI held carbon dioxide at its 1940 level, kept the oceans as they really were, and asked what changes.",
+  "say": "An AI held carbon dioxide at its 1940 level, kept the oceans as they really were, and asked what changes.",
+  "file": "cache/c1dd88bc2395c876.wav",
+  "dur": 9.375,
+  "heard": "An AI held carbon dioxide at its 1940 level, kept the oceans as they really were, and asked what changes.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ZeroMaps",
+  "i": 1,
+  "v": 7.5,
+  "text": "The original model, on top, turned much of the land colder. Far too much. After a fix, below, almost nothing changes.",
+  "say": "The original model, on top, turned much of the land colder. Far too much. After a fix, below, almost nothing changes.",
+  "file": "cache/af3cb15edbe9fa91.wav",
+  "paced": true,
+  "dur": 9.571,
+  "heard": "The original model on top turned much of the land colder. Far too much. After a fix below, almost nothing changes.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ZeroBars",
+  "i": 0,
+  "v": 0.3,
+  "text": "But even with the oceans fixed, carbon dioxide warms the land a little. So you'd expect slightly cooler land. Not zero.",
+  "say": "But even with the oceans fixed, carbon dioxide warms the land a little. So you'd expect slightly cooler land. Not zero.",
+  "file": "cache/0bc6e693d5950746.wav",
+  "paced": true,
+  "dur": 9.535,
+  "heard": "But even with the oceans fixed, carbon dioxide warms the land a little. So you'd expect slightly cooler land, not zero.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ZeroBars",
+  "i": 1,
+  "v": 8.5,
+  "text": "And a model that ignored carbon dioxide completely would also show exactly zero.",
+  "say": "And a model that ignored carbon dioxide completely would also show exactly zero.",
+  "file": "cache/4ccf23e8e6e8dd8b.wav",
+  "dur": 6.625,
+  "heard": "And a model that ignored carbon dioxide completely would also show exactly zero.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ZeroBars",
+  "i": 2,
+  "v": 14.0,
+  "text": "So this map can't tell a right answer from a model that stopped listening. That's our reading. The full video is linked.",
+  "say": "So this map can't tell a right answer from a model that stopped listening. That's our reading. The full video is linked.",
+  "file": "cache/16539a86b658ecb8.wav",
+  "paced": true,
+  "dur": 8.415,
+  "heard": "so this map can't tell a right answer from a model that stopped listening. That's our reading. The full video is linked.",
+  "wer": 0.0
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "scene": "DyeRun",
+  "i": 0,
+  "v": 0.2,
+  "text": "An AI learned how a puff of dye drifts and spreads, from hundreds of examples.",
+  "say": "An AI learned how a puff of dye drifts and spreads, from hundreds of examples.",
+  "file": "cache/2b31a96087cb14cc.wav",
+  "dur": 5.9,
+  "heard": "An AI learned how a puff of dye drifts and spreads, from hundreds of examples.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DyeRun",
+  "i": 1,
+  "v": 7.0,
+  "text": "Two dials: how fast the current, and how fast the spreading. In training, they almost always moved together.",
+  "say": "Two dials: how fast the current, and how fast the spreading. In training, they almost always moved together.",
+  "file": "cache/685c7f87f4b3ac46.wav",
+  "paced": true,
+  "dur": 7.396,
+  "heard": "Two dials, how fast the current and how fast the spreading. In training, they almost always move together.",
+  "wer": 0.056
+ },
+ {
+  "scene": "DyeMaps",
+  "i": 0,
+  "v": 0.2,
+  "text": "Ask for a fast current with slow spreading, and its error grows.",
+  "say": "Ask for a fast current with slow spreading, and its error grows.",
+  "file": "cache/cbbb961bf047cba8.wav",
+  "dur": 4.675,
+  "heard": "Ask for a fast current with slow spreading, and its error grows.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DyeMaps",
+  "i": 1,
+  "v": 8.0,
+  "text": "Now reroute it. Tell it the exact change each dial makes, compared with a standard setting.",
+  "say": "Now reroute it. Tell it the exact change each dial makes, compared with a standard setting.",
+  "file": "cache/92b8b6bc7c908b10.wav",
+  "paced": true,
+  "dur": 6.554,
+  "heard": "Now reroute it. Tell it the exact change each dial makes, compared with a standard setting.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DyeCurve",
+  "i": 0,
+  "v": 0.2,
+  "text": "A hundred steps ahead, far from training, its error drops to about a tenth.",
+  "say": "A hundred steps ahead, far from training, its error drops to about a tenth.",
+  "file": "cache/4476de9b8e22f674.wav",
+  "dur": 5.675,
+  "heard": "A hundred steps ahead, far from training, its error drops to about a tenth.",
+  "wer": 0.0
+ },
+ {
+  "scene": "DyeCurve",
+  "i": 1,
+  "v": 12.0,
+  "text": "The catch: it was handed the dials' exact effect. So it shows the plumbing works, not that partial physics is enough. More in the full video.",
+  "say": "The catch: it was handed the dials' exact effect. So it shows the plumbing works, not that partial physics is enough. More in the full video.",
+  "file": "cache/f6292a0ca9ebd825.wav",
+  "paced": true,
+  "dur": 9.673,
+  "heard": "The catch, it was handed the dial's exact effect. So it shows the plumbing works, not that partial physics is enough. More in the full video.",
+  "wer": 0.0
+ }
+]

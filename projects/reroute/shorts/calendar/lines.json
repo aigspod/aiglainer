@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "CalMap",
+  "i": 0,
+  "v": 0.2,
+  "text": "Hold carbon dioxide at its 1940 level, keep the oceans exactly as they were, and one AI climate model turns much of the land colder.",
+  "say": "Hold carbon dioxide at its 1940 level, keep the oceans exactly as they were, and one AI climate model turns much of the land colder.",
+  "file": "cache/0939b8bc58de1025.wav",
+  "dur": 10.7,
+  "heard": "Hold carbon dioxide at its 1940 level, keep the oceans exactly as they were, and one AI climate model turns much of the land colder.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CalPage",
+  "i": 0,
+  "v": 0.2,
+  "text": "Why? In its history, carbon dioxide rose, and the oceans warmed, largely because of it. The two always moved together.",
+  "say": "Why? In its history, carbon dioxide rose, and the oceans warmed, largely because of it. The two always moved together.",
+  "file": "cache/dee6d03536b067e2.wav",
+  "paced": true,
+  "dur": 9.821,
+  "heard": "Why? In its history, carbon dioxide rose, and the oceans warmed, largely because of it. The two always moved together.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CalPage",
+  "i": 1,
+  "v": 8.0,
+  "text": "So the model can read the carbon dioxide number like a calendar. Big number: late in the record, everything warmer.",
+  "say": "So the model can read the carbon dioxide number like a calendar. Big number: late in the record, everything warmer.",
+  "file": "cache/bb4d69b9eacdff34.wav",
+  "paced": true,
+  "dur": 8.056,
+  "heard": "So the model can read the carbon dioxide number like a calendar. Big number. Late in the record, everything warmer.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CalBreak",
+  "i": 0,
+  "v": 0.2,
+  "text": "On ordinary tests, that shortcut works.",
+  "say": "On ordinary tests, that shortcut works.",
+  "file": "cache/10d878a1089cdf4e.wav",
+  "dur": 3.4,
+  "heard": "On ordinary tests, that shortcut works.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CalBreak",
+  "i": 1,
+  "v": 5.8,
+  "text": "Pull the two apart on purpose, and the calendar says 1940. So the model takes back warmth the oceans should keep.",
+  "say": "Pull the two apart on purpose, and the calendar says 1940. So the model takes back warmth the oceans should keep.",
+  "file": "cache/5212b069b1aa0deb.wav",
+  "paced": true,
+  "dur": 8.173,
+  "heard": "Pull the two apart on purpose, and the calendar says 1940. So the model takes back warmth the ocean should keep.",
+  "wer": 0.043
+ },
+ {
+  "scene": "CalBreak",
+  "i": 2,
+  "v": 14.0,
+  "text": "How do you break that habit? The full video has one paper's trick.",
+  "say": "How do you break that habit? The full video has one paper's trick.",
+  "file": "cache/2e6aaf9b6e6b9533.wav",
+  "paced": true,
+  "dur": 4.961,
+  "heard": "How do you break that habit? The full video has one paper's trick.",
+  "wer": 0.0
+ }
+]

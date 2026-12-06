@@ -1,0 +1,83 @@
+[
+ {
+  "scene": "ProofLean",
+  "i": 0,
+  "v": 0.2,
+  "text": "This AI method comes with a proof, checked by a computer.",
+  "say": "This AI method comes with a proof, checked by a computer.",
+  "file": "cache/52d1dae7402e7e13.wav",
+  "dur": 4.375,
+  "heard": "This AI method comes with a proof, checked by a computer.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ProofLean",
+  "i": 1,
+  "v": 6.0,
+  "text": "Does that mean it works on the climate? Not quite.",
+  "say": "Does that mean it works on the climate? Not quite.",
+  "file": "cache/817fe697d38afb6a.wav",
+  "paced": true,
+  "dur": 4.082,
+  "heard": "Does that mean it works on the climate? Not quite.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ProofConds",
+  "i": 0,
+  "v": 0.2,
+  "text": "The proof says: if certain conditions hold, the records plus the known physics pin down the what-if answer. One condition: the cause pushes the same amount in every situation.",
+  "say": "The proof says: if certain conditions hold, the records plus the known physics pin down the what-if answer. One condition: the cause pushes the same amount in every situation.",
+  "file": "cache/b598367efee72d09.wav",
+  "paced": true,
+  "dur": 12.112,
+  "heard": "The proof says, if certain conditions hold, the records plus the known physics pin down the what-if answer. One condition. The cause pushes the same amount in every situation.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ProofConds",
+  "i": 1,
+  "v": 9.0,
+  "text": "But carbon dioxide's real heating depends on clouds and moisture. The method uses one average.",
+  "say": "But carbon dioxide's real heating depends on clouds and moisture. The method uses one average.",
+  "file": "cache/b422cacf08f47b60.wav",
+  "paced": true,
+  "dur": 7.482,
+  "heard": "But carbon dioxide's real heating depends on clouds and moisture. The method uses one average.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ProofConds",
+  "i": 2,
+  "v": 15.0,
+  "text": "Another: the records must pin down the answer you ask about.",
+  "say": "Another: the records must pin down the answer you ask about.",
+  "file": "cache/ab3de6f645b552dc.wav",
+  "dur": 4.375,
+  "heard": "Another. The records must pin down the answer you ask about.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ProofConds",
+  "i": 3,
+  "v": 22.0,
+  "text": "For combinations history never contained, the authors say the data alone can't check that.",
+  "say": "For combinations history never contained, the authors say the data alone can't check that.",
+  "file": "cache/32a2c5265f292d9a.wav",
+  "dur": 6.35,
+  "heard": "For combinations history never contained, the authors say the data alone can't check that.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ProofLine",
+  "i": 0,
+  "v": 0.2,
+  "text": "A proof checked by machine is not a climate model checked by machine. The full video explains the trick.",
+  "say": "A proof checked by machine is not a climate model checked by machine. The full video explains the trick.",
+  "file": "cache/c18828c5a268f5f5.wav",
+  "paced": true,
+  "dur": 7.138,
+  "heard": "A proof checked by machine is not a climate model checked by machine. The full video explains the trick.",
+  "wer": 0.0
+ }
+]
