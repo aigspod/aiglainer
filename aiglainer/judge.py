@@ -1,6 +1,6 @@
 """Ask Gemini (through the `agy` CLI) which of two narrations has more natural pauses and pacing. A dev tool, never in a build.
 
-  make judge A=old.wav B=new.wav [START_A=s START_B=s] [DUR=60]
+  make judge A=old.wav B=new.wav [START_A=s START_B=s] [DUR=60]     # if agy is available; otherwise it says so and skips
   python -m aiglainer judge A B [--start-a S] [--start-b S] [--dur D] [--model M]
 
 Both clips are cut to the same length (give START_A/START_B so they cover the same words), mixed to mono 16 kHz, loudness-matched,
@@ -74,7 +74,8 @@ def main(argv=None):
     ap.add_argument('--dur', type=float, default=60); ap.add_argument('--model', default=MODEL)
     o = ap.parse_args(argv)
     if subprocess.run(['which', 'agy'], capture_output=True).returncode:
-        sys.exit('needs the agy CLI (Antigravity), logged in')
+        print('judge: the agy CLI is not available here, so no Gemini check; listen instead.')
+        return 0
     with tempfile.TemporaryDirectory() as d:
         na, nb = (os.path.join(d, f'rec{n}.wav') for n in random.sample(range(100, 999), 2))
         prepare(o.a, o.start_a, o.dur, na)
@@ -86,7 +87,7 @@ def main(argv=None):
     pick2 = {'A': 'B', 'B': 'A', 'TIE': 'TIE'}.get(w2)
     picks = [p for p in (pick1, pick2) if p in ('A', 'B')]
     if None in (pick1, pick2):
-        verdict = 'no answer'
+        verdict = 'no answer (is agy logged in? skip the check if not)'
     elif pick1 == pick2 == 'TIE':
         verdict = 'tie'
     elif len(picks) == 2 and picks[0] == picks[1]:
