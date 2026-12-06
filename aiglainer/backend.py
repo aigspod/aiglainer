@@ -1,4 +1,5 @@
-"""Narration backends: Kokoro-82M (speech) and Whisper (checks), on Apple MLX or on PyTorch/CUDA.
+"""Narration backends: Kokoro-82M (speech) and Whisper (checks), on Apple MLX or on PyTorch/CUDA;
+VoxCPM2 for hosts that clone a Kokoro voice (MLX only; see tts.py).
 
 On an Apple Silicon Mac with mlx-audio / mlx-whisper installed, this is exactly the original path
 (mlx-community/Kokoro-82M-bf16, mlx-community/whisper-large-v3-turbo). Elsewhere (Linux, e.g. an NVIDIA GPU
@@ -50,6 +51,35 @@ def synth(text, voice, speed=1.0, lang='a'):
     pipe = _torch_tts(lang)
     parts = [r.audio.detach().cpu().numpy() for r in pipe(text, voice=voice, speed=speed) if r.audio is not None]
     return np.concatenate(parts).astype(np.float32), SAMPLE_RATE
+
+# ---------------------------------------------------------------- VoxCPM2 (opt-in hosts like 'bella-vox')
+VOXCPM = 'mlx-community/VoxCPM2-bf16'
+VOX_STEPS, VOX_CFG = 10, 2.0
+
+@functools.lru_cache(maxsize=1)
+def _vox():
+    from mlx_audio.tts.utils import load_model
+    return load_model(VOXCPM)
+
+def synth_vox(text, ref_wav, ref_text, seed):
+    """Speak text with VoxCPM2, cloning the voice (and delivery) of a reference clip whose words are ref_text. Same text, reference
+    and seed give the same audio. Returns (float32 mono at 24 kHz, like Kokoro, so everything downstream is unchanged)."""
+    if name() != 'mlx':
+        raise SystemExit('VoxCPM2 hosts need the MLX backend (Apple Silicon)')
+    import mlx.core as mx
+    from scipy.signal import resample_poly
+    from math import gcd
+    m = _vox()
+    mx.random.seed(seed)
+    n = len(text.split())
+    res = list(m.generate(text=text, inference_timesteps=VOX_STEPS, cfg_value=VOX_CFG, max_tokens=int(n * 5) + 50,
+                          ref_audio=ref_wav, prompt_audio=ref_wav, prompt_text=ref_text + ' '))
+    a = np.concatenate([np.array(r.audio, dtype=np.float32).reshape(-1) for r in res])
+    sr = res[0].sample_rate
+    if sr != SAMPLE_RATE:
+        g = gcd(SAMPLE_RATE, sr)
+        a = resample_poly(a, SAMPLE_RATE // g, sr // g).astype(np.float32)
+    return a, SAMPLE_RATE
 
 # ---------------------------------------------------------------- listening
 @functools.lru_cache(maxsize=1)

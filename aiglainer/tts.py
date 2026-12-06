@@ -13,6 +13,13 @@ Kokoro barely pauses inside a line, so "Case closed? Not quite." comes out in on
 sentence by sentence (podcast.sentences) and joined back into ONE clip with `sentence` seconds of rest between them,
 plus `question` more after a sentence ending in "?"; `gap` replaces narrated.GAP (silence between lines). A line is
 still one file, so timing, captions and checks downstream are unchanged. Without PACE nothing changes.
+
+VoxCPM2 hosts (opt-in: a host whose voice is 'voxcpm2/<kokoro voice>', like 'bella-vox' in hosts.py). VoxCPM2 speaks each
+line whole (PACE is ignored: it makes its own rhythm), cloning a reference clip that Kokoro reads in that voice at the host's
+speed (REF_TEXT, words in no script; cached under ~/.cache/aiglainer/voices). Each take is seeded from the text, so the same
+line gives the same audio; a take Whisper hears wrong or that stops for over a second mid-line is retried with the next seed
+(VOX_TRIES in all, the best kept). Kokoro's phoneme markup means nothing to VoxCPM2, so lexicon.VOX_SAY respells for it
+(ARPAbet in braces, '{N OW1 AH0}'), as does a project's own VOX_SAY; its plain SAY respellings still apply. Its clips are keyed apart from Kokoro's.
 """
 import hashlib, json, os, re, sys
 import numpy as np
@@ -66,7 +73,76 @@ def provenance(wav, **what):
         except metadata.PackageNotFoundError:
             pass
     model = backend.MLX_KOKORO if backend.name() == 'mlx' else backend.TORCH_KOKORO
+    if hosts.engine(what.get('voice', '')) == 'voxcpm2':
+        model = backend.VOXCPM
     json.dump(dict(what, backend=backend.name(), model=model, versions=vers), open(wav[:-4] + '.json', 'w'), indent=1)
+
+REF_TEXT = ("Hi, it's good to have you here. Today I want to tell you about a question that sounds simple, and turns out to be "
+            "surprisingly hard. So get comfortable, and let's take it slowly, one step at a time.")
+VOX_TRIES = 3
+LONG_PAUSE = 1.0
+
+def vox_reference(spec, speed, lang):
+    """(wav, words) of the clip a VoxCPM2 host clones: Kokoro reading REF_TEXT in that voice, seeded, made once."""
+    import soundfile as sf
+    k = hosts.kokoro_spec(spec)
+    f = os.path.join(os.path.expanduser('~/.cache/aiglainer/voices'),
+                     'ref-' + hashlib.sha1(f'{k}|{speed}|{lang}|{REF_TEXT}'.encode()).hexdigest()[:16] + '.wav')
+    if not os.path.exists(f):
+        os.makedirs(os.path.dirname(f), exist_ok=True)
+        if backend.name() == 'mlx':
+            import mlx.core as mx
+            mx.random.seed(0)
+        a, sr = backend.synth(spoken(REF_TEXT, {}), kokoro_voice(k), speed, lang)
+        a = np.asarray(a, np.float32)
+        on = np.flatnonzero(np.abs(a) > np.abs(a).max() * 10 ** (-42 / 20))
+        sf.write(f, a[max(0, on[0] - int(0.05 * sr)):on[-1] + int(0.15 * sr)], sr)
+    return f, REF_TEXT
+
+def vox_text(say, VOX_SAY=None):
+    """What VoxCPM2 is given for a line: Kokoro's inline phonemes back to plain words, then the project's VOX_SAY over
+    lexicon.VOX_SAY (one pass, like spoken())."""
+    plain = re.sub(r'\[([^\]]+)\]\((?:/[^)]*/|[+-]?\d+)\)', r'\1', say)
+    vs = dict(lexicon.VOX_SAY, **(VOX_SAY or {}))
+    if not vs:
+        return plain
+    pat = '|'.join(rf'\b{re.escape(k)}\b' for k in sorted(vs, key=len, reverse=True))
+    return re.sub(pat, lambda m: vs[m.group(0)], plain)
+
+def long_pauses(a, sr, over=LONG_PAUSE):
+    """Silences longer than `over` seconds inside a clip (not at its ends), in seconds."""
+    f = int(0.01 * sr)
+    db = 20 * np.log10(np.sqrt(np.mean(a[:len(a) // f * f].reshape(-1, f) ** 2, 1)) + 1e-9)
+    loud = np.flatnonzero(db > db.max() - 40)
+    if len(loud) < 2:
+        return []
+    gaps = np.diff(loud) * 0.01
+    return [round(float(g), 2) for g in gaps if g > over]
+
+def vox_clip(P, text, say, spec, speed, lang, VOX_SAY=None):
+    """One VoxCPM2 line: up to VOX_TRIES seeded takes, the first that passes Whisper with no long pause (else the best)."""
+    import soundfile as sf
+    ref, ref_words = vox_reference(spec, speed, lang)
+    x = vox_text(say, VOX_SAY)
+    base = int(hashlib.sha1(x.encode()).hexdigest()[:7], 16)
+    tmp = P.path(os.path.join('cache', '_vox_take.wav'))
+    best = None
+    for t in range(VOX_TRIES):
+        seed = base + 7919 * t
+        a, sr = backend.synth_vox(x, ref, ref_words, seed)
+        sf.write(tmp, a, sr)
+        heard = backend.transcribe(tmp)['text'].strip()
+        w, lp = wer(text, heard), long_pauses(a, sr)
+        score = (w > MAX_WER, len(lp), w)
+        if best is None or score < best[0]:
+            best = (score, a, sr, dict(seed=seed, take=t + 1, heard=heard, wer=round(w, 3), long_pauses=lp))
+        if score[:2] == (False, 0):
+            break
+        print(f'    retry: take {t + 1} wer {w:.2f} long pauses {lp}')
+    os.remove(tmp)
+    _, a, sr, meta = best
+    meta.update(spoken=x, reference=os.path.basename(ref))
+    return a, sr, meta
 
 def spoken(text, SAY):
     """What Kokoro is given: the project's SAY over the shared lexicon, in one pass (a replacement is never re-scanned)."""
@@ -133,7 +209,7 @@ def main():
         voice, speed, lang = h['voice'], getattr(N, 'SPEED', h['speed']), getattr(N, 'LANG', h['lang'])
     else:
         speed, lang = N.SPEED, N.LANG
-    bad = synthesize(P, lines, voice, speed, lang)
+    bad = synthesize(P, lines, voice, speed, lang, getattr(N, 'VOX_SAY', {}))
     if not bad and P.KIND == 'short':
         from . import short
         short.word_times(P, lines)
@@ -166,24 +242,35 @@ def paced_clip(P, parts, pace, voice, speed, lang):
             out.append(np.zeros(int(rest * sr), np.float32))
     return np.concatenate(out), sr
 
-def synthesize(P, lines, voice, speed, lang):
+def synthesize(P, lines, voice, speed, lang, VOX_SAY=None):
     """Synthesize (cached) and Whisper-check lines in place, write <project>/lines.json, return the number flagged.
     Each line is a dict with scene, i, text and say; a line may carry its own 'voice', 'speed' and 'lang'
-    (another host)."""
+    (another host). VOX_SAY: the project's respellings for VoxCPM2 hosts (narration.py / episode.py may set it)."""
     import soundfile as sf
     os.makedirs(P.cache, exist_ok=True)
     os.environ.setdefault('TOKENIZERS_PARALLELISM', 'false')
     for l in lines:
         v, sp, lg = l.pop('voice', voice), l.pop('speed', speed), l.pop('lang', lang)
-        if 'parts' in l:      # PACE: one clip built from sentence clips with rests between (see the docstring)
+        if hosts.engine(v) == 'voxcpm2':     # whole line, its own key (see the docstring)
+            l.pop('parts', None); l.pop('pace', None)
+            key = hashlib.sha1(f'{backend.VOXCPM}|{v}|{sp}|{lg}|{REF_TEXT}|{vox_text(l["say"], VOX_SAY)}'.encode()).hexdigest()[:16]
+        elif 'parts' in l:      # PACE: one clip built from sentence clips with rests between (see the docstring)
             key = hashlib.sha1(f'{engine()}{v}|{sp}|{"||".join(l["parts"])}|{l["pace"]}'.encode()).hexdigest()[:16]
         else:
             key = hashlib.sha1(f'{engine()}{v}|{sp}|{l["say"]}'.encode()).hexdigest()[:16]
         l['file'] = os.path.join('cache', key + '.wav')
         l['_voice'] = (v, sp, lg)
     todo = [l for l in lines if not os.path.exists(P.path(l['file']))]
+    fresh = {}
     if todo:
         for l in todo:
+            if hosts.engine(l['_voice'][0]) == 'voxcpm2':
+                audio, sr, meta = vox_clip(P, l['text'], l['say'], *l['_voice'], VOX_SAY)
+                fresh[l['file']] = meta['heard']
+                sf.write(P.path(l['file']), audio, sr)
+                provenance(P.path(l['file']), text=l['say'], voice=l['_voice'][0], speed=l['_voice'][1], lang=l['_voice'][2], **meta)
+                print(f"  synthesized {l['scene']}[{l['i']}] (VoxCPM2, take {meta['take']})")
+                continue
             if 'parts' in l:
                 audio, sr = paced_clip(P, l['parts'], l['pace'], *l['_voice'])
             else:
@@ -206,7 +293,7 @@ def synthesize(P, lines, voice, speed, lang):
     for l in lines:
         a, sr = sf.read(P.path(l['file']))
         l['dur'] = round(len(a) / sr, 3)
-        l['heard'] = prev.get(l['file']) or backend.transcribe(P.path(l['file']))['text'].strip()
+        l['heard'] = prev.get(l['file']) or fresh.get(l['file']) or backend.transcribe(P.path(l['file']))['text'].strip()
         l['wer'] = round(wer(l['text'], l['heard']), 3)
         flag = '  <-- CHECK' if l['wer'] > MAX_WER else ''
         bad += bool(flag)

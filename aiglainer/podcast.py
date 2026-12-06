@@ -255,7 +255,7 @@ def main():
                 l.update({k: H[host][k] for k in ('voice', 'speed', 'lang') if H[host][k] != first[k]})
                 lines.append(l)
             grp += 1
-    if tts.synthesize(P, lines, first['voice'], first['speed'], first['lang']):
+    if tts.synthesize(P, lines, first['voice'], first['speed'], first['lang'], getattr(E, 'VOX_SAY', {})):
         raise SystemExit('fix the flagged lines (rephrase, or add a respelling to SAY) and run again')
     placements, cues, chapters, total = plan(P, E, lines)
     od = P.out(CUT)
@@ -282,7 +282,7 @@ def main():
     open(os.path.join(od, 'transcript.md'), 'w').write('\n'.join(md))
     write_srt(placements, os.path.join(od, 'captions.srt'))
     json.dump(placements, open(os.path.join(od, 'placements.json'), 'w'), indent=1)
-    voices = ', '.join(f'{v["name"]} (Kokoro-82M {hosts.label(v["voice"])})' for v in H.values())
+    voices = ', '.join(f'{v["name"]} ({hosts.model_label(v["voice"])})' for v in H.values())
     notes = getattr(P, 'DESCRIPTION', '{chapters}\n').format(
         chapters='\n'.join(f'{mmss(t)} {title}' for t, title in chapters),
         voice=f'• Voices: {voices}, synthetic voices generated locally.\n',

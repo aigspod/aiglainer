@@ -62,8 +62,10 @@ def main(cut='narrated'):
     voice = ''
     if tl.placements:
         v = P.narration().VOICE                                    # a host key ('bella') or a Kokoro id or blend
-        vname = hosts.credit(hosts.get(v)['voice'] if v in hosts.HOSTS else v)   # '"Bella"', or '"Bella" blended 70/30 with "Nicole"'
-        voice = f'• Narration: Kokoro-82M ({vname}), a synthetic voice generated locally.\n'
+        spec = hosts.get(v)['voice'] if v in hosts.HOSTS else v
+        vname = hosts.credit(spec)                                 # '"Bella"', or '"Bella" blended 70/30 with "Nicole"'
+        model = 'VoxCPM2 cloning Kokoro-82M' if hosts.engine(spec) == 'voxcpm2' else 'Kokoro-82M'
+        voice = f'• Narration: {model} ({vname}), a synthetic voice generated locally.\n'
     open(os.path.join(od, 'youtube_description.txt'), 'w').write(P.DESCRIPTION.format(chapters='\n'.join(chapters), voice=voice))
     if tl.placements:
         write_srt(tl.placements, os.path.join(od, 'captions.srt'))

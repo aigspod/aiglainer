@@ -15,6 +15,13 @@ SAY = {
     'NOAA': '[NOAA](/nˈOə/)',
 }
 
+# The same words for VoxCPM2 hosts (tts.py), which read ARPAbet in braces instead of Kokoro's phonemes. "aigs" is the shakiest:
+# in a Dec 6, 2026 test '{EY1 G Z}' came out right 2 times in 3 (spelled "aygs" it often becomes "eggs"), so listen for it.
+VOX_SAY = {
+    'aigs': '{EY1 G Z}',
+    'NOAA': '{N OW1 AH0}',
+}
+
 HEARD = {
     r"\b(?:a\.?i\.?g\.?s\.?|aigs|aegs|eggs|egg's|ags|ag's|agg?s)\s*-?\s*(pod(?:cast)?)\b": r'aigs \1',
     r"\b(?:Noah|Noa|NOAA)('s)?\b": r'NOAA\1',
