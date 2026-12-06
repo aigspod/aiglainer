@@ -41,6 +41,9 @@ If the call times out on a big file (archive.org did), start the fetch without a
   it and dispatch `change`, then click **Done**. Check the dialog says "English by you".
   - Shorts sometimes open the subtitle editor in plain-text mode with a transcript already filled in. Use the editor's
     ⋮ menu → "Upload file" to reach the same modal, then set `#captions-file-loader` as above.
+  - Dec 2026 Studio: a video's Languages page has "Edit subtitles" and no per-language row. Subtitles set during upload
+    showed our timed lines there but with a **Publish** button, so open Edit subtitles on each short and click Publish
+    ("English subtitles published") to be sure (reroute, Dec 5).
   - If the row still says "English by YouTube (automatic)", open Languages → Edit subtitles: if it shows our timed
     lines, it's saved.
   - **A cue shorter than about half a second blocks the save** (its times show red; Done closes but the row stays
@@ -52,6 +55,9 @@ If the call times out on a big file (archive.org did), start the fetch without a
   three same-hour batches so far, one short took most of the views: the newest twice (epiguide `cola` 129 vs 0-11;
   weatherdreamer 106 vs 49-80) and the first once (audit `mesh` 27 vs 5-9). That's a hint, not proof; compare
   first-48 h views per short against those batches.
+  **Per video** (owner, Dec 5, 2026): 1-2 shorts a day for each long video, starting the day after it goes up; shorts
+  of different videos or sets may come out the same day. Space a set's two long videos 2-4 days apart: the second
+  long video posted the same day got a twentieth of the first's impressions (collapse, Dec 3).
 - **Publish:** `#next-button` until the Visibility step, click radio `PUBLIC`, then the Publish button (a real click).
   If YouTube says "We're still checking your content", choose **Publish anyway**: the owner prefers not to wait (Nov 26,
   2026); the check usually completes with no issues within minutes.
@@ -79,6 +85,10 @@ If the call times out on a big file (archive.org did), start the fetch without a
   itself: add its keys to `NOT_ON_DESK` in `mull/index.html`, both the paper link and `ep<N>` (the desk keys an episode
   by the URL right after "Paper:" in its description, else by `ep<N>`; ours start "Paper: Authors, ..."). Check the
   page locally (`python3 -m http.server`, open `/mull/`) before pushing.
+- **Related video lists only public videos** (Dec 2026): a short whose long video is still scheduled can't pick it. Put
+  the link in the description at upload and set Related video once the long video is public (reroute, Dec 5).
+- **Description limit: 5,000 characters.** Over it, Studio shows "Your description is too long" and Next stays
+  disabled; trim the notes in `project.py` (reroute `tape`, 5,725).
 - **Shorts point to their full video:** set each short's Related video (Studio, the short's details page, "Related
   video" pencil; or Video elements → Related video at upload) and put `▶ The full story (N-minute video): <link>` on the
   first line of its description. Link the long video that answers the short's question.

@@ -114,6 +114,7 @@ it's organized and how to commit; each folder has its own `AGENTS.md`. Build any
 | [`audit`](projects/audit/AGENTS.md) | *Auditing Learned Dynamics in Weather Models* (Gu & Last, 2026, [arXiv:2611.25119](https://arxiv.org/abs/2611.25119)); an aigs pod extra | two videos (9:41 `journey`, 7:36 `mesh`), a 20-min episode (ep. 31), five shorts |
 | [`epiguide`](projects/epiguide/AGENTS.md) | *Epiplexity Guided Data Selection and Generation for Out-of-Distribution Generalization* (Su, Potapczynski et al., 2026, [arXiv:2608.11746](https://arxiv.org/abs/2608.11746)); an aigs pod extra, sequel to `epiplexity` | two videos (10:49 `journey`, 10:10 `writer`), an 18-min episode (ep. 32), five shorts, our checks and a toy run |
 | [`collapse`](projects/collapse/AGENTS.md) | *Causal collapse in autoregressive AI emulators of the coupled Earth system* (Barnes, Howard and McKinnon, 2026, [arXiv:2612.03601](https://arxiv.org/abs/2612.03601)); an aigs pod extra | two videos (9:43 `stove`, 10:31 `clinic`), an 18-min episode (ep. 33), nine shorts, our own small re-run |
+| [`reroute`](projects/reroute/AGENTS.md) | *Counterfactual Predictions in Scientific Emulators Without Controlled Experiments* (Yao et al., 2026, [arXiv:2610.02252](https://arxiv.org/abs/2610.02252)); an aigs pod extra | two videos (9:10 `earth`, ~9:48 `tape`), a 16-min episode (ep. 34), eight shorts |
 | [`examples`](projects/examples/AGENTS.md) | how to use the engine | `videos/light`: a different look from settings alone |
 
 ## Layout
