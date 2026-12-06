@@ -1,0 +1,134 @@
+
+## Cold open
+
+We only get one Earth, and it only ran once.
+Over the last eighty years, carbon dioxide in the air went up. The oceans warmed. Sea ice shrank. All of it, together, in one long history.
+Now suppose you want to ask a question about a different history. What if carbon dioxide had stayed where it was in 1940, but the oceans had warmed exactly as they did?
+Nobody can run that on the real planet. But there are AI models today that can play the part of the atmosphere, fast. Hand one that question, and it'll give you an answer.
+One of them, asked exactly this, turned the land a lot colder. As if most of the warming over land had come from carbon dioxide alone, even with the warm oceans still right there.
+That's very likely too much. So today's question: can you fix a model like that without running a single new experiment, if you know how carbon dioxide first acts on the air?
+
+## Welcome
+
+Hi, and welcome.
+The paper is by Dingling Yao and colleagues at the Institute of Science and Technology Austria, Caltech and NVIDIA. It's a preprint from September 2026, so it hasn't been formally peer reviewed yet.
+We'll start with a house, and a mistake that's easy to make about it. Then the authors' trick, three tests of it, and the fine print. We checked their numbers, and we asked a few outside reviewers to pick at it, so I'll tell you what holds up.
+
+## Watching and asking
+
+First, how these AI models work.
+You show the model the state of the atmosphere right now: temperatures, winds, moisture, all over the globe. You also hand it some outside conditions. The temperature of the sea surface, the sea ice, and the amount of carbon dioxide.
+It predicts the atmosphere six hours later. Then it compares its guess with what really happened, and adjusts itself a little. Guess, check, adjust, over decades of records.
+Once it's trained, you feed its own prediction back in, and it steps forward six hours at a time, for years.
+Notice what it practiced. It practiced continuing history. What usually comes next.
+A what-if question is a different thing. You aren't asking what usually comes next. You're asking what would happen if you changed one thing, and left everything else alone. And being good at the first doesn't make you good at the second.
+
+## A house and a thermostat
+
+Here's a picture to keep in your head. It's ours, not the paper's.
+Imagine a house, and a smart thermostat that has watched it for forty years. Every hour it predicts the indoor temperature for the next hour, and checks itself.
+Over those forty years, two things changed. The winters outside got milder. And, every so often, the family added more insulation to the attic.
+Both make the house warmer. And they happened over the same years. So when the thermostat learns why the house got warmer, it has a choice of explanations, and the record can't tell them apart.
+Say it leans on the insulation. In its mind, a thick attic means a warm house, more or less whatever the weather.
+For everyday prediction, that's fine. The insulation and the mild winters still arrive together, so the shortcut keeps working. Every test drawn from the house's history, it passes.
+Now ask it: what if we'd never added the insulation, but the winters had still turned mild?
+It predicts a cold house. Much colder than it would really be. Because it gave the insulation credit for warmth that came from outside.
+That's the climate model from the start. The mild winters are the warming oceans. The insulation is carbon dioxide, which, like an extra blanket, holds heat in. And the thermostat is the AI.
+
+## Two ways out
+
+So how do you untangle them?
+The obvious way is an experiment. Add insulation in random years, regardless of the weather, and see what happens. Then the two can't hide behind each other.
+For climate, that means running a physics-based climate model, many times, with carbon dioxide set at random while the ocean does something else. A team did exactly that earlier this year, and their AI model got much better at telling the two apart.
+But those runs are expensive. They carry the physics model's own assumptions. And for a model trained on the real record of the past, there's no such experiment. History only happened once.
+There's another way out. Suppose you happen to know how the insulation works. Not everything about the house. Just the first thing it does: how much heat a given thickness of insulation keeps in, every hour. A builder's calculator can tell you that.
+The question is how to use that knowledge, without throwing away everything the thermostat has already learned.
+
+## Tape over the dial
+
+Here's the authors' trick, in the house. It has three steps.
+One. Tape over the insulation reading. From now on, the thermostat is always told the attic is at one fixed, ordinary thickness, whatever it really is.
+Two. Do the insulation's first job for it. Each hour, take the extra heat the calculator says the real insulation keeps in, and add it straight to the house.
+Three. Let the thermostat practice again, on the very same forty years of records. No new experiments.
+Now think about what the thermostat has to explain. The insulation's part of the warming has already been handed in, exactly. What's left to explain is the weather, and how the house responds to heat. So there's nothing left for it to wrongly pin on the insulation. It can't even see the insulation anymore.
+And it already knows how a house responds to a bit of extra heat. It has felt heat from the sun, from the furnace, from the walls, thousands of times. You've just translated the insulation into something it understands.
+The authors call this ReRoute. You reroute the cause, around the network, through a path you know.
+For the climate model, the taped-over reading is carbon dioxide. The network always sees one fixed reference amount. And the first job of carbon dioxide is radiation: it changes how much heat each layer of air gains or loses. So the authors ran a standard radiation code, once, on one average atmosphere, and worked out how much extra heating each layer gets as carbon dioxide rises.
+Every six-hour step, that little bit of heating is added in. Everything after that, the winds, the clouds, the rain, the response of a simple ocean, is left to the AI. Then it practices again on the same old data.
+
+## Where we are
+
+Quick recap. A model trained on one tangled history can give a cause the credit for something else. The usual fix is new experiments. The authors' fix is to hide that cause from the network, add in its first effect from physics, and retrain on the same history.
+If you heard our episode on causal collapse, this is one answer to it. In that paper's toy planet, handing in the known physics while hiding the input worked. Handing in the physics and still showing the input didn't: the network learned to cancel the physics. ReRoute hides the input.
+So, does it work? There are three tests, and they get harder to grade as they go.
+
+## A puff of dye
+
+The first is a toy, where the right answer is known exactly.
+Picture a puff of dye in a stream. The current carries it along, and it slowly spreads out. Two dials: how fast the current flows, and how fast the dye spreads.
+In the training data, the two dials always moved together. Fast current always came with fast spreading.
+An AI model trained on that does well on the combinations it has seen. Then you ask for a fast current with slow spreading. It has never seen that, and it gets it badly wrong.
+The rerouted version is told the exact effect of each dial setting on the next step, and the network only has to learn the stream at one standard setting. A hundred steps later, on combinations far from training, its error is about a tenth of the original's.
+That's impressive, but notice what it was given. Here, the known path is the whole one-step answer. So this test shows the plumbing works, and that small errors don't snowball. It doesn't show that knowing only part of the physics is enough. For that, you need the climate.
+
+## An answer key from physics
+
+The second test uses a physics-based climate model as the answer key. Its runs are the truth, and the AI is graded against them.
+The AI they start from learned from that physics model's runs of recent history, and from a few steady climates with double and quadruple carbon dioxide. Never from runs where carbon dioxide moved on its own.
+There are four tests, from ordinary to extreme.
+Ordinary recent history: both versions do well, and the rerouted one is a little better.
+Carbon dioxide held fixed while the oceans follow history: the rerouted one is slightly worse, by about six percent. The authors call that comparable. I'd call it a small step back, and remember it, because it comes up again.
+Carbon dioxide quadrupled overnight: eighteen percent less error.
+And carbon dioxide jumping around at random, unlike anything in training: about a third less error.
+So the further you push from history, the more the rerouting helps. That's what you'd hope for.
+It's still far from perfect, though. Even after rerouting, its error in those two extreme tests is two to four times its error on ordinary history.
+Two things are missing, though, and our outside reviewers flagged both. The paper never shows the model that was trained on the expensive random runs, on these same tests. So you can't tell whether the cheap fix gets you all the way there, or part of the way.
+And it never shows the same extra practice without the rerouting. Some of the gain might just be more training.
+One more thing. Those percentages are an average over fifty-one quantities at once. The paper doesn't break out, say, surface temperature or rain.
+
+## The real record
+
+The third test is the one from the start. An AI trained on the real record of the past eighty years. Here, there's no answer key at all.
+Run it twice, from 1940 to 2020. Once with the real carbon dioxide, once with carbon dioxide held at its 1940 value. Same oceans, same sea ice. Then look at the difference in surface temperature.
+The original model turns a lot of the land colder, especially toward the poles. The rerouted model shows almost no difference, nearly everywhere.
+The authors read that as success. The warming that came from the oceans stays put.
+But is no difference the right answer?
+Go back to the house. If you'd skipped the insulation, but the winters still turned mild, the house would be warmer than before. But it would still be a little cooler than with the insulation. The insulation did something.
+Same here. With the oceans pinned, carbon dioxide still warms the land a little, directly. So climate scientists would expect a small cooling over land in that run. Not a big one, and not zero.
+And there's a sharper problem, which one of our reviewers spotted. A model that ignored carbon dioxide completely would also show exactly zero difference. So the map can't tell a model that has the right answer from one that simply stopped listening.
+There is a cleaner check. High up in the atmosphere, more carbon dioxide cools the air. So holding it at 1940 levels should leave the upper air warmer. A model that had stopped listening to carbon dioxide wouldn't show that. The paper doesn't report it.
+What the map does show is that the large cooling is gone. That's real progress. It just isn't proof of the right answer.
+The paper adds one more check on this model, an ordinary run with nothing changed. The original made about fifty tropical cyclones a year. The real record has about forty. The rerouted model makes about forty-four. Closer. Though again, without a plain retraining to compare, we can't say how much of that is the rerouting.
+
+## The promise and the fine print
+
+The paper also makes a promise, in mathematics. Let me put it in plain words.
+If three things are true, then the answer to the what-if question is fixed by ordinary records, plus the known path. No experiment needed.
+One. The cause touches the system only through the door you supplied, and what it adds there is the same in every situation.
+Two. The cause goes up and down independently of the other random jostling inside the system.
+Three. What the records show is enough to pin down the answer at the setting you're asking about.
+That third one carries most of the weight. When you ask about something far outside history, like four times the carbon dioxide, the authors themselves say it's an assumption that the data alone can't check.
+They also had the core argument checked by a computer, in a proof language called Lean. That's worth something. It means the conclusion really does follow from the conditions. What it can't tell you is whether the real atmosphere meets those conditions. A proof checked by machine is not a climate model checked by machine.
+
+## What still worries me
+
+So what would I watch for?
+The whole trick rests on that first-effect number. In the paper, it comes from one average atmosphere, so it ignores the clouds and moisture of the moment, which change how much carbon dioxide heats the air.
+If that number is off, there's a leftover piece of carbon dioxide's effect in the data. And the network can still see the ocean temperatures, which rose along with carbon dioxide. In our reading, it can pin the leftover on the oceans. A smaller version of the very same mistake.
+The authors say plainly that the method needs near-exact knowledge of how the cause enters, and that a wrong path could limit it. But they never test a deliberately wrong one. That's the experiment I'd most like to see.
+And to be fair in the other direction: carbon dioxide may be close to a best case. It acts on the air through radiation, and radiation is physics we know well. The paper also suggests chemistry, exercise and nutrition, where the first step of a cause is much fuzzier.
+As for cost, each retraining took two graphics chips for less than a day. The authors say training on the expensive random runs instead takes about eighteen times more computing, though they don't show the arithmetic, and that's before making the runs themselves.
+
+## Back to the house
+
+So, can you get an honest what-if out of one tangled history?
+Sometimes. If you know exactly how the cause first touches the system, you can hide the cause from the model, hand in that first touch, and let the model learn the rest from the history you have. Where there's an answer key, that helped, most of all far from history.
+Where there's no answer key, it took away an answer that was clearly too big. Whether what's left is right, nobody can say yet.
+A few things to think about.
+If nobody can grade an answer about a history that never happened, what would convince you that a model's what-if is right?
+Would you rather have more expensive experiments, or a cheaper fix that's only as good as the physics you hand it?
+And outside of climate, where do you know the first thing a cause does, but not the rest?
+Back to the house.
+The thermostat is still on the wall. Its insulation reading is taped over, and every hour, somebody hands it the heat the attic keeps in.
+Ask it about the winter you actually had, and it does fine. Ask it about the attic you never built, and it gives a more sensible answer than before. Just remember that somebody had to work out that heat, and nobody has checked their answer against a world that never happened.
+Thanks for listening.
