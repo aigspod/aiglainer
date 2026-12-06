@@ -23,7 +23,7 @@ all:              ## build and verify $(P): a video, a 9:16 short, or a podcast 
 	elif grep -qs "^KIND *= *'short'" projects/$(P)/project.py; then $(MAKE) --no-print-directory narration video audio finish verify frames P=$(P); \
 	else $(MAKE) --no-print-directory tex narration video audio finish verify thumbnail P=$(P) CUT=$(CUT); fi
 
-.PHONY: all podcast help setup doctor new inspect data tex narration plan video audio finish verify frames preview thumbnail voices listen fingerprint check clean
+.PHONY: all podcast help setup doctor new inspect data tex narration plan video audio finish verify frames preview thumbnail voices listen judge pronounce fingerprint check clean
 
 help:             ## list targets
 	@grep -E '^[a-z]+:.*##' $(MAKEFILE_LIST) | sed -E 's/:.*## /\t/' | expand -t 14
@@ -81,6 +81,12 @@ voices:           ## audition narrator voices on voice_samples/sample.txt -> voi
 
 listen:           ## ask Music Flamingo about audio: make listen F=file.m4a [Q="question"] [Q2=...] [START=s DUR=s]
 	$(PY) -m aiglainer listen "$(F)" $(if $(Q),"$(Q)") $(if $(Q2),"$(Q2)") $(if $(Q3),"$(Q3)") --start $(or $(START),0) $(if $(DUR),--dur $(DUR))
+
+judge:            ## ask Gemini (agy) which narration paces more naturally: make judge A=a.wav B=b.wav [START_A=s START_B=s DUR=60]
+	$(PY) -m aiglainer judge "$(A)" "$(B)" --start-a $(or $(START_A),0) --start-b $(or $(START_B),0) --dur $(or $(DUR),60)
+
+pronounce:        ## words Kokoro may say wrong (unknown to misaki, homographs, numbers): make pronounce P=...
+	$(PY) -m aiglainer -p $(P) pronounce
 
 fingerprint:      ## save hashes of sampled frames, cues, placements (before an engine change)
 	$(PY) -m aiglainer -p $(P) fingerprint

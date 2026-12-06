@@ -35,6 +35,13 @@ doesn't replace it).
   `python -m aiglainer listen`; a dev tool, never in a build) about a render: key, chords, mood, timbre and coarse rhythm are useful; tempo
   without a pulse is not. It is a check before a human listens, not instead of one. It may describe a reference
   recording's character (which instrument leads, how phrases breathe), never extract notes to copy.
+- **Check pronunciation and pacing before a human listens.** `make pronounce P=...` lists the words Kokoro may say wrong
+  (unknown to misaki, so guessed; homographs with the reading misaki chose in each sentence; numbers and acronyms): respell
+  in `SAY` before synthesis, because Whisper's check quietly forgives mispronunciations. `make judge A=old.wav B=new.wav
+  [START_A= START_B=]` asks Gemini (via the `agy` CLI; sends the two clips to Google, so only our own or public-domain audio)
+  which of two narrations paces more naturally, both orders, TIE allowed (`aiglainer/judge.py`; a dev tool). Calibrated on
+  listener feedback, it is coarse: it tells stitched or mechanical rhythm from natural, not close variants; act only on a
+  `firm` verdict, and only after listening.
 - Hosts are roles in scripts, defined once in `aiglainer/hosts.py`; how every host pronounces words like "aigs"
   ("aygs", rhyming with "plagues"; never spelled out) lives in `aiglainer/lexicon.py`. Don't respell those per project.
 

@@ -21,11 +21,16 @@ COMMANDS = {
     'podcast':   'audio-only episode: synthesize, mix, master to -16 LUFS, verify -> out/podcast/',
     'fingerprint': 'hash sampled frames/cues/placements; --compare after an engine change',
     'doctor':    'check this machine (tools, libraries, models) and fix espeak\'s data path',
+    'pronounce': 'list words Kokoro may say wrong: unknown to misaki, homographs, numbers (a report, not a gate)',
+    'judge':     'ask Gemini (agy) which of two narrations paces more naturally: judge A B [--start-a S] [--start-b S] (dev tool)',
     'listen':    'ask NVIDIA Music Flamingo about audio: listen FILE ["question" ...] [--start S] [--dur D] (dev tool, never in a build)',
 }
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ['judge']:                  # has its own flags, and needs no project
+        from . import judge
+        return judge.main(argv[1:])
     if argv[:1] == ['listen']:                 # has its own flags, and needs no project
         from . import listen
         return listen.main(argv[1:])
@@ -81,6 +86,8 @@ def main(argv=None):
         from . import voices; voices.main(*a.args)
     elif c == 'podcast':
         from . import podcast; podcast.main()
+    elif c == 'pronounce':
+        from . import pronounce; pronounce.main()
     elif c == 'fingerprint':
         from . import fingerprint; fingerprint.main(a.compare)
 
