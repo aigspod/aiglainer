@@ -3,7 +3,8 @@
   python -m aiglainer tts            # synthesize (cached) + verify
 Writes <project>/cache/<hash>.wav (24 kHz mono) and <project>/lines.json:
   [{scene, i, v, text, file, dur, heard, wer}, ...]
-Clips are cached by (voice, speed, spoken text), so editing one line only re-synthesizes that line.
+Clips are cached by (voice, speed, spoken text), so editing one line only re-synthesizes that line; another backend or model
+also goes in the key (engine()), and each new clip gets cache/<clip>.json saying what made it (provenance()).
 Exits non-zero if any line's word error rate exceeds MAX_WER, so a mispronunciation can't slip through.
 
 Pacing for videos and shorts (opt-in): narration.py may set PACE, e.g.
@@ -45,6 +46,27 @@ def kokoro_voice(spec):
         mixed = sum(w * p.float() for p, w in packs).to(packs[0][0].dtype)
         torch.save(mixed, out)
     return out
+
+def engine():
+    """What goes in front of a clip's cache key besides voice, speed and text: nothing for the default engine (Kokoro-82M on
+    MLX), so every clip cached so far keeps its name and published pieces never re-voice; the backend and model otherwise, so
+    clips from another backend or model can't be mistaken for these. Library versions are not in the key (an update would
+    re-voice everything, and Kokoro varies run to run); provenance() records them next to each new clip instead."""
+    if backend.name() == 'mlx' and backend.MLX_KOKORO == KOKORO:
+        return ''
+    return f'{backend.name()}:{backend.MLX_KOKORO if backend.name() == "mlx" else backend.TORCH_KOKORO}|'
+
+def provenance(wav, **what):
+    """cache/<clip>.json beside a newly synthesized clip: what made it (text, voice, speed, backend, model, library versions)."""
+    from importlib import metadata
+    vers = {}
+    for pkg in ('mlx-audio', 'mlx', 'kokoro', 'misaki'):
+        try:
+            vers[pkg] = metadata.version(pkg)
+        except metadata.PackageNotFoundError:
+            pass
+    model = backend.MLX_KOKORO if backend.name() == 'mlx' else backend.TORCH_KOKORO
+    json.dump(dict(what, backend=backend.name(), model=model, versions=vers), open(wav[:-4] + '.json', 'w'), indent=1)
 
 def spoken(text, SAY):
     """What Kokoro is given: the project's SAY over the shared lexicon, in one pass (a replacement is never re-scanned)."""
@@ -125,12 +147,13 @@ def paced_clip(P, parts, pace, voice, speed, lang):
     sent, quest = pace
     clips, sr = [], 24000
     for x in parts:
-        f = P.path(os.path.join('cache', 's-' + hashlib.sha1(f'{voice}|{speed}|{x}'.encode()).hexdigest()[:16] + '.wav'))
+        f = P.path(os.path.join('cache', 's-' + hashlib.sha1(f'{engine()}{voice}|{speed}|{x}'.encode()).hexdigest()[:16] + '.wav'))
         if os.path.exists(f):
             a, sr = sf.read(f)
         else:
             a, sr = backend.synth(x, kokoro_voice(voice), speed, lang)
             sf.write(f, a, sr)
+            provenance(f, text=x, voice=voice, speed=speed, lang=lang)
         clips.append(np.asarray(a, np.float32))
     out = []
     for j, a in enumerate(clips):
@@ -153,9 +176,9 @@ def synthesize(P, lines, voice, speed, lang):
     for l in lines:
         v, sp, lg = l.pop('voice', voice), l.pop('speed', speed), l.pop('lang', lang)
         if 'parts' in l:      # PACE: one clip built from sentence clips with rests between (see the docstring)
-            key = hashlib.sha1(f'{v}|{sp}|{"||".join(l["parts"])}|{l["pace"]}'.encode()).hexdigest()[:16]
+            key = hashlib.sha1(f'{engine()}{v}|{sp}|{"||".join(l["parts"])}|{l["pace"]}'.encode()).hexdigest()[:16]
         else:
-            key = hashlib.sha1(f'{v}|{sp}|{l["say"]}'.encode()).hexdigest()[:16]
+            key = hashlib.sha1(f'{engine()}{v}|{sp}|{l["say"]}'.encode()).hexdigest()[:16]
         l['file'] = os.path.join('cache', key + '.wav')
         l['_voice'] = (v, sp, lg)
     todo = [l for l in lines if not os.path.exists(P.path(l['file']))]
@@ -166,6 +189,7 @@ def synthesize(P, lines, voice, speed, lang):
             else:
                 audio, sr = backend.synth(l['say'], kokoro_voice(l['_voice'][0]), l['_voice'][1], l['_voice'][2])
             sf.write(P.path(l['file']), audio, sr)
+            provenance(P.path(l['file']), text=l['say'], voice=l['_voice'][0], speed=l['_voice'][1], lang=l['_voice'][2])
             print(f"  synthesized {l['scene']}[{l['i']}]")
     for l in lines:
         if l['_voice'][0] != voice:
