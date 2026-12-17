@@ -15,6 +15,8 @@ marks a question for the room: spoken as usual, and listed in the show notes' {q
 None. A line ('~', 'chime') plays a soft two-note cue mid-segment (used before each question for the room); give
 the line after a question a long pause, e.g. ('H', 'text', 2.5), so listeners can think. The outro theme follows
 the last line. Talk sits on silence unless the project sets BED (a faint pad, 0..1).
+An episode may define its own cues: CUES = {'nudge': (length, overlap, fn)} in episode.py, where fn(seconds) returns a
+stereo array (n, 2) at aiglainer.audio.SR with its own envelope; then ('~', 'nudge') plays it like the chime.
 
 Pacing (opt-in, for a host who rests rather than rushes): set PACE in episode.py, e.g.
   PACE = dict(sentence=0.45, same=0.7, turn=0.35, segment=1.8, question=0.5, rest=1.2)
@@ -97,6 +99,11 @@ def chime(dur):
         x[i:i + len(c)] += c[:n - i]
     return x
 
+def cue_len(E, kind):
+    """(length, overlap) of a cue: the engine's THEME, or the episode's own CUES."""
+    own = getattr(E, 'CUES', None) or {}
+    return own[kind][:2] if kind in own else THEME[kind]
+
 def plan(P, E, lines):
     """Place every line and music cue on one timeline. Returns placements, cues [(t, kind, dur)], chapters, total."""
     rng = np.random.default_rng(7)               # a little variation in the gaps, so the rhythm isn't metronomic
@@ -107,7 +114,7 @@ def plan(P, E, lines):
     for si, seg in enumerate(E.SEGMENTS):
         kind = seg.get('music')
         if kind:
-            length, overlap = THEME[kind]
+            length, overlap = cue_len(E, kind)
             start = t + (0.4 if t else 0.0)
             cues.append((start, kind, length))
             chapters.append((start, seg['title']))
@@ -123,7 +130,7 @@ def plan(P, E, lines):
                 t += line[2] if len(line) > 2 else pace.get('rest', 1.2)
                 continue
             if host == CUE:                      # an inline music cue, e.g. the chime before a question for the room
-                length, overlap = THEME[line[1]]
+                length, overlap = cue_len(E, line[1])
                 cues.append((t + 0.45, line[1], length))
                 t += 0.45 + length - overlap
                 prev = None
@@ -184,6 +191,13 @@ def mix(P, E, placements, cues, total):
     mus = np.zeros((n, 2), np.float32)
     dry = np.zeros((n, 2), np.float32)
     for (t0, kind, length) in cues:
+        own = (getattr(E, 'CUES', None) or {}).get(kind)
+        if own:                                  # the episode's own cue: shaped by its fn, played on the music bus
+            x = own[2](length)
+            i = int(t0 * SR)
+            x = x[:n - i]
+            mus[i:i + len(x)] += x.astype(np.float32)
+            continue
         x = sting(length) if kind == 'sting' else chime(length) if kind == 'chime' else music(length, lambda tt: 1.0, style)
         bus = dry if own_room(style) and kind not in ('sting', 'chime') else mus
         L = len(x); T = np.arange(L) / SR

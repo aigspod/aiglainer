@@ -32,6 +32,12 @@ SEGMENTS = [
   "aygs", rhyming with "plagues"; never spelled out) and tells the Whisper check what it will hear instead. Add an
   episode-only respelling to `SAY` in `episode.py`.
 - **Show notes** come from `DESCRIPTION` in `project.py`: `{chapters}`, `{questions}` and `{voice}` are filled in.
+- **An episode's own sound motif** (opt-in): `CUES = {'nudge': (length, overlap, fn)}` in `episode.py`, where
+  `fn(seconds)` returns a stereo `(n, 2)` array at `aiglainer.audio.SR` with its own envelope; `('~', 'nudge')` then
+  plays it like the chime. Use it when a sound can carry an idea the ear would otherwise need a picture for
+  (`climflow/pods/episode`: a pluck on the left and its echo on the right for "poke here, listen there"). Keep it
+  short, quiet and away from word onsets. Episodes without `CUES` are unchanged (checked byte for byte on
+  `reroute/pods/episode`).
 
 ## Pacing: natural flow, not inserted silence
 
