@@ -1,0 +1,67 @@
+[ColdOpen]
+An AI forecaster was handed recent records for the world's land, with one small edit. The Amazon looked a little greener, in every month.
+Its forecast for next month changed far away, as far as Central Africa, East Asia and the Tibetan Plateau.
+Has it found how the planet is wired? Links like that matter. A climate shift far away can change the risk of extreme weather where you live.
+Or is the forecaster just showing how it thinks? Today: is its map a picture of the Earth, or a picture of the room it was built in?
+
+[Title]
+The paper is by Kexuan Zhang and colleagues, in Shanghai, Valencia and Berlin, from December 2026.
+
+[Linked]
+First, what they're looking for. Some places far apart have linked climates. The famous case is El Niño.
+Every few years, part of the tropical Pacific runs warm, and rainfall shifts far away. Droughts in some places, floods in others.
+Scientists call links like that teleconnections.
+They're hard to pin down. If two far-apart places turn warm together, the first might push the second, or the second the first. Or a third player pushes both.
+Records alone struggle to tell those apart. And we can't rerun the Earth's climate with one edit.
+
+[TwoCopies]
+So the authors found a workaround. They built a forecaster, called ClimFlow. It reads monthly records for forty-six big land regions, like rain, soil water and leaf cover, and predicts how unusual next month's temperature and air dryness will be in each.
+On five test years, it explained about nine-tenths of the swings, better than every rival in its main table.
+Then the trick. Make two copies of the recent records. In one, nudge a single region, say, a slightly greener Amazon. Run both through the same forecaster, and compare.
+Average the changes over many test months, and do it for every region, and you get a map of who moves whom, inside the forecaster.
+
+[TheRoom]
+To judge that map, picture how the forecaster reads the world. This picture is ours, not the paper's.
+A briefing room. Forty-six delegates, one per region, each with a folder of recent months.
+They pass a notebook down a row. Each reads the running summary so far, adds a note, and passes it on.
+The same delegates sit twice, in two orders, each with its own notebook. One order comes from distances, the other from where each region's rain comes from. In both, the most connected sit first. At the end, the two notebooks are blended into one forecast.
+The order matters. Train it with the seating reversed, and the score falls from about nine-tenths to about seven-tenths.
+
+[TheirChecks]
+The authors tested their map three ways.
+Randomize part of what the forecaster had learned, and many of the far-reaching patterns fade. So the map depends on what it learned.
+Nudge related records together, and mostly the same regions still stand out, though the sizes change.
+And its rankings partly agreed with two statistical checks on climate records. The authors call the overall agreement modest.
+They call these links hypotheses. So: a picture of the Earth, or of the room? Three suspects.
+
+[SuspectOcean]
+Suspect one. Look around the room. Every delegate is land. There's no seat for the ocean.
+But El Niño lives in the Pacific, and it can shift rainfall in South America, Africa and Asia.
+In our reading, the forecaster might use the Amazon's folder as a clue to what the Pacific is doing. And what the Pacific is doing says something about Asia next month.
+The Amazon could be a messenger for an ocean that isn't in the room.
+Nudge its folder, and Tibet's forecast moves. That change could fit either story: a real push from forest to plateau, or a messenger.
+
+[SuspectNotebook]
+Suspect two: the notebook. As far as we can tell from the paper, each notebook travels one way.
+In a one-way pass, earlier seats have more chances to shape later forecasts.
+It's not strict. The rain seating lets delegates swap some notes first. But the map is made of arrows, and some of their direction could come from the seating, not the sky.
+The authors compared forecast scores for other seating orders. We'd compare the arrows too.
+
+[SuspectYardstick]
+Suspect three is the score the map stands on. Nine-tenths sounds great. But how hard was the test?
+The simplest yardstick is missing: just copy how unusual this month was into next month.
+And the authors worked out the trend and what normal means using the whole record, including the five test years. They say so themselves.
+We don't know how a stricter test would change the score, or the arrows.
+
+[Verdict]
+So, Earth or room? What we have is a map of the forecaster's responses. Some line up with pathways scientists had already described.
+That's still useful. It's a list of leads, not a map of the wiring.
+What would we test next? Give the ocean a seat. Retrain with new seatings, and compare the arrows. And beat the simplest yardstick.
+
+[Questions]
+Two questions to think about.
+If the ocean got a seat, what would you expect to happen to the Amazon's arrows?
+And where else could a forecaster's what-ifs give a lead worth checking? Disease between cities? Supply chains?
+
+[End]
+That's all for now. The paper is linked in the description.

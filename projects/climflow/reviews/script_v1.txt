@@ -1,0 +1,123 @@
+
+[Cold open]
+Picture the Amazon rainforest in a dry year. The leaves thin out. The soil bakes.
+Now go about fifteen thousand kilometres east, to the Tibetan Plateau, the high roof of Asia.
+Could a dry spell in that forest change the temperature on that plateau, weeks later?
+Climate scientists have found signs that it might. But here's the snag. You can't test it.
+You can't dry out a rainforest on purpose and watch the far side of the world. You only get the records. And records can show you two places rising and falling together. They can't tell you why.
+So a team tried something sly. They trained an AI to forecast next month's weather. Then they started lying to it, a little, about the rainforest, and watched what it said about everywhere else.
+Today's question: when you poke a forecaster like that, does it show you how the planet is wired? Or only how the forecaster thinks?
+
+[Welcome]
+Hi, and welcome.
+The paper is by Kexuan Zhang and colleagues, at universities in Shanghai, Valencia and Berlin. It came out in December 2026, and it's been accepted at a big AI conference, Triple-A-I.
+Here's the plan. First, we'll run their experiment together. Then we'll open up the machine and see how it reads the world. Then three ways it could fool us, and a verdict.
+We checked their numbers, and asked three AI models to pick the paper apart, so I'll tell you what holds up.
+
+[Far apart, linked]
+First, the idea the whole paper is about.
+Weather has neighbours. A storm here is often a storm next door tomorrow. That part is easy.
+But some links skip the neighbours. The famous one is El Niño. Every few years, the surface of the tropical Pacific Ocean runs warm. And rains shift a world away. Droughts in some places, floods in others.
+Places far apart, whose weather moves together. Climate scientists call that a teleconnection. It's the one technical word I'll ask you to keep.
+Here's why they're hard to pin down. Say two far-apart places often turn warm together. There are three stories that fit.
+The first place pushes the second. The second pushes the first. Or a third player, somewhere else, pushes both.
+The records alone struggle to tell those stories apart. Hold on to that third player. We'll meet it again.
+
+[The forecaster]
+Now, the forecaster.
+The authors chopped the world's land into forty-six big regions, each about the size of a large country or bigger. The Amazon is one. The Tibetan Plateau is another. Central Africa is a third.
+For each region, they took about forty years of monthly records. Air temperature. How dry the air is. Rain, sunshine, water in the soil, and how leafy the ground is.
+One detail matters. Every number is how unusual it was for that time of year. Not "it was hot in July", but "this July was hotter than a normal July".
+The AI's job: read the recent months, everywhere, and guess next month's temperature and dryness, everywhere. Guess, check against what really happened, adjust. Over and over, on the early decades.
+Then they graded it on five years it had never seen, twenty seventeen to twenty twenty-one.
+It did well. It explained about nine-tenths of next month's ups and downs. The best of a dozen rival AI models explained a bit over eight-tenths.
+The authors call their model ClimFlow. I'll mostly just say the forecaster.
+
+[The experiment]
+Now the experiment. And I want you to run it with me.
+Take the recent records, all forty-six regions, and make two copies.
+In the second copy, change one thing. Make the Amazon a little greener. Not wildly. About half of its usual swing in leaf cover, written into every recent month.
+Everything else stays identical. Every other region, every other number.
+Now hand both copies to the same forecaster, and compare its two forecasts for next month.
+(sound: nudge)
+Anything that differs between them, anywhere on Earth, comes from that one edit. In the forecaster's mind, at least.
+That's a what-if. The fancy name is a counterfactual. Here, it just means: rerun the forecast with one piece of the past changed.
+Then do it everywhere. Every region, every kind of record, a little nudge, rerun, compare. Average over many starting months. Out comes a map of who moves whom, with arrows. Inside the forecaster.
+(pause)
+So what came out?
+When the authors nudged the Amazon, the forecast moved in places far away, including the Tibetan Plateau.
+And that matched something known. An earlier study, using a different method, had traced a link from the Amazon to the Tibetan Plateau, running across Africa, carried by huge waves in the high atmosphere.
+Something else stood out. Nudge the Amazon's leaves, or its rain, or its soil water, and the far-away pattern came out remarkably similar. The authors read that as the forecaster treating rain, wet soil and green leaves as one connected system. Which is how land really works.
+
+[The relay]
+Then the move I like most.
+If the Amazon's signal reaches Tibet by way of Africa, then Africa should be able to pass it on by itself.
+So, reset. Put the original records back. This time, nudge Central Africa instead. Choose the size so that Central Africa's own forecast shifts about as much as it did when you poked the Amazon.
+Then listen for Tibet.
+(sound: relay)
+It moved, in a similar way. So, in the forecaster's world, Central Africa looks like a stop on the road. The authors are careful here. They call it a candidate stop, consistent with a relay, not proof of one.
+That's their big promise, in the title of the paper. From prediction to discovery. Train a model to forecast, then question it, and it hands you leads about how the planet is connected.
+
+[Inside the room]
+To judge that promise, we need to know how the forecaster reads the world. Here's a picture. It's ours, not the paper's.
+Imagine a briefing room with forty-six delegates, one for each region. Each holds a folder: the last few months for their patch of land.
+They don't all talk at once. They pass a single notebook down a row. Each delegate reads what's already written, adds a note about their own region, and passes it on.
+So each delegate's forecast can lean on everything written before it reached them. That running notebook is the heart of this kind of model. Computer scientists call it a state-space model.
+There are two rows, with two seating plans. In one, delegates sit by distance, so neighbours are close. In the other, they sit by where their rain comes from, using an atlas that traces where the water in each region's rain evaporated.
+In both rows, the best-connected delegates sit at the front. Hubs first. A small switch then blends the two rows' advice for each region.
+And the seating matters a lot. Seat everyone at random, and the score drops from about nine-tenths to about eight-tenths. Seat them backwards, the hubs last, and it falls to about seven-tenths.
+(pause)
+Quick recap. A forecaster that reads the world one region at a time, in two physically sensible orders, and forecasts better than its rivals. And a way of questioning it that produces a map of hunches, some of which match known science.
+Now the real question. Is that map a picture of the Earth? Or a picture of the room?
+
+[Their own checks]
+To their credit, the authors tested their map in several ways.
+They scrambled what the forecaster had learned about keeping its notebook, leaving the seating plans and the nudges exactly as they were.
+(sound: silent)
+The far-reaching patterns largely faded, and its forecasts got about five times worse. So the map comes from what the model learned, not from the seating plan alone.
+They made the nudge smaller and bigger. The ranking of who responds most barely changed.
+And they compared the map with two standard statistical methods that look for delayed links in the real records. For the best-matching combinations, the agreement was moderate. Overall, in their own words, the agreement was modest.
+They're also careful with their words. They call these model-implied links, and hypotheses, and they say plainly that the maps shouldn't guide policy.
+So the paper doesn't oversell. But careful words don't settle what the map shows. So let's line up three suspects. Three ways a map like this could fool us.
+
+[Suspect one: the ocean]
+Suspect one. Remember the third player?
+Think about who's in the briefing room. Forty-six delegates, and every one of them is land. There's no delegate for the oceans. The forecaster never sees a single ocean temperature.
+But El Niño lives in the Pacific. And when it stirs, it moves South America, Africa and Asia, together.
+So think about what the forecaster could learn. When the Amazon's folder looks a certain way, that's often a sign of what the Pacific is doing. And what the Pacific is doing tells you something about Tibet next month.
+The Amazon delegate becomes a messenger for an ocean that isn't in the room.
+Now nudge the Amazon's folder. Tibet's forecast moves. Not because the forest pushes the plateau, but because, to the forecaster, the forest's folder is how news from the Pacific arrives.
+Both stories give the same map. And the paper itself links some of its patterns to El Niño, in a model with no ocean in it. In our reading, that's the biggest reason to treat every arrow as a lead, not a finding.
+
+[Suspect two: the notebook]
+Suspect two is the notebook itself.
+It travels one way, down the row. A delegate near the back can read everything written before, but can't write to anyone already passed. There's one small side channel, for seasonal shifts in where rain comes from. Otherwise, as far as we can tell from the paper, news only flows toward the back.
+Now remember, the map is made of arrows. Who moves whom.
+If you seated the Amazon near the front, it could move many regions. If you seated it near the back, it could move far fewer, at least through the notebook. So some of the map's direction could come from the seating plan, not the sky.
+The authors offer one sign that the arrows are real. The map of what the Amazon moves looks very different from the map of what moves the Amazon. But a one-way notebook would produce that kind of difference anyway.
+The paper doesn't test this, and the code wasn't out when we checked. The good news? It's easy to test. Reseat the room, rerun the nudges, and see which arrows stay put.
+
+[Suspect three: the yardstick]
+Suspect three is about the forecast score the whole map stands on.
+Nine-tenths sounds great. But a month ahead, land temperature is notoriously hard to forecast. So you'd want to know how hard this particular test was.
+The simplest yardstick is to guess that next month will be as unusual as this month. The paper never shows it.
+And there's a smaller leak. To decide what normal means for each month, the authors used all forty years, including the five they graded on. They say so themselves, in the appendix.
+Neither of these sinks the map. But if the forecaster is less special than it looks, the map leans on less.
+
+[The verdict]
+So, does poking a forecaster show you how the planet is wired?
+Not yet. What it shows you is how the forecaster thinks. Its hunches, ranked, with arrows. Some of them line up with links scientists had already found.
+And that's useful. A list of hunches is cheap to make and quick to check. You can take the strongest arrows to full physics models, ones that do include the oceans, and test them properly.
+It's a list of places to dig, not a map of the buried pipes.
+The relay through Central Africa is a good example. It's a stop pencilled in on the forecaster's road. Whether the Earth uses that road is still a question for the physics.
+
+[Questions to think about]
+(sound: chime)
+First. If you could add one delegate to the room for the ocean, what would you expect to happen to the Amazon's arrows?
+Second. Before you'd call Central Africa a real stop on the road from the Amazon to Tibet, what would you want to measure there?
+And third. The authors suggest the same trick for disease spread between cities, or supply chains, or the brain. Where would you trust a forecaster's what-ifs most, and where least?
+
+[Back to the forest]
+So, back to the Amazon in a dry year, and the plateau fifteen thousand kilometres away.
+We still can't dry out a rainforest to find out. But we can ask a machine that has read forty years of the planet's records what it believes. Now we know how to listen to its answer: as a hunch, from a room with no ocean in it.
+That's all for now. The paper is linked in the show notes. Thanks for listening.

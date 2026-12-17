@@ -1,0 +1,72 @@
+
+[ColdOpen]
+Picture the Amazon rainforest in a dry year. Now go fifteen thousand kilometres east, to the Tibetan Plateau.
+Could a dry spell in that forest change the temperature on that plateau?
+You can't dry out a rainforest to find out. And the records can show you two places warming together. They can't easily tell you why.
+So a team tried something else. Train an AI to forecast next month, then edit the rainforest's past, a little, and see what the forecast says about everywhere else.
+Does that show you how the planet is wired? Or only how the AI thinks?
+
+[Title]
+The paper is by Kexuan Zhang and colleagues, in Shanghai, Valencia and Berlin, from December 2026.
+
+[FarApart]
+First, what they're looking for. Nearby places often share weather. A storm here is often a storm next door.
+But some links skip the neighbours. Every few years, the tropical Pacific runs warm, El Niño, and rain shifts far from the Pacific.
+Places far apart whose climate is linked. Scientists call that a teleconnection.
+And here's why they're hard. If two far-apart places warm together, maybe the first pushes the second. Maybe the second pushes the first. Or maybe a third player pushes both.
+Keep that third player in mind.
+
+[Forecaster]
+Now, the forecaster. The authors split the world's land into forty-six big regions.
+For each, decades of monthly records: temperature, rain, soil water, leafiness, and more. Each one measured against what's normal for that month.
+The AI reads the recent months, everywhere, and guesses next month's temperature and air dryness, everywhere.
+On the last five years, kept aside from training, it explained about nine-tenths of the swings. The best rival AI model managed a bit over eight-tenths.
+
+[TwoCopies]
+Now the experiment. Take the recent records and make two copies.
+In the second copy, change one thing. Make the Amazon a little greener: about half of a typical swing in its leaf cover, in every recent month.
+Everything else stays identical. Give both copies to the same forecaster, and compare its two forecasts.
+Any difference comes from that one edit. An edit to numbers, not to the forest.
+Repeat it for every region and every kind of record, average over many test months, and you get a map of who moves whom. Inside the forecaster.
+
+[AmazonMap]
+Here's what came out when they made the Amazon's leaves a little greener. This is the change in next month's temperature forecast. Darker means a bigger response.
+The forecast moves far away. The strongest responses are in East Asia. The Tibetan Plateau moves too, more moderately. And a little, in Africa.
+That's broadly in line with a route earlier studies described: from the Amazon, across Africa, to Tibet, carried by huge waves in the high atmosphere.
+
+[Similar]
+They also looked the other way: which regions, when nudged, move the Amazon's forecast.
+Nudge their leaves, their soil water, or their rain, and the maps come out remarkably similar.
+The authors say that fits how rain, soil and plants work together on land.
+
+[Relay]
+Then the clever part. If the road to Tibet runs through Africa, could a nudge in Africa alone do something similar?
+So they reset, and nudged Central Africa instead, sized so that Central Africa's own forecast moved about as much as the Amazon had made it move.
+And Tibet's forecast moved, strongly. In the forecaster's world, Central Africa looks like a stop on the road.
+The authors call it a candidate stop: consistent with a relay, not proof of one.
+
+[Checks]
+They checked their maps, too. Here's one Amazon map from the trained forecaster, and the same map after part of what it learned was reset to random.
+The reset model's forecast errors grew about five times larger, and the far-reaching pattern largely faded.
+Not blank, though. It piled one huge response onto a single region. Each map has its own colour scale.
+And against two standard statistical checks on the real records, some links matched, more often than chance. Overall, in the authors' words, the agreement was modest.
+
+[Ocean]
+Now the catch. Remember the third player?
+Every one of those forty-six regions is land. The forecaster never sees a single ocean temperature.
+But El Niño lives in the Pacific, and it can shift weather in South America, in Africa and in Asia.
+So the forecaster could learn to read the Amazon as a clue to what the Pacific is doing. Edit the Amazon, and Tibet's forecast moves, not necessarily because the forest pushes the plateau, but because, to the AI, the forest is how news from the ocean arrives.
+That's our reading, and the paper doesn't test it. Two smaller doubts: the way the AI reads the regions, one after another in a fixed order, may shape the arrows. And the simplest yardstick, next month as unusual as this month, is missing.
+
+[Verdict]
+So, does editing the past of a forecaster show you how the planet is wired? Not yet.
+It shows you how the forecaster thinks: its hunches, ranked, with arrows. Some line up with routes scientists had already described.
+That's useful. The strongest arrows are leads to test in full climate simulations, ones that include the oceans.
+
+[Questions]
+Two questions to think about.
+If you gave the forecaster the ocean, what would you expect to happen to the Amazon's arrows?
+And before calling Central Africa a real stop on the road to Tibet, what would you want to measure there?
+
+[End]
+That's all for now. The paper is linked in the description.
