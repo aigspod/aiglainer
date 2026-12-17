@@ -1,0 +1,60 @@
+[
+ {
+  "scene": "OceanLand",
+  "i": 0,
+  "v": 0.2,
+  "text": "This climate AI forecasts next month for every big land region on Earth. And it never sees the ocean.",
+  "say": "This climate AI forecasts next month for every big land region on Earth. And it never sees the ocean.",
+  "file": "cache/cb476c3707058a2f.wav",
+  "paced": true,
+  "dur": 7.885,
+  "heard": "This Climate AI forecasts next month for every big land region on Earth. And it never sees the ocean.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OceanLand",
+  "i": 1,
+  "v": 6.0,
+  "text": "Its inputs are land only: temperature, rain, soil water, leaves.",
+  "say": "Its inputs are land only: temperature, rain, soil water, leaves.",
+  "file": "cache/f4d111bb7f68194c.wav",
+  "dur": 5.275,
+  "heard": "Its inputs are land only. Temperature rain, soil water, leaves.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OceanNino",
+  "i": 0,
+  "v": 0.2,
+  "text": "But El Ni\u00f1o lives in the Pacific Ocean, and it can shift weather on several continents at once.",
+  "say": "But El Ni\u00f1o lives in the Pacific Ocean, and it can shift weather on several continents at once.",
+  "file": "cache/c292453b71010509.wav",
+  "dur": 6.975,
+  "heard": "But El Nino lives in the Pacific Ocean, and it can shift weather on several continents at once.",
+  "wer": 0.105
+ },
+ {
+  "scene": "OceanNino",
+  "i": 1,
+  "v": 6.0,
+  "text": "So when editing the Amazon moves the forecast for Tibet, here's one possibility. It's our reading; the paper doesn't test it. The AI may be using the Amazon as a clue to the ocean.",
+  "say": "So when editing the Amazon moves the forecast for Tibet, here's one possibility. It's our reading; the paper doesn't test it. The AI may be using the Amazon as a clue to the ocean.",
+  "file": "cache/edc3055696b140f1.wav",
+  "paced": true,
+  "dur": 12.945,
+  "heard": "So when editing the Amazon moves the forecast for Tibet, here's one possibility. It's our reading. The paper doesn't test it. The AI may be using the Amazon as a clue to the ocean.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OceanNino",
+  "i": 2,
+  "v": 16.0,
+  "text": "Give it the ocean, and would that link change? The whole story is in the seven-minute video.",
+  "say": "Give it the ocean, and would that link change? The whole story is in the seven-minute video.",
+  "file": "cache/42b6102139edbd3b.wav",
+  "paced": true,
+  "dur": 6.757,
+  "heard": "Give it the ocean and would that link change? The whole story is in the 7-minute video.",
+  "wer": 0.0
+ }
+]

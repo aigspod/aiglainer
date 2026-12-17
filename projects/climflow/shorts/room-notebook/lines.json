@@ -1,0 +1,60 @@
+[
+ {
+  "scene": "NbRow",
+  "i": 0,
+  "v": 0.2,
+  "text": "Could the order you read the world in decide who seems to cause what?",
+  "say": "Could the order you read the world in decide who seems to cause what?",
+  "file": "cache/d7fe7c73132fc099.wav",
+  "dur": 4.875,
+  "heard": "Could the order you read the world and decide who seems to cause what?",
+  "wer": 0.071
+ },
+ {
+  "scene": "NbRow",
+  "i": 1,
+  "v": 4.5,
+  "text": "This AI forecaster reads forty-six land regions one at a time, passing a running summary down the row, most connected first.",
+  "say": "This AI forecaster reads forty-six land regions one at a time, passing a running summary down the row, most connected first.",
+  "file": "cache/1a668144c88a0254.wav",
+  "dur": 9.625,
+  "heard": "This AI forecaster reads 46 land regions one at a time, passing a running summary down the row, most connected first.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NbOrder",
+  "i": 0,
+  "v": 0.2,
+  "text": "Train it with the order reversed, and its score falls from about nine-tenths to about seven-tenths. Order matters.",
+  "say": "Train it with the order reversed, and its score falls from about nine-tenths to about seven-tenths. Order matters.",
+  "file": "cache/5d963da67d6a8f72.wav",
+  "paced": true,
+  "dur": 8.047,
+  "heard": "Train it with the order reversed, and its score falls from about nine-tenths to about seven-tenths. Order matters.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NbFan",
+  "i": 0,
+  "v": 0.2,
+  "text": "As far as we can tell, each pass goes one way. So early seats get more chances to shape later forecasts.",
+  "say": "As far as we can tell, each pass goes one way. So early seats get more chances to shape later forecasts.",
+  "file": "cache/3234c11a64f11606.wav",
+  "paced": true,
+  "dur": 7.685,
+  "heard": "As far as we can tell, each pass goes one way, so early seats get more chances to shape later forecasts.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NbFan",
+  "i": 1,
+  "v": 9.0,
+  "text": "The authors scored other orders on forecasts. But would the map of who moves whom stay put? The whole audit is in the full video.",
+  "say": "The authors scored other orders on forecasts. But would the map of who moves whom stay put? The whole audit is in the full video.",
+  "file": "cache/7f589e23e21941d4.wav",
+  "paced": true,
+  "dur": 8.698,
+  "heard": "The authors scored other orders on forecasts, but with the map of who moves whom stay put. The whole audit is in the full video.",
+  "wer": 0.04
+ }
+]

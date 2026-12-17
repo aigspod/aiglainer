@@ -1,0 +1,62 @@
+[
+ {
+  "scene": "CkReset",
+  "i": 0,
+  "v": 0.2,
+  "text": "How do you check an AI's map of which climates move which? These authors tried three ways.",
+  "say": "How do you check an AI's map of which climates move which? These authors tried three ways.",
+  "file": "cache/19d7da3cf018e8e7.wav",
+  "paced": true,
+  "dur": 6.355,
+  "heard": "How do you check an AI's map, which climates move which? These authors tried three ways.",
+  "wer": 0.059
+ },
+ {
+  "scene": "CkReset",
+  "i": 1,
+  "v": 5.5,
+  "text": "First, randomize part of what it learned. Many of the far-reaching patterns fade. So the map depends on what it learned.",
+  "say": "First, randomize part of what it learned. Many of the far-reaching patterns fade. So the map depends on what it learned.",
+  "file": "cache/576412c6700f18da.wav",
+  "paced": true,
+  "dur": 7.851,
+  "heard": "First, randomize part of what it learned. Many of the far-reaching patterns fade, so the map depends on what it learned.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CkJoint",
+  "i": 0,
+  "v": 0.2,
+  "text": "Second, nudge related records together. Mostly the same regions still stand out, though the sizes change.",
+  "say": "Second, nudge related records together. Mostly the same regions still stand out, though the sizes change.",
+  "file": "cache/48786392028e3387.wav",
+  "paced": true,
+  "dur": 7.693,
+  "heard": "Second, nudge-related records together. Mostly the same regions still stand out, though the sizes change.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CkModest",
+  "i": 0,
+  "v": 0.2,
+  "text": "Third, compare with two statistical checks on climate records. The authors call the agreement modest.",
+  "say": "Third, compare with two statistical checks on climate records. The authors call the agreement modest.",
+  "file": "cache/949c97d82251b6db.wav",
+  "paced": true,
+  "dur": 6.809,
+  "heard": "Third, compare with two statistical checks on climate records. The authors call the agreement modest.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CkModest",
+  "i": 1,
+  "v": 6.5,
+  "text": "So they call the links hypotheses. Is it a map of the Earth, or of the forecaster? The full video lines up the suspects.",
+  "say": "So they call the links hypotheses. Is it a map of the Earth, or of the forecaster? The full video lines up the suspects.",
+  "file": "cache/f7fd5cf64f89a081.wav",
+  "paced": true,
+  "dur": 8.526,
+  "heard": "So they call the links hypotheses. Is it a map of the Earth or of the forecaster? The full video lines up the suspects.",
+  "wer": 0.0
+ }
+]

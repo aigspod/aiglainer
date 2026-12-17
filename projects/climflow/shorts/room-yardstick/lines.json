@@ -1,0 +1,61 @@
+[
+ {
+  "scene": "YdScore",
+  "i": 0,
+  "v": 0.2,
+  "text": "Nine-tenths sounds great. But how hard was the test?",
+  "say": "Nine-tenths sounds great. But how hard was the test?",
+  "file": "cache/81a4cee707e132f5.wav",
+  "paced": true,
+  "dur": 3.99,
+  "heard": "nine tenths sounds great but how hard was the test",
+  "wer": 0.0
+ },
+ {
+  "scene": "YdScore",
+  "i": 1,
+  "v": 4.0,
+  "text": "This AI forecaster explained about nine-tenths of next month's swings, better than every rival in its main table.",
+  "say": "This AI forecaster explained about nine-tenths of next month's swings, better than every rival in its main table.",
+  "file": "cache/68bd27b189fb886e.wav",
+  "dur": 8.4,
+  "heard": "This AI forecaster explained about nine-tenths of next month's swings better than every rival in its main table.",
+  "wer": 0.0
+ },
+ {
+  "scene": "YdMissing",
+  "i": 0,
+  "v": 0.2,
+  "text": "But the simplest yardstick is missing. Just copy how unusual this month was into next month. That score isn't reported.",
+  "say": "But the simplest yardstick is missing. Just copy how unusual this month was into next month. That score isn't reported.",
+  "file": "cache/09efa903cf0fcde3.wav",
+  "paced": true,
+  "dur": 8.434,
+  "heard": "But the simplest yardstick is missing. Just copy how unusual this month was into next month. That score isn't reported.",
+  "wer": 0.0
+ },
+ {
+  "scene": "YdNormal",
+  "i": 0,
+  "v": 0.2,
+  "text": "And the trend, and what counts as normal, were worked out from the whole record, test years included. The authors say so themselves.",
+  "say": "And the trend, and what counts as normal, were worked out from the whole record, test years included. The authors say so themselves.",
+  "file": "cache/47867985903e16dc.wav",
+  "paced": true,
+  "dur": 8.736,
+  "heard": "And the trend, and what counts as normal, were worked out from the whole record, test years included. The authors say so themselves.",
+  "wer": 0.0
+ },
+ {
+  "scene": "YdNormal",
+  "i": 1,
+  "v": 9.0,
+  "text": "Neither proves the score is wrong. But would it hold up on a stricter test? The whole story is in the full video.",
+  "say": "Neither proves the score is wrong. But would it hold up on a stricter test? The whole story is in the full video.",
+  "file": "cache/2f65ce4cb3ef21fe.wav",
+  "paced": true,
+  "dur": 7.675,
+  "heard": "Neither proves the score is wrong, but would it hold up on a stricter test? The whole story is in the full video.",
+  "wer": 0.0
+ }
+]

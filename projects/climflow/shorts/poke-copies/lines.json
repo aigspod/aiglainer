@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "CopiesEdit",
+  "i": 0,
+  "v": 0.2,
+  "text": "Can you test what a rainforest does to weather fifteen thousand kilometres away, without touching a tree?",
+  "say": "Can you test what a rainforest does to weather fifteen thousand kilometres away, without touching a tree?",
+  "file": "cache/9e1a609c6558e515.wav",
+  "dur": 7.35,
+  "heard": "Can you test what a rainforest does to weather 15,000 kilometers away without touching a tree?",
+  "wer": 0.118
+ },
+ {
+  "scene": "CopiesEdit",
+  "i": 1,
+  "v": 6.0,
+  "text": "Train an AI to forecast next month. Make two copies of the recent records, and in one, raise the Amazon's leaf cover a little.",
+  "say": "Train an AI to forecast next month. Make two copies of the recent records, and in one, raise the Amazon's leaf cover a little.",
+  "file": "cache/ca8f73c4551f0f63.wav",
+  "paced": true,
+  "dur": 9.621,
+  "heard": "Train an AI to forecast next month. Make two copies of the recent records, and in one, raise the Amazon's leaf cover a little.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CopiesEdit",
+  "i": 2,
+  "v": 13.0,
+  "text": "Same AI, both copies. Compare.",
+  "say": "Same AI, both copies. Compare.",
+  "file": "cache/1b207b0c33969a7c.wav",
+  "paced": true,
+  "dur": 3.71,
+  "heard": "Same AI, both copies. Compare.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CopiesMap",
+  "i": 0,
+  "v": 0.2,
+  "text": "This map is from the paper. Darker means the temperature forecast moved more.",
+  "say": "This map is from the paper. Darker means the temperature forecast moved more.",
+  "file": "cache/c078d303fb13cec0.wav",
+  "paced": true,
+  "dur": 6.169,
+  "heard": "This map is from the paper. Darker means the temperature forecast moved more.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CopiesMap",
+  "i": 1,
+  "v": 5.0,
+  "text": "Far from the Amazon, it moves most in East Asia, and less on the Tibetan Plateau.",
+  "say": "Far from the Amazon, it moves most in East Asia, and less on the Tibetan Plateau.",
+  "file": "cache/701485cfa764bb56.wav",
+  "dur": 6.625,
+  "heard": "Far from the Amazon, it moves most in East Asia and less on the Tibetan Plateau.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CopiesMap",
+  "i": 2,
+  "v": 12.0,
+  "text": "But that shows how the AI thinks, not yet how the planet works. The whole story is in the seven-minute video.",
+  "say": "But that shows how the AI thinks, not yet how the planet works. The whole story is in the seven-minute video.",
+  "file": "cache/d586944fabdd946b.wav",
+  "paced": true,
+  "dur": 7.903,
+  "heard": "But that shows how the AI thinks, not yet how the planet works. The whole story is in the 7-minute video.",
+  "wer": 0.0
+ }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "scene": "RelayRoute",
+  "i": 0,
+  "v": 0.2,
+  "text": "Could Central Africa be a relay station between the Amazon and Tibet?",
+  "say": "Could Central Africa be a relay station between the Amazon and Tibet?",
+  "file": "cache/ee7db642ec2f02d2.wav",
+  "dur": 5.35,
+  "heard": "Could Central Africa be a relay station between the Amazon and Tibet?",
+  "wer": 0.0
+ },
+ {
+  "scene": "RelayRoute",
+  "i": 1,
+  "v": 5.0,
+  "text": "Earlier work proposed a route like that. This team checked it inside a forecasting AI.",
+  "say": "Earlier work proposed a route like that. This team checked it inside a forecasting AI.",
+  "file": "cache/ec0b30f51e5a39d8.wav",
+  "paced": true,
+  "dur": 6.44,
+  "heard": "Earlier work proposed a route like that. This team checked it inside a forecasting AI.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RelayMap",
+  "i": 0,
+  "v": 0.2,
+  "text": "Editing the Amazon's leaf cover in the AI's inputs had shifted its forecast for Central Africa. So, in a separate run, they edited Central Africa's leaves by a matching amount.",
+  "say": "Editing the Amazon's leaf cover in the AI's inputs had shifted its forecast for Central Africa. So, in a separate run, they edited Central Africa's leaves by a matching amount.",
+  "file": "cache/c55280f8934c841f.wav",
+  "paced": true,
+  "dur": 12.874,
+  "heard": "Editing the Amazon's leaf cover in the AI's inputs had shifted its forecast for Central Africa. So, in a separate run, they edited Central Africa's leaves by a matching amount.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RelayMap",
+  "i": 1,
+  "v": 9.0,
+  "text": "And the Tibet forecast moved as well.",
+  "say": "And the Tibet forecast moved as well.",
+  "file": "cache/468b2acfed2ea5b6.wav",
+  "dur": 3.175,
+  "heard": "And the Tibet forecast moved as well.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RelayMap",
+  "i": 2,
+  "v": 12.0,
+  "text": "The authors call Central Africa a candidate stop: consistent with a relay, not proof. What would you measure there? The whole story is in the seven-minute video.",
+  "say": "The authors call Central Africa a candidate stop: consistent with a relay, not proof. What would you measure there? The whole story is in the seven-minute video.",
+  "file": "cache/bd6e9caa9fa86cb4.wav",
+  "paced": true,
+  "dur": 11.996,
+  "heard": "The authors call Central Africa a candidate stop, consistent with a relay, not proof. What would you measure there? The whole story is in the 7-minute video.",
+  "wer": 0.0
+ }
+]
