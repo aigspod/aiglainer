@@ -1,0 +1,31 @@
+{
+ "source": "NOAA CPC Oceanic Nino Index, oni.ascii.txt, read Dec 17, 2026",
+ "season": [
+  "NDJ 2025",
+  "DJF 2026",
+  "JFM 2026",
+  "FMA 2026",
+  "MAM 2026",
+  "AMJ 2026",
+  "MJJ 2026",
+  "JJA 2026",
+  "JAS 2026",
+  "ASO 2026",
+  "SON 2026"
+ ],
+ "oni": [
+  -0.6,
+  -0.39,
+  -0.21,
+  0.11,
+  0.46,
+  0.95,
+  1.39,
+  1.8,
+  2.16,
+  2.51,
+  2.73
+ ],
+ "max_before_2026": 2.59,
+ "first_year": 1950
+}
