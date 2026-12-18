@@ -21,6 +21,7 @@ line gives the same audio; a take Whisper hears wrong or that stops for over a s
 (VOX_TRIES in all, the best kept). Kokoro's phoneme markup means nothing to VoxCPM2, so lexicon.VOX_SAY respells for it
 (ARPAbet in braces, '{N OW1 AH0}'), as does a project's own VOX_SAY; its plain SAY respellings still apply. Its clips are keyed apart from Kokoro's.
 """
+import unicodedata
 import hashlib, json, os, re, sys
 import numpy as np
 from . import project, lexicon, hosts, backend
@@ -175,7 +176,9 @@ def say_numbers(s):
     return s.replace('zero point', 'point')
 
 def words(s):
-    s = say_numbers(s.lower().replace('’', "'").replace('-', ' '))
+    s = s.lower().replace('’', "'").replace('-', ' ')
+    s = ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c))     # Whisper writes Niño or Nino
+    s = say_numbers(s)
     return re.sub(r'[^a-z ]', ' ', s.replace("'", '')).split()
 
 def wer(ref, hyp):
