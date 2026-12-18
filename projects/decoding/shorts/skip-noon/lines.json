@@ -1,0 +1,62 @@
+[
+ {
+  "scene": "NoonFull",
+  "i": 0,
+  "v": 0.2,
+  "text": "This AI knows where it's morning. Here's its forecast for the next six hours. Red land will warm up. In Africa, the sun is climbing.",
+  "say": "This AI knows where it's morning. Here's its forecast for the next six hours. Red land will warm up. In Africa, the sun is climbing.",
+  "file": "cache/8265c7bb19dda8d8.wav",
+  "paced": true,
+  "dur": 10.264,
+  "heard": "This AI knows where it's morning. Here's its forecast for the next six hours. Red land will warm up. In Africa, the sun is climbing.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NoonFull",
+  "i": 1,
+  "v": 10.0,
+  "text": "To make a forecast, it works through sixteen stages. So scientists skipped them, with just a small translator in their place.",
+  "say": "To make a forecast, it works through sixteen stages. So scientists skipped them, with just a small translator in their place.",
+  "file": "cache/25b02fb81405662e.wav",
+  "paced": true,
+  "dur": 8.783,
+  "heard": "To make a forecast, it works through 16 stages, so scientists skip them with just a small translator in their place.",
+  "wer": 0.048
+ },
+ {
+  "scene": "NoonSkip",
+  "i": 0,
+  "v": 0.3,
+  "text": "And Africa still heats up. On average, the two maps match at point nine four, where one is perfect.",
+  "say": "And Africa still heats up. On average, the two maps match at point nine four, where one is perfect.",
+  "file": "cache/7a2705e069a4a4ca.wav",
+  "paced": true,
+  "dur": 7.324,
+  "heard": "and Africa still heats up. On average, the two maps match at .94, where one is perfect.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NoonSkip",
+  "i": 1,
+  "v": 8.0,
+  "text": "It did get a hint. The AI is told how much sunlight is on the way.",
+  "say": "It did get a hint. The AI is told how much sunlight is on the way.",
+  "file": "cache/eadaff0dcbbf6255.wav",
+  "paced": true,
+  "dur": 5.297,
+  "heard": "It did get a hint. The AI is told how much sunlight is on the way.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NoonSkip",
+  "i": 2,
+  "v": 16.0,
+  "text": "So what is the middle for? See the five-minute video.",
+  "say": "So what is the middle for? See the five-minute video.",
+  "file": "cache/903629a12a907999.wav",
+  "paced": true,
+  "dur": 4.746,
+  "heard": "So what is the middle for? See the 5-minute video.",
+  "wer": 0.0
+ }
+]

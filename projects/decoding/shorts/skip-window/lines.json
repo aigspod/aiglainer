@@ -1,0 +1,61 @@
+[
+ {
+  "scene": "WindowAlone",
+  "i": 0,
+  "v": 0.2,
+  "text": "Could you forecast the weather with no news from anywhere else? Your phone is dead. All you have is two pictures of the sky around you. One from now, one from six hours ago.",
+  "say": "Could you forecast the weather with no news from anywhere else? Your phone is dead. All you have is two pictures of the sky around you. One from now, one from six hours ago.",
+  "file": "cache/de62b27376262723.wav",
+  "paced": true,
+  "dur": 12.549,
+  "heard": "Could you forecast the weather with no news from anywhere else? Your phone is dead. All you have is two pictures of the sky around you. One from now, one from six hours ago.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WindowAlone",
+  "i": 1,
+  "v": 13.0,
+  "text": "And you know the place, the hour, and the time of year.",
+  "say": "And you know the place, the hour, and the time of year.",
+  "file": "cache/d8804c833fcb5c99.wav",
+  "dur": 3.725,
+  "heard": "and you know the place, the hour, and the time of year.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WindowMap",
+  "i": 0,
+  "v": 0.3,
+  "text": "Scientists tried that on an AI. They skipped the sixteen stages where places swap news, and put in a small translator. And a forecast still came out.",
+  "say": "Scientists tried that on an AI. They skipped the sixteen stages where places swap news, and put in a small translator. And a forecast still came out.",
+  "file": "cache/111016f816a99820.wav",
+  "paced": true,
+  "dur": 10.756,
+  "heard": "Scientists tried that on an AI. They skipped the 16 stages where places swap news and put in a small translator, and a forecast still came out.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WindowMap",
+  "i": 1,
+  "v": 9.0,
+  "text": "Giant waves of air pressure, nearly where the full forecast puts them. Fainter, but there.",
+  "say": "Giant waves of air pressure, nearly where the full forecast puts them. Fainter, but there.",
+  "file": "cache/2cc7e3fe441f4965.wav",
+  "paced": true,
+  "dur": 6.595,
+  "heard": "Giant waves of air pressure, nearly where the full forecast puts them. Fainter but there.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WindowMap",
+  "i": 2,
+  "v": 15.0,
+  "text": "So how much of the weather is just habit? See the five-minute video.",
+  "say": "So how much of the weather is just habit? See the five-minute video.",
+  "file": "cache/db75fdf1c340d27d.wav",
+  "paced": true,
+  "dur": 5.308,
+  "heard": "So how much of the weather is just habit? See the 5-minute video.",
+  "wer": 0.0
+ }
+]
