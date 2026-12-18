@@ -31,7 +31,7 @@ pressure fit together from the start at large scales, and increasingly at small 
 
 | | GraphCast | Aurora | ArchesWeather-M |
 |---|---|---|---|
-| maker | Google DeepMind | Microsoft | Inria (say "a small research model") |
+| maker | Google DeepMind | Microsoft | a research group (say "a small research model") |
 | kind | graph network on a globe-covering mesh | transformer, three sizes down and up | transformer, down and up |
 | blocks | 16 | 48 | 32 |
 | weights | 36.7 million | 1.3 billion | 89 million |
