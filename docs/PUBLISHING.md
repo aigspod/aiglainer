@@ -99,6 +99,10 @@ If the call times out on a big file (archive.org did), start the fetch without a
 - Check `feed.xml` parses (`python3 -c "import xml.dom.minidom; xml.dom.minidom.parse('feed.xml')"`), commit on `main`
   ("Add episode NN: <title>"), push.
 
+- **Time the episode** (owner, Dec 17, 2026): instead of pushing to `main`, push that commit to `release/<UTC time>-epNNN` in the site
+  repo and GitHub publishes it after that time, laptop or no laptop (`tools/release.md` there). archive.org can't be timed: upload first.
+- **Start a set the next day** (owner, Dec 17, 2026): overlapping with another set's videos, or several on one day, is fine.
+
 ## After publishing
 
 Record links and ids in the topic's `AGENTS.md` files (see `projects/epiplexity/videos/AGENTS.md` "Published"), then
