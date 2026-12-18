@@ -50,6 +50,10 @@ If the call times out on a big file (archive.org did), start the fetch without a
     "English by YouTube (automatic)"). Merge such cues into the one before before uploading (Nov 27, 2026: the epiguide
     `map` short's "shelf.", 0.42 s). Fetch the SRT with a cache-busting query (`?v=` + time) after editing it, or the
     browser serves the old one.
+  - **Done sometimes doesn't save** (mistic, Dec 17, 2026: 2 of 9, with valid files): the dialog closes but the row doesn't say "English by
+    you". Open it and upload the file again; the second try worked both times. Check the row before going on.
+- **Schedule at upload** (mistic, Dec 17, 2026): hand over all the files at once; they stay private until their dates. Visibility →
+  Schedule, then read the date, the time and the button ("Schedule", not "Publish") back before clicking: the time box can lose focus.
 - **Stagger the shorts** (owner, Nov 27, 2026): publish the long videos together, then schedule the shorts about a
   day apart (Visibility → Schedule), strongest hook first, rather than publishing all five within minutes. In the
   three same-hour batches so far, one short took most of the views: the newest twice (epiguide `cola` 129 vs 0-11;
