@@ -17,3 +17,8 @@ story read (Copilot), in [../reviews/](../reviews/); `script_v2.txt` is the revi
 - The audio reviewer (GPT-6.3 Astra) was given three 130 s excerpts: it heard the first ("ship", with two slightly mechanical passages at 0:41
   and 1:25) and couldn't play the other two. Nobody has listened to the whole episode.
 - "Philine Bommer" comes back from Whisper as "Felina Balmer" (accepted; a person should check it).
+
+## Published
+
+- archive.org, Dec 17, 2026: https://archive.org/details/mistic-pod (file: https://archive.org/download/mistic-pod/Mistic_pod.mp3,
+  26,101,167 bytes, checksum matches the build). The feed entry (episode 36) follows separately.
