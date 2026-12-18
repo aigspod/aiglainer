@@ -13,7 +13,7 @@ SCENE_MODULES = ['scenes']
 MUSIC = dict(style='analog', level=0.8, duck_db=9, duck_ramp=1.2, duck_bridge=2.0, intro_until='Title', arp_from='Forecaster', arp_until='Verdict')
 
 CHAPTER_TITLES = {'ColdOpen': 'Two warm Pacifics', 'Title': 'They switched on El Niño inside an AI', 'Package': 'El Niño is a package',
-                  'Forecaster': 'A forecaster that learned', 'Desk': 'The control desk', 'Push': 'The push (Fig. 5)', 'Follow': 'Did the rain follow? (Fig. 6)',
+                  'Forecaster': 'A forecaster that learned', 'Desk': 'The control desk', 'Push': 'The push (Fig. 5)', 'Follow': 'Did the air follow? (Fig. 6)',
                   'Size': 'Six times life size', 'Checks': 'Two checks', 'Verdict': 'Verdict', 'Questions': 'Questions to think about', 'End': 'The paper'}
 
 DESCRIPTION = """They Switched On El Niño Inside an AI. A motion-graphics explainer of "Can we intervene in a Deep Learning Weather Prediction Model? Opportunities and Perspectives" (the MISTIC toolkit).

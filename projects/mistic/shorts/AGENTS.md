@@ -13,3 +13,16 @@ An aigs pod extra: read [../AGENTS.md](../AGENTS.md) first. 9:16 shorts, one ide
 | `understand-thermometer` | A Match to a Thermometer | Warm the input map and the AI shrugs; push inside and it doesn't; not a fair race | `understand` | App. C6 | |
 
 Native vertical scenes for the `dial-*` shorts: `dialshorts.py` (imports `../videos/mistickit.py`).
+
+## Published
+
+Uploaded Dec 17, 2026, scheduled for 9:00 Eastern; the first description line links the long video. Related video still to set on each, once its long video is public.
+
+| Short | Link | Goes public |
+|---|---|---|
+| `dial-size` | https://youtube.com/shorts/gS1NbHwivsI | Dec 23 |
+| `dial-random` | https://youtube.com/shorts/s4L0EkVhq78 | Dec 24 |
+| `storm-chairs` | https://youtube.com/shorts/3SrrWlQ4JFc | Dec 26 |
+| `storm-radar` | https://youtube.com/shorts/nJ8rwlrlmfY | Dec 27 |
+| `understand-slips` | https://youtube.com/shorts/UUSyDUSRbr4 | Dec 29 |
+| `understand-thermometer` | https://youtube.com/shorts/tj6t2DrvNNc | Dec 30 |
