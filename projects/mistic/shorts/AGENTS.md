@@ -20,9 +20,9 @@ Uploaded Dec 17, 2026, scheduled for 9:00 Eastern; the first description line li
 
 | Short | Link | Goes public |
 |---|---|---|
-| `dial-size` | https://youtube.com/shorts/gS1NbHwivsI | Dec 23 |
-| `dial-random` | https://youtube.com/shorts/s4L0EkVhq78 | Dec 24 |
-| `storm-chairs` | https://youtube.com/shorts/3SrrWlQ4JFc | Dec 26 |
-| `storm-radar` | https://youtube.com/shorts/nJ8rwlrlmfY | Dec 27 |
-| `understand-slips` | https://youtube.com/shorts/UUSyDUSRbr4 | Dec 29 |
-| `understand-thermometer` | https://youtube.com/shorts/tj6t2DrvNNc | Dec 30 |
+| `dial-size` | https://youtube.com/shorts/gS1NbHwivsI | Dec 19 |
+| `dial-random` | https://youtube.com/shorts/s4L0EkVhq78 | Dec 20 |
+| `storm-chairs` | https://youtube.com/shorts/3SrrWlQ4JFc | Dec 22 |
+| `storm-radar` | https://youtube.com/shorts/nJ8rwlrlmfY | Dec 23 |
+| `understand-slips` | https://youtube.com/shorts/UUSyDUSRbr4 | Dec 25 |
+| `understand-thermometer` | https://youtube.com/shorts/tj6t2DrvNNc | Dec 26 |

@@ -21,4 +21,5 @@ story read (Copilot), in [../reviews/](../reviews/); `script_v2.txt` is the revi
 ## Published
 
 - archive.org, Dec 17, 2026: https://archive.org/details/mistic-pod (file: https://archive.org/download/mistic-pod/Mistic_pod.mp3,
-  26,101,167 bytes, checksum matches the build). The feed entry (episode 36) follows separately.
+  26,101,167 bytes, checksum matches the build). The feed entry (episode 36) is queued for Dec 18, 13:30 UTC
+  on the site repo's `release/2026-12-18T1330Z-ep036` branch.

@@ -15,6 +15,6 @@ Uploaded to The AIGS Pod on Dec 17, 2026, private until the scheduled time (East
 
 | Video | Link | Goes public |
 |---|---|---|
-| `dial` | https://youtu.be/yFZRioOH8Ys | Dec 22 14:00 |
-| `storm` | https://youtu.be/LczgM_gGcwA | Dec 25 14:00 |
-| `understand` | https://youtu.be/Nqsndn0O1cs | Dec 28 14:00 |
+| `dial` | https://youtu.be/yFZRioOH8Ys | Dec 18 14:00 |
+| `storm` | https://youtu.be/LczgM_gGcwA | Dec 21 14:00 |
+| `understand` | https://youtu.be/Nqsndn0O1cs | Dec 24 14:00 |
