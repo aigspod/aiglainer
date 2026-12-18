@@ -1,0 +1,128 @@
+[Cold open]
+It's December 2026, and the tropical Pacific Ocean is running a fever.
+It's called El Niño. By the traditional measure, this autumn's reading was the highest since the records began, in 1950. A huge patch of ocean, almost three degrees Celsius warmer than usual.
+That took months to build.
+I want to tell you about a different El Niño. This one took five days. It happened inside a computer, in an artificial intelligence that forecasts the weather.
+Nobody changed the weather it was shown. Instead, a team of scientists reached inside, while it was working, and pushed.
+And its ocean warmed. Its rain shifted. Its trade winds weakened. A lot like the real thing.
+So here's the question for today. If you push one idea inside a machine, and the right weather follows, does the machine know how weather works?
+
+[Welcome]
+Hi, and welcome.
+The paper is by Philine Bommer and colleagues, at universities and institutes in Scotland, Germany, Switzerland and the Netherlands. It came out this month. It hasn't been through peer review yet.
+It has two halves. In the first, the push works beautifully. In the second, the same push fails. And I think the failure is the key to understanding the success.
+We went through their numbers, so I'll tell you what holds up, and where we have doubts of our own.
+
+[The fever]
+Let's start with the ocean.
+In a normal year, steady winds blow west across the tropical Pacific. They pile up warm water on the Asian side. Warm water feeds rain, so that's where the big rains fall, around Indonesia.
+Every few years, those winds weaken. The warm water spreads back east. And the rain goes with it.
+That's El Niño. And because it moves so much heat and rain, it tugs on weather far beyond the Pacific. There's an opposite, too, when the middle of the ocean runs cool. That's La Niña.
+The thing to hold on to is this. El Niño is a package. Warm water, shifted rain, weaker winds, changes in air pressure. They come together, because each one pushes on the others.
+So if a machine really knew how El Niño works, you'd expect it to know the whole package.
+
+[The forecaster nobody can read]
+Now, the machine. It's called Aurora, and it was built by Microsoft.
+For decades, forecasts came from physics. People wrote down the laws of moving air and heat, and a supercomputer worked through them.
+Aurora wasn't given those laws. It was shown decades of past weather, again and again. Here's the state of the world. Guess it six hours later. Wrong? Adjust. Try again.
+To look five days ahead, it takes its own six-hour guess, and guesses from that. Then again. Twenty little steps.
+Forecasters built this way are now among the best in the world. But they come with an odd problem. Ask a physics model why it said rain, and you can trace the laws. Ask Aurora, and what you have is more than a billion numbers that it taught itself.
+That matters. A machine can be right for the wrong reasons. And as the climate warms, it will meet weather unlike anything it has seen. You'd want to know whether it learned how weather works, or only what usually comes next.
+So how do you look inside?
+
+[The listener]
+Picture an orchestra. An absurdly large one. A hundred and thirty-three million players.
+That's about how many numbers are alive inside Aurora at the stage where the scientists did most of this work. Each number is a player, and at every step, each one plays louder or softer.
+One more thing about this orchestra. It's seated like a map. Every chair belongs to a spot on the globe. The players for Peru sit in Peru. And there are layers. Some chairs belong to the surface. Others belong to the air above it.
+The orchestra is my picture. But the map is real. That's how Aurora keeps its numbers.
+Now bring in a listener. This listener knows nothing about weather. They hear the orchestra play for hundreds of different days, and each time, we tell them one thing. How warm Aurora thinks the middle of the Pacific is.
+After a while, they can do it by ear. Some players matter more, some less, and the listener learns the right mix. In research, a listener like that is called a probe.
+And it worked. On days it had never heard, the probe could tell how warm Aurora's Pacific was, usually to within about half a degree.
+So the idea is in there. Somewhere in all that sound, Aurora is keeping track of El Niño.
+But hearing it isn't the same as knowing that it matters. Maybe the rest of the orchestra ignores it. To find out, you have to touch something.
+
+[The push]
+Here's the clever part. The listener's recipe tells you which players go up when the Pacific warms, and which go down.
+So turn the recipe around. Write every player a slip of paper. You, a touch louder. You, a touch softer. A hundred and thirty-three million slips.
+It's a trick from chatbot research, and it's called steering. In 2024, the company Anthropic turned up one idea inside its chatbot, the idea of the Golden Gate Bridge. For a day, it could hardly talk about anything else.
+Here, the idea is a warm Pacific. Hand out the slips at every one of the twenty steps, and let the orchestra play on.
+The ocean warmed. And it kept on warming, a bit more with every step.
+And the package came with it. Moisture gathered over the middle of the Pacific, and thinned out around Indonesia. The trade winds weakened. Air pressure shifted.
+The authors laid those changes next to the pattern from real El Niño days. For moisture, on a scale where one is a perfect match in shape, it scored almost point nine. They also checked six key regions in the tropics. All six moved the right way.
+Then they turned the slips over. Louder became softer. And a forecast that began in an El Niño slid into a La Niña. With a gentler push, they flipped seventy-five forecasts out of seventy-five.
+Now, how big was this?
+By day five, the full push had warmed that patch of ocean by more than eight degrees. An ordinary El Niño in their records is a bit over one.
+So this is a cartoon El Niño. About six times life size. The right shape, drawn with a very thick pen. That's fine for a test. But keep in mind that the scores I just gave you judge the shape, not the size.
+
+[Two checks]
+You might be suspicious. Push a machine that hard, and surely something happens.
+So they tried shuffled slips. Pushes of the same strength, in random directions. The Pacific barely moved. Less than a hundredth of a degree. So it isn't just the force. It's the recipe.
+Then they tried something more obvious. Forget the inside. Change the weather map you feed in. Paint that patch of ocean three degrees warmer, right at the start, and let the forecast run.
+Aurora shrugged it off. The patch ended up very slightly cooler than if they'd left it alone, and the rain pattern came out wrong.
+It's like holding a match to a thermometer. You've changed the reading. You haven't given anyone a fever.
+I'd be a little careful with that comparison, though. The painted map was one change, at the start, to the sea surface alone. The slips went out twenty times. So it isn't quite a fair race.
+Still, that's the end of the first half, and it's a striking one. An idea you can find, push, and watch spread into the weather around it. So the natural next thought is, could you use this to fix something?
+
+[The weak hurricanes]
+Aurora has a known weakness. Its hurricanes are too gentle.
+It can track a storm across an ocean. But in the strongest ones, the real winds are far fiercer than the winds it predicts. Other AI forecasters do this too. One likely reason is that the past weather they learned from is itself too soft on storms.
+That's not a small thing. Whether you board up a window or leave town depends on how strong that wind will be.
+So, same plan. Bring in a listener. Have it learn the sound of a strong storm. Write the slips. Make the weak storms stronger.
+And it fell apart at the first step. The listener could barely hear it. Its guesses at a storm's strength were poor, in every ocean they tried.
+They pushed anyway. Averaged across the world's storms, a day ahead, the improvement was zero.
+Why would El Niño be so easy, and a hurricane so hard?
+Remember how the orchestra is seated. Every chair is a spot on the map, and the chairs don't move.
+El Niño is enormous, and it stays put. The same players carry that tune every day. But a hurricane travels. In five days, it might cross a thousand kilometres of ocean. The tune passes from chair to chair to chair.
+So which players had the listener picked? When the authors looked, the chosen chairs were scattered all over the globe. Most weren't even in the right ocean. It was guessing at the storm from distant clues.
+And you can't strengthen a storm by handing slips to the wrong players. They tested that directly. Silence the listener's chosen players, and the storm's wind changed no more than if you'd silenced players at random.
+That's the lesson of the whole paper, for me. A player can be a good clue to the tune without being the one who's playing it.
+
+[The coach]
+So the authors tried a fourth method, and this one did something.
+Instead of fixed slips, think of a coach. A small add-on, at one stage inside Aurora, with a few thousand numbers of its own. It listens to what's being played right now, and answers. And it's trained. It practises on past storms, and gets corrected against the official record of how strong they really were.
+With the coach, the error in peak wind fell by about a quarter, a day ahead. Five days out, by about a sixth.
+That's a real gain. But two things in the paper take some of the shine off it.
+First. The coach was given a head start. It began with the listener's recipe. So the authors asked, what if it starts from random numbers instead? It ended up just as good. In the longer version, if anything, a bit better. The recipe helped it learn faster. It didn't make it smarter.
+Second, the humble rival. Forget the inside of the machine. Take Aurora's finished number, and correct it with a straight line. If it usually says this, when the truth is that, then nudge it up by so much. Weather services have done this for half a century.
+On peak wind, the straight line was at least as good nearly everywhere. In the Atlantic and the western Pacific, it clearly won.
+So why reach inside at all?
+Because a hurricane is a package, too. The fierce wind and the low pressure at its heart belong together. A straight line changes the wind and leaves everything else alone. On paper, you get a stronger storm with a weak storm's pressure.
+The coach works further back, before the forecast is finished. When it strengthened the wind, the pressure fell as well, in roughly eight cases out of ten. The package held together better.
+That's the best argument for fixing things on the inside.
+Then they brought in one last witness. Satellites with radar, that can see the wind on the sea surface right through the clouds.
+Compared with the radar, the peak wind did get closer. But the map of the wind, the shape of the storm, got worse. On that same scale, where one is a perfect match, it dropped from about point eight to about point six. The coached storms came out rough and blocky.
+It had been trained on one number, the peak. And it found a way to please that number.
+
+[Who got the slips?]
+Let's go back to the Pacific.
+The hurricanes taught us to ask a question. Who, exactly, got the slips? I'd like to ask that about El Niño too. This part is our reading, not the paper's.
+Remember how the listener learned. It heard hundreds of days. El Niño days, La Niña days, ordinary days. And a recipe learned that way is, quite literally, a blend of how the whole orchestra sounded on those days.
+But think about what an El Niño day sounds like. It isn't only the ocean players. The rain is in the wrong place, so the rain players sound different. The winds are weak, so the wind players sound different too.
+So when the slips went out, they didn't go only to the ocean. They went to the air as well. By the paper's own numbers, about three-fifths of the push landed on the layers that stand for the air.
+You see the problem.
+We pushed. The rain moved. And we said, look, it knows that a warm ocean moves the rain. But maybe we'd handed the rain its own slip.
+Did the machine work out the consequences? Or did we give it the answer along with the question?
+I don't think the paper settles that. There are hints both ways.
+In favour of the machine: they pushed at nine different stages, and even a push at the very first one, with the whole network still to go, gave a similar pattern. And when they stopped pushing, most of the change stayed put for the rest of the five days. The forecast carried it.
+Against: the winds high in the atmosphere, which would take time to respond, were among the weakest matches. And when they pushed towards La Niña, the clouds didn't follow the real pattern at all.
+Here's the test I'd love to see. Give slips to the ocean players only. Not one to the rain. Not one to the wind. Then sit back, and listen for whether the rain comes in by itself.
+If it does, that's a machine that has learned something about how the weather fits together.
+
+[Verdict]
+So. If you push one idea inside a machine, and the right weather follows, does the machine know how weather works?
+Here's where I've landed.
+El Niño is in there. You can find it, you can push it, and it brings its weather along. That's more than anyone could say from looking at forecasts alone.
+Whether Aurora knows why those things go together is still open. A push only tells you what the machine worked out if you know what you handed it.
+And as a repair kit, it isn't ready. The simple push couldn't fix a hurricane. The trained one could, partly, but it roughened the storm, and on peak wind alone, a straight line does as well or better.
+I like this paper, though, and one reason is that I could tell you all of that. The authors tried the random start, and the straight line, and the satellite. They published the parts where their own method loses. And the code is out there, so someone can go and run that test.
+
+[Questions to think about]
+Two questions to take with you.
+If you could hand out slips to only one part of the orchestra, which part would you choose, and what would you listen for?
+And if a forecast gets the strongest wind right and the shape of the storm wrong, would you call it fixed?
+
+[Back to the Pacific]
+Out in the real Pacific, the fever is still running. Forecasters expect this El Niño to peak in the next month or two, and then fade through the spring.
+Nobody is pushing it. The ocean, the wind and the rain are handing each other the slips.
+That's the thing we'd like to find inside the machine.
+The paper is linked in the show notes, with the details I skipped. Thanks for listening.

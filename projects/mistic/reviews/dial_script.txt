@@ -1,0 +1,35 @@
+This year, the tropical Pacific warmed by almost three degrees Celsius. It took months.
+This is the same ocean inside an artificial intelligence that forecasts the weather. And this is the same five-day forecast, after scientists reached in and pushed.
+They switched on El Niño. So what did the rest of the weather do?
+The paper is by Philine Bommer and colleagues, from December 2026.
+First, the real thing. Normally, steady winds push warm water to the western side of the Pacific, and the big rains fall there.
+Every few years, the winds weaken. Warm water spreads east, and the rain follows it. That's El Niño.
+So El Niño is a package: warm water, shifted rain, weaker winds. Its cool opposite is called La Niña.
+Now the AI. It's called Aurora, and it was built by Microsoft. Nobody gave it the laws of physics. It studied decades of past weather and learned to guess the next six hours.
+For a five-day forecast, it feeds its own guess back in, twenty times.
+It forecasts well. But did it learn that warm water brings rain? You can't just read that off. There are more than a billion numbers in there.
+Think of the inside as a control desk. Partway through each six-hour guess, it has a hundred and thirty-three million faders.
+Helpfully, the desk is laid out like a map. Each fader belongs to one spot on the globe.
+The authors showed a simple program hundreds of settings of that desk, and how warm Aurora's Pacific was each time. It learned which faders matter. Darker here means more weight.
+Mostly, it's the tropical Pacific. Scientists call a tool like this a probe. It reads the desk.
+Then they turned it around. Instead of reading the faders, move them. All of them, a tiny bit, following the same recipe, at each of the twenty steps.
+Here's the forecast they started with. And here it is after the push. A long tongue of hot water along the equator.
+Push the other way, and the water cools. They tried seventy-five forecasts, some from El Niño to La Niña, some the other way. All seventy-five flipped.
+But the recipe was only for ocean temperature. What about the air above it?
+On the left, real El Niño days. Red means more moisture in the air than usual. Blue means less.
+On the right, the AI after the push. Wetter over the middle of the Pacific. Drier around Indonesia. The same shape.
+The trade winds weakened too, and the air pressure shifted. The authors made six checks around the tropics. All six went the right way.
+The same shape. Not the same size. Those two maps have different colour scales.
+In the records they used, an ordinary El Niño warms this patch by a bit over one degree. By day five, the strongest push had warmed it by more than eight.
+About six times life size. This is a lab experiment, not a forecast.
+Maybe any hard shove would do this? They checked. At a gentler setting, the recipe warmed the Pacific by a degree and a half. Random pushes, just as strong, did almost nothing.
+So the recipe matters. And here's my favourite check. Leave the inside alone, and paint the ocean three degrees warmer on the map you feed in.
+Aurora shrugs it off. The patch ends up slightly cooler than if you'd done nothing.
+That was one change at the start, against twenty pushes, so it's not quite a fair race. But it shows how different a push on the inside is.
+So, can you switch on El Niño inside an AI? Yes. And moisture, winds and pressure in the tropics change along with it, in a shape we recognise.
+Looking at forecasts could never have shown that. You had to touch something.
+What it doesn't settle is why. Did the machine work out that rain follows warm water? Or did the push change the air directly? That's the next video.
+Two questions to think about.
+If you could move the faders over just one part of the world, which would you pick?
+And what would the rest of the map have to do, to convince you the AI knows some physics?
+The paper is linked in the description. Thanks for watching.

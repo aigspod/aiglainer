@@ -1,0 +1,59 @@
+[ColdOpen]
+Say a hurricane is three days out, and you have to decide. Board up the windows, or leave?
+A lot depends on one thing: how hard the wind will blow.
+The new AI weather forecasters are fast, and often very good. But they tend to make the strongest storms too gentle.
+So a team of scientists tried to fix that from the inside. They reached into one of these AIs, and changed the numbers it was working with.
+The strongest wind got closer to the truth. Then a satellite looked at the whole storm.
+
+[Title]
+The paper is by Philine Bommer and colleagues, from December 2026.
+
+[Aurora]
+The AI is called Aurora, and it was built by Microsoft. It learned from decades of past weather. Look at the world now, and guess the world six hours later.
+Then it guesses again from its own guess, out to five days.
+Inside, its numbers are laid out like a map. Every spot on the globe has its own set. Somewhere in there is your storm.
+And here's the size of the problem. In the Atlantic, a day ahead, its strongest wind misses by about ten metres a second. That's over twenty miles an hour, and for strong storms, it's usually too low.
+
+[Push]
+The first idea is simple. Find the numbers that go along with a strong storm, and push them up while the forecast runs.
+The same trick had worked on El Niño, a warming of the Pacific that's thousands of kilometres wide. On hurricanes, averaged over six ocean regions, it gained nothing.
+Here's a clue. These dots are the spots it picked for storms in the eastern Pacific, and for the northern Indian Ocean. They're scattered all over the world. Most aren't even in the right ocean.
+And the spots are fixed to the map, while a storm can travel a thousand kilometres in five days. The authors tried moving the push along with the storm. It still wasn't enough.
+
+[Patch]
+So they tried something that can learn. A small patch, added at one point inside Aurora. It practises on past storms, and gets corrected against the official storm records.
+This is Hurricane Florence, off the Carolinas in 2018. Here's Aurora's own forecast, a day ahead.
+And here's the same forecast with the patch. The strongest winds are stronger.
+Across the test storms, a day ahead, the patch cut the miss in the strongest wind by about a quarter.
+
+[Rivals]
+That's a real gain. But the authors were careful, and they gave the patch two rivals.
+First, the patch had a head start: it began from the spots that the first idea had found. So what if it starts from random numbers instead? It does just as well. The head start only made it learn faster.
+The second rival is almost embarrassingly simple. Leave the AI alone. Take its finished wind number, and correct it with a straight line, fitted to past storms.
+In the North Atlantic and the western Pacific, the straight line clearly wins. In the other four ocean regions, there's no clear difference.
+
+[Pressure]
+So why go inside at all? Because a hurricane is more than one number. The low pressure at its heart and the fierce wind around it belong together.
+The straight line changes the wind, and leaves the pressure where it was. The patch works before the forecast is finished. When it made the wind stronger, the pressure usually fell too, in about eight cases out of ten.
+That sounds like a better storm. One more witness.
+
+[Satellite]
+Satellites with radar can measure the wind on the sea surface, right through the clouds. This is Hurricane Grace, off the coast of Mexico. A tight, bright ring of wind.
+Here's Aurora's forecast, with no patch. Too gentle, and the ring is blurred away.
+And here it is with the patch. The winds are stronger. But the ring didn't come back. The extra wind is spread out, and blocky.
+Over more than a hundred satellite images, the miss in the strongest wind shrank, from twelve metres a second to about ten.
+But the match between the two wind maps got worse. If one is a perfect match, it fell from about point eight to about point six.
+
+[Verdict]
+So, can you fix a gentle hurricane from the inside? Partly. The number got better. The picture got worse.
+The patch was trained on one thing, the strongest wind. And that's the thing it improved.
+The authors tried teaching it with satellite maps, too. It barely helped. They think it would take many more of them.
+Still, we now know what a real repair has to get right. The wind, the pressure, and the shape.
+
+[Questions]
+Two questions to think about.
+If you could grade an AI's storm on only one thing, what would you choose? And what might it get wrong to please you?
+And which would you trust more: a simple rule that gets the wind right, or a patched storm whose wind and pressure move together?
+
+[End]
+That's all for now. The paper is linked in the description.
