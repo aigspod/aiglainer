@@ -52,6 +52,9 @@ If the call times out on a big file (archive.org did), start the fetch without a
     browser serves the old one.
   - **Done sometimes doesn't save** (mistic, Dec 17, 2026: 2 of 9, with valid files): the dialog closes but the row doesn't say "English by
     you". Open it and upload the file again; the second try worked both times. Check the row before going on.
+    Dec 18, 2026 (decoding): the first save failed on at least 4 of 9 and the second always held, so upload the captions twice as a matter of course.
+  - The Visibility page shifts when the "checks" banner goes: open Schedule by element (`#second-container-expand-button`), not by position, and reach the page
+    from the step header, because "Next" turns into "Publish" in the same spot.
 - **Schedule at upload** (mistic, Dec 17, 2026): hand over all the files at once; they stay private until their dates. Visibility →
   Schedule, then read the date, the time and the button ("Schedule", not "Publish") back before clicking: the time box can lose focus.
 - **Stagger the shorts** (owner, Nov 27, 2026): publish the long videos together, then schedule the shorts about a
