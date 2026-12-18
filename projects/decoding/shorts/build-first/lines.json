@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "FirstStop",
+  "i": 0,
+  "v": 0.2,
+  "text": "What if you stopped a weather AI partway through, and asked for its forecast so far?",
+  "say": "What if you stopped a weather AI partway through, and asked for its forecast so far?",
+  "file": "cache/212fb311fd6c61bd.wav",
+  "dur": 5.725,
+  "heard": "What if you stopped a weather AI partway through and asked for its forecast so far?",
+  "wer": 0.0
+ },
+ {
+  "scene": "FirstStop",
+  "i": 1,
+  "v": 7.0,
+  "text": "Inside, there are only numbers. And at each of its sixteen stages, they mean something a little different.",
+  "say": "Inside, there are only numbers. And at each of its sixteen stages, they mean something a little different.",
+  "file": "cache/142deed91d403261.wav",
+  "paced": true,
+  "dur": 6.964,
+  "heard": "Inside, there are only numbers, and at each of its 16 stages, they mean something a little different.",
+  "wer": 0.0
+ },
+ {
+  "scene": "FirstMap",
+  "i": 0,
+  "v": 0.3,
+  "text": "So scientists trained a translator for each stage. Then they let the AI draw the map.",
+  "say": "So scientists trained a translator for each stage. Then they let the AI draw the map.",
+  "file": "cache/85eafdcc8fa7ee71.wav",
+  "paced": true,
+  "dur": 5.666,
+  "heard": "So scientists trained a translator for each stage. Then they let the AI draw the map.",
+  "wer": 0.0
+ },
+ {
+  "scene": "FirstMap",
+  "i": 1,
+  "v": 7.5,
+  "text": "This is before the first stage. Faint, but it's already a weather map.",
+  "say": "This is before the first stage. Faint, but it's already a weather map.",
+  "file": "cache/e0ac92a23c7b8593.wav",
+  "paced": true,
+  "dur": 4.934,
+  "heard": "This is before the first stage. Faint, but it's already a weather map.",
+  "wer": 0.0
+ },
+ {
+  "scene": "FirstMap",
+  "i": 2,
+  "v": 13.5,
+  "text": "And here's the finished one. Much the same pattern, now bold and sharp.",
+  "say": "And here's the finished one. Much the same pattern, now bold and sharp.",
+  "file": "cache/a72763f0e6bcb7d2.wav",
+  "paced": true,
+  "dur": 5.139,
+  "heard": "And here's the finished one, much the same pattern, now bold and sharp.",
+  "wer": 0.0
+ },
+ {
+  "scene": "FirstMap",
+  "i": 3,
+  "v": 20.0,
+  "text": "Watch it build, in the five-minute video.",
+  "say": "Watch it build, in the five-minute video.",
+  "file": "cache/d8c65f602fe1157d.wav",
+  "dur": 3.35,
+  "heard": "Watch it build in the five-minute video.",
+  "wer": 0.0
+ }
+]

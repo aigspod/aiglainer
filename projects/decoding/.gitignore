@@ -1,2 +1,4 @@
 data/figs/
 paper/
+# the video named "build" is source, not a build output
+!videos/build/

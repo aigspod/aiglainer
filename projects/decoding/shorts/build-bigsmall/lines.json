@@ -1,0 +1,62 @@
+[
+ {
+  "scene": "BigMaps",
+  "i": 0,
+  "v": 0.2,
+  "text": "This AI builds a weather forecast the way a painter might. Big shapes first.",
+  "say": "This AI builds a weather forecast the way a painter might. Big shapes first.",
+  "file": "cache/bd39b1870cd3d8f1.wav",
+  "paced": true,
+  "dur": 5.801,
+  "heard": "This AI builds a weather forecast the way a painter might. Big shapes first.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BigMaps",
+  "i": 1,
+  "v": 6.5,
+  "text": "Here's the Atlantic and Europe. The first of its sixteen stages lowers the pressure across half an ocean, in one broad sweep.",
+  "say": "Here's the Atlantic and Europe. The first of its sixteen stages lowers the pressure across half an ocean, in one broad sweep.",
+  "file": "cache/256107709371a94f.wav",
+  "paced": true,
+  "dur": 9.043,
+  "heard": "Here's the Atlantic and Europe. The first of its 16 stages lowers the pressure across half an ocean in one broad sweep.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BigMaps",
+  "i": 2,
+  "v": 15.0,
+  "text": "By stage fourteen, the changes are small and scattered. At their strongest, they're about seven times weaker.",
+  "say": "By stage fourteen, the changes are small and scattered. At their strongest, they're about seven times weaker.",
+  "file": "cache/6a4bf8fc85b42669.wav",
+  "paced": true,
+  "dur": 7.454,
+  "heard": "By stage 14, the changes are small and scattered. At their strongest, they're about seven times weaker.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BigDabs",
+  "i": 0,
+  "v": 0.3,
+  "text": "Around the globe, the first map works in shapes about fifteen hundred kilometers wide. The last stage? Under three hundred.",
+  "say": "Around the globe, the first map works in shapes about fifteen hundred kilometers wide. The last stage? Under three hundred.",
+  "file": "cache/33439a11e1fe377b.wav",
+  "paced": true,
+  "dur": 9.369,
+  "heard": "Around the globe, the first map works in shapes about 1,500 kilometers wide. The last stage, under 300.",
+  "wer": 0.1
+ },
+ {
+  "scene": "BigDabs",
+  "i": 1,
+  "v": 10.0,
+  "text": "It's a habit, not a strict rule. See the whole forecast build, in the five-minute video.",
+  "say": "It's a habit, not a strict rule. See the whole forecast build, in the five-minute video.",
+  "file": "cache/79274495739725dc.wav",
+  "paced": true,
+  "dur": 6.41,
+  "heard": "It's a habit, not a strict rule. See the whole forecast build in the five-minute video.",
+  "wer": 0.0
+ }
+]
