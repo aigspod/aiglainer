@@ -1,0 +1,61 @@
+[
+ {
+  "scene": "ChairsTrick",
+  "i": 0,
+  "v": 0.2,
+  "text": "AI forecasts tend to make strong hurricanes too gentle. So scientists tried pushing on the numbers inside one.",
+  "say": "AI forecasts tend to make strong hurricanes too gentle. So scientists tried pushing on the numbers inside one.",
+  "file": "cache/06ff716c16fcdbdc.wav",
+  "paced": true,
+  "dur": 8.115,
+  "heard": "AI forecasts tend to make strong hurricanes too gentle, so scientists tried pushing on the numbers inside one.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ChairsTrick",
+  "i": 1,
+  "v": 7.5,
+  "text": "They found the spots that go along with strong storms, and pushed there.",
+  "say": "They found the spots that go along with strong storms, and pushed there.",
+  "file": "cache/7dfab02525e95bc6.wav",
+  "dur": 4.825,
+  "heard": "They found the spots that go along with strong storms and pushed there.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ChairsMove",
+  "i": 0,
+  "v": 0.3,
+  "text": "But those spots are fixed to the map. And a hurricane moves.",
+  "say": "But those spots are fixed to the map. And a hurricane moves.",
+  "file": "cache/d79b99733dee5688.wav",
+  "paced": true,
+  "dur": 4.495,
+  "heard": "But those spots are fixed to the map, and a hurricane moves.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ChairsDots",
+  "i": 0,
+  "v": 0.2,
+  "text": "And look where the spots were, for storms in the eastern Pacific. Most of the push lands outside the right ocean.",
+  "say": "And look where the spots were, for storms in the eastern Pacific. Most of the push lands outside the right ocean.",
+  "file": "cache/0e39e927548a4ee7.wav",
+  "paced": true,
+  "dur": 7.966,
+  "heard": "And look where the spots were for storms in the eastern Pacific, most of the push lands outside the right ocean.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ChairsDots",
+  "i": 1,
+  "v": 8.0,
+  "text": "Across six ocean regions, the push made almost no difference. What worked better? That's in the five-minute video.",
+  "say": "Across six ocean regions, the push made almost no difference. What worked better? That's in the five-minute video.",
+  "file": "cache/4fd710d4f69ab5fa.wav",
+  "paced": true,
+  "dur": 8.79,
+  "heard": "Across six ocean regions, the push made almost no difference. What worked better? That's in the five-minute video.",
+  "wer": 0.0
+ }
+]

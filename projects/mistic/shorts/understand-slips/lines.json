@@ -1,0 +1,62 @@
+[
+ {
+  "scene": "SlipsPush",
+  "i": 0,
+  "v": 0.2,
+  "text": "Scientists pushed \"El Ni\u00f1o\" inside a weather AI. Its ocean warmed, and moisture and winds shifted, much like the real thing. So does it know how El Ni\u00f1o works?",
+  "say": "Scientists pushed \"El Ni\u00f1o\" inside a weather AI. Its ocean warmed, and moisture and winds shifted, much like the real thing. So does it know how El Ni\u00f1o works?",
+  "file": "cache/5c05f8ac39977ac8.wav",
+  "paced": true,
+  "dur": 11.339,
+  "heard": "Scientists pushed El Nino inside a weather AI. Its ocean warmed, and moisture and winds shifted, much like the real thing. So does it know how El Nino works.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SlipsPush",
+  "i": 1,
+  "v": 9.0,
+  "text": "Picture the numbers inside it as an orchestra, seated like a map. The push is a slip of paper for every player: louder, or softer.",
+  "say": "Picture the numbers inside it as an orchestra, seated like a map. The push is a slip of paper for every player: louder, or softer.",
+  "file": "cache/0f43accdb1b49fc9.wav",
+  "paced": true,
+  "dur": 9.443,
+  "heard": "Picture the numbers inside it as an orchestra, seated like a map. The push is a slip of paper for every player, louder or softer.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SlipsShare",
+  "i": 0,
+  "v": 0.3,
+  "text": "But who got the slips? Three out of every four chairs belong to the air. And about three-fifths of the push landed there.",
+  "say": "But who got the slips? Three out of every four chairs belong to the air. And about three-fifths of the push landed there.",
+  "file": "cache/c448ae38f9aaab23.wav",
+  "paced": true,
+  "dur": 8.114,
+  "heard": "but who got the slips three out of every four chairs belonged to the air and about three-fifths of the push landed there",
+  "wer": 0.042
+ },
+ {
+  "scene": "SlipsShare",
+  "i": 1,
+  "v": 11.0,
+  "text": "Here's our reading. Maybe the AI knows that warm water moves rain. Or maybe the push changed the air directly.",
+  "say": "Here's our reading. Maybe the AI knows that warm water moves rain. Or maybe the push changed the air directly.",
+  "file": "cache/7da2368ab0d21ddd.wav",
+  "paced": true,
+  "dur": 7.878,
+  "heard": "Here's our reading. Maybe the AI knows that warm water moves rain. Or maybe the push changed the air directly.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SlipsShare",
+  "i": 2,
+  "v": 19.0,
+  "text": "How could you tell? We suggest a test, in the five-minute video.",
+  "say": "How could you tell? We suggest a test, in the five-minute video.",
+  "file": "cache/3fd1dc2a2b076841.wav",
+  "paced": true,
+  "dur": 5.273,
+  "heard": "How could you tell? We suggest a test in the five-minute video.",
+  "wer": 0.0
+ }
+]

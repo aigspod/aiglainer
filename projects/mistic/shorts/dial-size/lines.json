@@ -1,0 +1,60 @@
+[
+ {
+  "scene": "SizeMaps",
+  "i": 0,
+  "v": 0.2,
+  "text": "This is the Pacific Ocean, inside an artificial intelligence that forecasts the weather.",
+  "say": "This is the Pacific Ocean, inside an artificial intelligence that forecasts the weather.",
+  "file": "cache/5fc6162f9f182bb0.wav",
+  "dur": 6.55,
+  "heard": "This is the Pacific Ocean, inside an artificial intelligence that forecasts the weather.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SizeMaps",
+  "i": 1,
+  "v": 6.0,
+  "text": "And this is the same forecast, after scientists reached inside, and pushed. They made an El Ni\u00f1o.",
+  "say": "And this is the same forecast, after scientists reached inside, and pushed. They made an El Ni\u00f1o.",
+  "file": "cache/bbc72d1310c1a598.wav",
+  "paced": true,
+  "dur": 7.173,
+  "heard": "And this is the same forecast. After scientists reached inside and pushed, they made an El Nino.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SizeBars",
+  "i": 0,
+  "v": 0.2,
+  "text": "An ordinary El Ni\u00f1o warms this patch by a bit over one degree.",
+  "say": "An ordinary El Ni\u00f1o warms this patch by a bit over one degree.",
+  "file": "cache/2ae002cb1799530e.wav",
+  "dur": 5.175,
+  "heard": "An ordinary, El Nino warms this patch by a bit over one degree.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SizeBars",
+  "i": 1,
+  "v": 4.0,
+  "text": "Their strongest push? More than eight, in five days.",
+  "say": "Their strongest push? More than eight, in five days.",
+  "file": "cache/efd10eb21ab6ae92.wav",
+  "paced": true,
+  "dur": 4.508,
+  "heard": "Their strongest push, more than eight in five days.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SizeBars",
+  "i": 2,
+  "v": 8.0,
+  "text": "So it's a cartoon. But did the rest of the weather follow? The whole story is in the five-minute video.",
+  "say": "So it's a cartoon. But did the rest of the weather follow? The whole story is in the five-minute video.",
+  "file": "cache/587421173eb6bd9c.wav",
+  "paced": true,
+  "dur": 7.164,
+  "heard": "So it's a cartoon, but did the rest of the weather follow? The whole story is in the five-minute video.",
+  "wer": 0.0
+ }
+]

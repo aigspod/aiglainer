@@ -1,0 +1,60 @@
+[
+ {
+  "scene": "RadarSees",
+  "i": 0,
+  "v": 0.2,
+  "text": "This is a real hurricane, seen by satellite radar. A tight, bright ring of fierce wind.",
+  "say": "This is a real hurricane, seen by satellite radar. A tight, bright ring of fierce wind.",
+  "file": "cache/6c3677517d6c5c94.wav",
+  "paced": true,
+  "dur": 6.779,
+  "heard": "This is a real hurricane seen by satellite radar, a tight, bright ring of fierce wind.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RadarPatch",
+  "i": 0,
+  "v": 0.2,
+  "text": "And this is an AI forecast of it, with a patch trained to make storms stronger.",
+  "say": "And this is an AI forecast of it, with a patch trained to make storms stronger.",
+  "file": "cache/3dbf706b72175754.wav",
+  "dur": 5.75,
+  "heard": "And this is an AI forecast of it, with a patch trained to make storms stronger.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RadarPatch",
+  "i": 1,
+  "v": 5.0,
+  "text": "The wind is stronger than before. But the tight ring isn't there.",
+  "say": "The wind is stronger than before. But the tight ring isn't there.",
+  "file": "cache/ec7e47addc72ac4f.wav",
+  "paced": true,
+  "dur": 5.115,
+  "heard": "The wind is stronger than before, but the tight ring isn't there.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RadarScore",
+  "i": 0,
+  "v": 0.2,
+  "text": "Over more than a hundred satellite images, the strongest wind got closer to the truth.",
+  "say": "Over more than a hundred satellite images, the strongest wind got closer to the truth.",
+  "file": "cache/b137318837dd539e.wav",
+  "dur": 6.375,
+  "heard": "Over more than a hundred satellite images, the strongest wind got closer to the truth.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RadarScore",
+  "i": 1,
+  "v": 5.5,
+  "text": "But the whole map matched worse. The patch was trained on one number, and that's the one it improved. The full story is in the five-minute video.",
+  "say": "But the whole map matched worse. The patch was trained on one number, and that's the one it improved. The full story is in the five-minute video.",
+  "file": "cache/8532fa390ebb3602.wav",
+  "paced": true,
+  "dur": 9.951,
+  "heard": "But the whole map matched worse. The patch was trained on one number, and that's the one it improved. The full story is in the five-minute video.",
+  "wer": 0.0
+ }
+]

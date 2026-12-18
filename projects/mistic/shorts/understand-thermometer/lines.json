@@ -1,0 +1,74 @@
+[
+ {
+  "scene": "MatchInput",
+  "i": 0,
+  "v": 0.2,
+  "text": "Could you trick a weather AI into forecasting an El Ni\u00f1o? Scientists warmed a patch of the Pacific, on the map it starts from, by three degrees.",
+  "say": "Could you trick a weather AI into forecasting an El Ni\u00f1o? Scientists warmed a patch of the Pacific, on the map it starts from, by three degrees.",
+  "file": "cache/54b46a041a09a56b.wav",
+  "paced": true,
+  "dur": 10.236,
+  "heard": "Could you trick a weather AI into forecasting an El Nino? Scientists warmed a patch of the Pacific, on the map it starts from, by three degrees.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MatchInput",
+  "i": 1,
+  "v": 10.0,
+  "text": "The AI shrugged it off. Its forecast came out slightly cooler.",
+  "say": "The AI shrugged it off. Its forecast came out slightly cooler.",
+  "file": "cache/bd2b627b6db3c5aa.wav",
+  "paced": true,
+  "dur": 4.759,
+  "heard": "The AI shrugged it off. Its forecast came out slightly cooler.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MatchInput",
+  "i": 2,
+  "v": 15.5,
+  "text": "It's a bit like holding a match to a thermometer. The reading jumps, but the room is still cold.",
+  "say": "It's a bit like holding a match to a thermometer. The reading jumps, but the room is still cold.",
+  "file": "cache/986f0ee87324278d.wav",
+  "paced": true,
+  "dur": 6.282,
+  "heard": "It's a bit like holding a match to a thermometer. The reading jumps, but the room is still cold.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MatchPush",
+  "i": 0,
+  "v": 0.3,
+  "text": "Then they pushed on the numbers inside the AI. This time the ocean warmed, and moisture and winds shifted too.",
+  "say": "Then they pushed on the numbers inside the AI. This time the ocean warmed, and moisture and winds shifted too.",
+  "file": "cache/077a08273f150199.wav",
+  "paced": true,
+  "dur": 7.866,
+  "heard": "Then they pushed on the numbers, inside the AI. This time, the ocean warmed, and moisture and winds shifted too.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MatchPush",
+  "i": 1,
+  "v": 8.5,
+  "text": "It isn't quite a fair race. The match was one change at the start. The push came twenty times.",
+  "say": "It isn't quite a fair race. The match was one change at the start. The push came twenty times.",
+  "file": "cache/6bb4671c59d202aa.wav",
+  "paced": true,
+  "dur": 6.369,
+  "heard": "It isn't quite a fair race. The match was one change at the start. The push came 20 times.",
+  "wer": 0.0
+ },
+ {
+  "scene": "MatchPush",
+  "i": 2,
+  "v": 16.0,
+  "text": "But does that mean the AI understands El Ni\u00f1o? That's the five-minute video.",
+  "say": "But does that mean the AI understands El Ni\u00f1o? That's the five-minute video.",
+  "file": "cache/da56f869712615d5.wav",
+  "paced": true,
+  "dur": 5.74,
+  "heard": "But does that mean the AI understands El Nino? That's the five-minute video.",
+  "wer": 0.0
+ }
+]

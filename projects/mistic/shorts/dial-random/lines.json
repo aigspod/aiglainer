@@ -1,0 +1,83 @@
+[
+ {
+  "scene": "RandomDesk",
+  "i": 0,
+  "v": 0.2,
+  "text": "Inside this AI weather model, there are millions of numbers. Nudge them by the right recipe, and its Pacific Ocean warms up.",
+  "say": "Inside this AI weather model, there are millions of numbers. Nudge them by the right recipe, and its Pacific Ocean warms up.",
+  "file": "cache/40b3616b02a938b5.wav",
+  "paced": true,
+  "dur": 8.93,
+  "heard": "Inside this AI weather model, there are millions of numbers. Nudge them by the right recipe, and its Pacific Ocean warms up.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RandomDesk",
+  "i": 1,
+  "v": 9.0,
+  "text": "But would any nudge do that? So the scientists tried random ones, just as strong.",
+  "say": "But would any nudge do that? So the scientists tried random ones, just as strong.",
+  "file": "cache/326b84cd2f160b89.wav",
+  "paced": true,
+  "dur": 6.022,
+  "heard": "But would any nudge do that? So the scientists tried random ones, just as strong.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RandomBars",
+  "i": 0,
+  "v": 0.2,
+  "text": "The recipe warmed the ocean by a degree and a half.",
+  "say": "The recipe warmed the ocean by a degree and a half.",
+  "file": "cache/e70aa0523bce9981.wav",
+  "dur": 4.175,
+  "heard": "The recipe warmed the ocean by a degree and a half.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RandomBars",
+  "i": 1,
+  "v": 3.6,
+  "text": "The random nudges did almost nothing.",
+  "say": "The random nudges did almost nothing.",
+  "file": "cache/887b6c91ae015bce.wav",
+  "dur": 3.15,
+  "heard": "The random nudges did almost nothing.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RandomPaint",
+  "i": 0,
+  "v": 0.2,
+  "text": "Then they just painted the ocean three degrees warmer, on the map they fed in.",
+  "say": "Then they just painted the ocean three degrees warmer, on the map they fed in.",
+  "file": "cache/3607e15f4579b867.wav",
+  "dur": 5.275,
+  "heard": "Then they just painted the ocean three degrees warmer on the map they fed in.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RandomPaint",
+  "i": 1,
+  "v": 5.0,
+  "text": "The AI shrugged it off. Though that was one change, not twenty.",
+  "say": "The AI shrugged it off. Though that was one change, not twenty.",
+  "file": "cache/44389acd09484e7d.wav",
+  "paced": true,
+  "dur": 4.749,
+  "heard": "The AI shrugged it off. Though that was one change, not twenty.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RandomPaint",
+  "i": 2,
+  "v": 9.0,
+  "text": "What else would you try? The whole story is in the five-minute video.",
+  "say": "What else would you try? The whole story is in the five-minute video.",
+  "file": "cache/d38bd513cee2be44.wav",
+  "paced": true,
+  "dur": 5.19,
+  "heard": "What else would you try? The whole story is in the five-minute video.",
+  "wer": 0.0
+ }
+]
