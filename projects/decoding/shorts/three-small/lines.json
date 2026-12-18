@@ -1,0 +1,62 @@
+[
+ {
+  "scene": "SmallCost",
+  "i": 0,
+  "v": 0.2,
+  "text": "This AI learned to forecast the weather with roughly a hundredth of the computer power that two famous ones needed. So does it cut corners?",
+  "say": "This AI learned to forecast the weather with roughly a hundredth of the computer power that two famous ones needed. So does it cut corners?",
+  "file": "cache/8ad29fbd2eb4ad98.wav",
+  "paced": true,
+  "dur": 9.66,
+  "heard": "This AI learned to forecast the weather with roughly a hundredth of the computer power that two famous ones needed. So does it cut corners.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SmallCost",
+  "i": 1,
+  "v": 9.0,
+  "text": "It is coarser. Its map has bigger squares, and it looks a day ahead, not six hours.",
+  "say": "It is coarser. Its map has bigger squares, and it looks a day ahead, not six hours.",
+  "file": "cache/85ea9bd04cb0d9d6.wav",
+  "paced": true,
+  "dur": 6.418,
+  "heard": "It is coarser. Its map has bigger squares, and it looks a day ahead, not six hours.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SmallOrder",
+  "i": 0,
+  "v": 0.3,
+  "text": "But scientists looked inside, stage by stage. It starts with the big shapes, and gets to the finest detail at the end. So do the big ones.",
+  "say": "But scientists looked inside, stage by stage. It starts with the big shapes, and gets to the finest detail at the end. So do the big ones.",
+  "file": "cache/5a11619dacac0cf3.wav",
+  "paced": true,
+  "dur": 9.835,
+  "heard": "But scientists looked inside, stage by stage. It starts with the big shapes, and gets to the finest detail at the end. So do the big ones.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SmallOrder",
+  "i": 1,
+  "v": 9.5,
+  "text": "There's one quirk. Its error drops the most in the last four of its thirty-two stages.",
+  "say": "There's one quirk. Its error drops the most in the last four of its thirty-two stages.",
+  "file": "cache/8f805de7f2903e9a.wav",
+  "paced": true,
+  "dur": 5.941,
+  "heard": "There's one quirk. Its error drops the most in the last four of its 32 stages.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SmallOrder",
+  "i": 2,
+  "v": 16.0,
+  "text": "How did they look inside? That's in the five-minute video.",
+  "say": "How did they look inside? That's in the five-minute video.",
+  "file": "cache/071884d7e6ded708.wav",
+  "paced": true,
+  "dur": 4.416,
+  "heard": "How did they look inside? That's in the five-minute video.",
+  "wer": 0.0
+ }
+]

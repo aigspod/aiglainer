@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "WindBend",
+  "i": 0,
+  "v": 0.2,
+  "text": "Why doesn't wind blow straight into low pressure? The air gets pushed inward. You'd think it would just rush in.",
+  "say": "Why doesn't [wind](/w\u02c8\u026and/) blow straight into low pressure? The air gets pushed inward. You'd think it would just rush in.",
+  "file": "cache/aaa470157458bd16.wav",
+  "paced": true,
+  "dur": 7.387,
+  "heard": "Why doesn't wind blow straight into low pressure? The air gets pushed inward. You'd think it would just rush in.",
+  "wer": 0.0
+ },
+ {
+  "scene": "WindBend",
+  "i": 1,
+  "v": 8.5,
+  "text": "But the Earth is turning, and that pulls moving air to the side. So high above the ground, the big winds mostly go around the low instead.",
+  "say": "But the Earth is turning, and that pulls moving air to the side. So high above the ground, the big winds mostly go around the low instead.",
+  "file": "cache/28a488a654fcd962.wav",
+  "paced": true,
+  "dur": 9.686,
+  "heard": "But the earth is turning, and that pole's moving air to the side, so high above the ground. The big winds mostly go around the low instead.",
+  "wer": 0.037
+ },
+ {
+  "scene": "WindAI",
+  "i": 0,
+  "v": 0.3,
+  "text": "Nobody wrote that rule into these three AI forecasters. Yet scientists found it in their half-finished forecasts. Big winds nearly follow it from the start. Small ones get closer as the AI works.",
+  "say": "Nobody wrote that rule into these three AI forecasters. Yet scientists found it in their half-finished forecasts. Big winds nearly follow it from the start. Small ones get closer as the AI works.",
+  "file": "cache/0299d5642c02e804.wav",
+  "paced": true,
+  "dur": 13.19,
+  "heard": "Nobody wrote that rule into these three AI forecasters. Yet scientists found it in their half-finished forecasts. Big wins nearly follow it from the start. Small ones get closer as the AI works.",
+  "wer": 0.029
+ },
+ {
+  "scene": "WindAI",
+  "i": 1,
+  "v": 14.0,
+  "text": "Do they know why? Or did they copy it from past weather? That's in the five-minute video.",
+  "say": "Do they know why? Or did they copy it from past weather? That's in the five-minute video.",
+  "file": "cache/94d90f4069fd33bc.wav",
+  "paced": true,
+  "dur": 6.699,
+  "heard": "Do they know why? Or did they copy it from past weather? That's in the five-minute video.",
+  "wer": 0.0
+ }
+]
