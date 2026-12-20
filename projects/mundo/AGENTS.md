@@ -93,12 +93,14 @@ of the least predictable simulations when only the average is kept, and on ERA5 
 The owner loved "Watch This AI Build a Forecast" above all for **crisp, engaging animation**. `extract_paper.py` recovers real rain maps, fluid fields, curves and coastlines; `videos/mundokit.py` draws them:
 a tilted, lit Europe with rain falling on it, glass cells of water, glowing threads. Real: the shown hours, curves and members. Ours: motion between shown hours (tag `BLEND`), falling drops, water cells (tag `ILLUS`).
 
-## The set (plan, Dec 20, 2026)
+## The set (Dec 20, 2026)
+
+Links and release dates: the `AGENTS.md` of each kind.
 
 | piece | question | shape, host | experiment |
 |---|---|---|---|
 | `videos/day` | Can you get a day back from its average? | journey from one flat map to 24 hours; Bella | rain falling on a tilted Europe |
 | `videos/halves` | Why not guess 24 hours at once? | a walk down the splits, then what they cost; Michael | one body of water, cut again and again |
 | `videos/average` | Why is the single best guess wrong? | a puzzle: the safest answer is a day that never happens; Bella | threads and fluids |
-| `pods/episode` | How do you write down hours nobody kept? | one story; Bella (vox) | to be set |
+| `pods/episode` | How do you write down hours nobody kept? | one story; Bella (vox) | sound motifs: showers of noise, a note that splits |
 | `shorts/*` | one idea each, two per video | | |
