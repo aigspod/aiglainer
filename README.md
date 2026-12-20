@@ -117,6 +117,7 @@ it's organized and how to commit; each folder has its own `AGENTS.md`. Build any
 | [`reroute`](projects/reroute/AGENTS.md) | *Counterfactual Predictions in Scientific Emulators Without Controlled Experiments* (Yao et al., 2026, [arXiv:2610.02252](https://arxiv.org/abs/2610.02252)); an aigs pod extra | two videos (9:10 `earth`, ~9:48 `tape`), a 16-min episode (ep. 34), eight shorts |
 | [`examples`](projects/examples/AGENTS.md) | how to use the engine | `videos/light`: a different look from settings alone |
 | [`decoding`](projects/decoding/AGENTS.md) | *Interpretability of AI weather models via intermediate decoding* (Beylich, Tempest, Selz & Craig, 2026, [arXiv:2610.24110](https://arxiv.org/abs/2610.24110)); an aigs pod extra | three ~5-min videos (`build`, `skip`, `three`), an 18-min episode (ep. 37), six shorts |
+| [`mundo`](projects/mundo/AGENTS.md) | *MUNDO: a multiresolution generative framework for temporal downscaling* (Delefosse, Tavernier, Keisler, Charantonis & Béréziat, 2026, [arXiv:2611.30868](https://arxiv.org/abs/2611.30868)); an aigs pod extra | three ~5-min videos (`day`, `halves`, `average`), a ~20-min episode (ep. 38), six shorts |
 
 ## Layout
 
