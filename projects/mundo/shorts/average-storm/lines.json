@@ -1,0 +1,73 @@
+[
+ {
+  "scene": "StormA",
+  "i": 0,
+  "v": 0.2,
+  "text": "There was one storm. Either this morning, or this evening. Fifty-fifty.",
+  "say": "There was one storm. Either this morning, or this evening. Fifty-fifty.",
+  "file": "cache/aadc5cda5a4bf075.wav",
+  "paced": true,
+  "dur": 5.659,
+  "heard": "There was one storm, either this morning or this evening, 50-50.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StormA",
+  "i": 1,
+  "v": 7.0,
+  "text": "Say you pay for the rain you get wrong. Twice as wrong costs four times as much.",
+  "say": "Say you pay for the rain you get wrong. Twice as wrong costs four times as much.",
+  "file": "cache/6c3b9acf1feccc48.wav",
+  "paced": true,
+  "dur": 5.482,
+  "heard": "Say you pay for the rain you get wrong. Twice as wrong costs four times as much.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StormA",
+  "i": 2,
+  "v": 11.0,
+  "text": "Guess the morning, and half the time you're right. The other half, that's two big misses.",
+  "say": "Guess the morning, and half the time you're right. The other half, that's two big misses.",
+  "file": "cache/d14d58fb793ef51f.wav",
+  "paced": true,
+  "dur": 5.784,
+  "heard": "Guess the morning, and half the time you're right. The other half, that's two big misses.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StormB",
+  "i": 0,
+  "v": 0.3,
+  "text": "But draw half a storm at each time, and each miss costs only a quarter. On average, you pay half as much. So that's your safest guess. And it's the one day that never happened.",
+  "say": "But draw half a storm at each time, and each miss costs only a quarter. On average, you pay half as much. So that's your safest guess. And it's the one day that never happened.",
+  "file": "cache/d9041fa6e4f16b7e.wav",
+  "paced": true,
+  "dur": 11.866,
+  "heard": "But draw half a storm at each time, and each miss costs only a quarter. On average, you pay half as much. So that's your safest guess. And it's the one day that never happened.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StormB",
+  "i": 1,
+  "v": 12.0,
+  "text": "Many AIs fall into this trap. A new one, from Paris, draws many days that could be true, and lets you see where they disagree.",
+  "say": "Many AIs fall into this trap. A new one, from Paris, draws many days that could be true, and lets you see where they disagree.",
+  "file": "cache/2b42f076de9ad927.wav",
+  "paced": true,
+  "dur": 9.078,
+  "heard": "Many AIs fall into this trap. A new one from Paris draws many days that could be true and lets you see where they disagree.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StormB",
+  "i": 2,
+  "v": 17.5,
+  "text": "The five-minute video shows you why.",
+  "say": "The five-minute video shows you why.",
+  "file": "cache/2915bda1754b76b6.wav",
+  "dur": 2.8,
+  "heard": "The five-minute video shows you why.",
+  "wer": 0.0
+ }
+]

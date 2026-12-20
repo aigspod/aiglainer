@@ -1,0 +1,83 @@
+[
+ {
+  "scene": "OceanA",
+  "i": 0,
+  "v": 0.2,
+  "text": "An AI gets the day's average weather, and has to fill in the temperature, hour by hour.",
+  "say": "An AI gets the day's average weather, and has to fill in the temperature, hour by hour.",
+  "file": "cache/7aabf6d0d4a9d0b3.wav",
+  "dur": 6.375,
+  "heard": "An AI gets the day's average weather and has to fill in the temperature, hour by hour.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OceanA",
+  "i": 1,
+  "v": 7.0,
+  "text": "Average its answers over many days. Inland, there's a cold night and a warm afternoon.",
+  "say": "Average its answers over many days. Inland, there's a cold night and a warm afternoon.",
+  "file": "cache/d5b1c674e3d38f5a.wav",
+  "paced": true,
+  "dur": 6.569,
+  "heard": "average its answers over many days. Inland, there's a cold night and a warm afternoon.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OceanA",
+  "i": 2,
+  "v": 13.4,
+  "text": "Here's the record. Almost the same.",
+  "say": "Here's the record. Almost the same.",
+  "file": "cache/db3b77f136271536.wav",
+  "paced": true,
+  "dur": 3.245,
+  "heard": "Here's the record. Almost the same.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OceanB",
+  "i": 0,
+  "v": 0.3,
+  "text": "Now a spot out over the Atlantic. The line is nearly flat.",
+  "say": "Now a spot out over the Atlantic. The line is nearly flat.",
+  "file": "cache/c47ac3ff0c1d202c.wav",
+  "paced": true,
+  "dur": 4.44,
+  "heard": "Now a spot out over the Atlantic. The line is nearly flat.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OceanB",
+  "i": 1,
+  "v": 5.6,
+  "text": "And that's right. Across many days, the air out there hardly warms or cools on average.",
+  "say": "And that's right. Across many days, the air out there hardly warms or cools on average.",
+  "file": "cache/22600192e658ff75.wav",
+  "paced": true,
+  "dur": 6.683,
+  "heard": "And that's right, across many days, the air out there hardly warms or cools on average.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OceanB",
+  "i": 2,
+  "v": 11.5,
+  "text": "An AI that invents things has to know when not to.",
+  "say": "An AI that invents things has to know when not to.",
+  "file": "cache/9ff30213296a4335.wav",
+  "dur": 4.15,
+  "heard": "An AI that invents things has to know when not to.",
+  "wer": 0.0
+ },
+ {
+  "scene": "OceanB",
+  "i": 3,
+  "v": 16.0,
+  "text": "More in the five-minute video.",
+  "say": "More in the five-minute video.",
+  "file": "cache/495487f3b3586a5e.wav",
+  "dur": 2.525,
+  "heard": "More in the five minute video.",
+  "wer": 0.0
+ }
+]
