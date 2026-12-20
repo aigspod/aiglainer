@@ -1,0 +1,73 @@
+[
+ {
+  "scene": "NinetyA",
+  "i": 0,
+  "v": 0.2,
+  "text": "An AI tells you it's ninety percent sure. Should you believe it?",
+  "say": "An AI tells you it's ninety percent sure. Should you believe it?",
+  "file": "cache/6adb16b5a5852fa7.wav",
+  "paced": true,
+  "dur": 5.042,
+  "heard": "An AI tells you it's 90% sure. Should you believe it?",
+  "wer": 0.0
+ },
+ {
+  "scene": "NinetyA",
+  "i": 1,
+  "v": 5.0,
+  "text": "There's a way to check. Count how often the truth lands where it said. It should be nine times out of ten.",
+  "say": "There's a way to check. Count how often the truth lands where it said. It should be nine times out of ten.",
+  "file": "cache/fb10485d07fff581.wav",
+  "paced": true,
+  "dur": 7.523,
+  "heard": "There's a way to check. Count how often the truth lands where it's said. It should be nine times out of ten.",
+  "wer": 0.045
+ },
+ {
+  "scene": "NinetyB",
+  "i": 0,
+  "v": 0.3,
+  "text": "Researchers kept only the average of a swirling fluid. One AI filled in the missing moments in one go. Another split the time in half, five times over.",
+  "say": "Researchers kept only the average of a swirling fluid. One AI filled in the missing moments in one go. Another split the time in half, five times over.",
+  "file": "cache/814f16cda4add58d.wav",
+  "paced": true,
+  "dur": 11.113,
+  "heard": "Researchers kept only the average of a swirling fluid. One AI filled in the missing moments in one go. Another split the time in half, five times over.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NinetyB",
+  "i": 1,
+  "v": 5.8,
+  "text": "They checked many confidence levels. In one go, the promised odds were off by nearly ten percentage points, on average. With five splits, just two.",
+  "say": "They checked many confidence levels. In one go, the promised odds were off by nearly ten percentage points, on average. With five splits, just two.",
+  "file": "cache/3a2ab246ba678aeb.wav",
+  "paced": true,
+  "dur": 10.751,
+  "heard": "They checked many confidence levels. In one go, the promised odds were off by nearly 10 percentage points on average, with five splits just too.",
+  "wer": 0.04
+ },
+ {
+  "scene": "NinetyB",
+  "i": 2,
+  "v": 13.0,
+  "text": "The catch? You could trust its confidence more, but its predictions scored worse.",
+  "say": "The catch? You could trust its confidence more, but its predictions scored worse.",
+  "file": "cache/d20658d9b5c1253e.wav",
+  "paced": true,
+  "dur": 6.336,
+  "heard": "The catch. You could trust its confidence more, but its predictions scored worse.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NinetyB",
+  "i": 3,
+  "v": 18.0,
+  "text": "Both sides, in the five-minute video.",
+  "say": "Both sides, in the five-minute video.",
+  "file": "cache/fa24cefc9c63f66d.wav",
+  "dur": 3.2,
+  "heard": "Both sides in the 5-minute video.",
+  "wer": 0.0
+ }
+]

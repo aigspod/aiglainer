@@ -1,0 +1,85 @@
+[
+ {
+  "scene": "CutA",
+  "i": 0,
+  "v": 0.2,
+  "text": "Here's one day's rain, in one tank. With a few clues from the weather around it, this AI has to fill in all twenty-four hours.",
+  "say": "Here's one day's rain, in one tank. With a few clues from the weather around it, this AI has to fill in all twenty-four hours.",
+  "file": "cache/24aa9639d5d2b239.wav",
+  "paced": true,
+  "dur": 9.1,
+  "heard": "Here is one day's rain in one tank. With a few clues from the weather around it, this AI has to fill in all 24 hours.",
+  "wer": 0.077
+ },
+ {
+  "scene": "CutA",
+  "i": 1,
+  "v": 7.6,
+  "text": "So start smaller. How much before noon, and how much after?",
+  "say": "So start smaller. How much before noon, and how much after?",
+  "file": "cache/3df5e88363fc77c4.wav",
+  "paced": true,
+  "dur": 4.948,
+  "heard": "So start smaller. How much before noon and how much after?",
+  "wer": 0.0
+ },
+ {
+  "scene": "CutB",
+  "i": 0,
+  "v": 0.3,
+  "text": "Then split each half again. Six hours each.",
+  "say": "Then split each half again. Six hours each.",
+  "file": "cache/a7aae84da1dee8f3.wav",
+  "paced": true,
+  "dur": 4.232,
+  "heard": "Then split each half again, 6 hours each.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CutB",
+  "i": 1,
+  "v": 4.2,
+  "text": "Again. Three hours each.",
+  "say": "Again. Three hours each.",
+  "file": "cache/02778223c4f56bc7.wav",
+  "paced": true,
+  "dur": 3.217,
+  "heard": "Again, three hours each.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CutB",
+  "i": 2,
+  "v": 8.0,
+  "text": "And one last time, in three. That's one possible day.",
+  "say": "And one last time, in three. That's one possible day.",
+  "file": "cache/5c56c0d60f38c88a.wav",
+  "paced": true,
+  "dur": 4.807,
+  "heard": "And one last time in three. That's one possible day.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CutB",
+  "i": 3,
+  "v": 13.0,
+  "text": "And nothing spills. Add up the rain in any row, and you get the same total.",
+  "say": "And nothing spills. Add up the rain in any row, and you get the same total.",
+  "file": "cache/4f01f4e293dbfd87.wav",
+  "paced": true,
+  "dur": 5.904,
+  "heard": "and nothing spills. Add up the rain in any row and you get the same total.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CutB",
+  "i": 4,
+  "v": 19.0,
+  "text": "See what the splits cost, in the five-minute video.",
+  "say": "See what the splits cost, in the five-minute video.",
+  "file": "cache/8092f048e2356156.wav",
+  "dur": 3.925,
+  "heard": "See what the splits cost in the 5-minute video.",
+  "wer": 0.0
+ }
+]
