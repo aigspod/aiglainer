@@ -1,0 +1,83 @@
+[
+ {
+  "scene": "NegA",
+  "i": 0,
+  "v": 0.2,
+  "text": "This AI had a funny problem. It made less than no rain.",
+  "say": "This AI had a funny problem. It made less than no rain.",
+  "file": "cache/b282c6335efcc41e.wav",
+  "paced": true,
+  "dur": 4.493,
+  "heard": "This AI had a funny problem. It made less than no rain.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NegA",
+  "i": 1,
+  "v": 4.2,
+  "text": "Say you kept a day's average rain, but lost the hours. The AI fills them in, using other weather clues. More for some, less for others, so the average never changes.",
+  "say": "Say you kept a day's average rain, but lost the hours. The AI fills them in, using other weather clues. More for some, less for others, so the average never changes.",
+  "file": "cache/020898836d826950.wav",
+  "paced": true,
+  "dur": 11.826,
+  "heard": "Say you kept a day's average rain, but lost the hours. The AI fills them in, using other weather clues. More for some, less for others, so the average never changes.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NegA",
+  "i": 2,
+  "v": 12.4,
+  "text": "But take water from an hour that's nearly dry, and you fall below zero.",
+  "say": "But take water from an hour that's nearly dry, and you fall below zero.",
+  "file": "cache/4838f0c53806fc8b.wav",
+  "dur": 5.325,
+  "heard": "But take water from an hour that's nearly dry, and you fall below zero.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NegB",
+  "i": 0,
+  "v": 0.3,
+  "text": "At first, that was about one in four of its hourly rain values.",
+  "say": "At first, that was about one in four of its hourly rain values.",
+  "file": "cache/98850c326edc9397.wav",
+  "dur": 4.85,
+  "heard": "At first, that was about one in four of its hourly rain values.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NegB",
+  "i": 1,
+  "v": 6.0,
+  "text": "So there's a last step. Below zero becomes zero.",
+  "say": "So there's a last step. Below zero becomes zero.",
+  "file": "cache/738d242fde7a0022.wav",
+  "paced": true,
+  "dur": 3.977,
+  "heard": "So there's a last step. Below zero becomes zero.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NegB",
+  "i": 2,
+  "v": 10.0,
+  "text": "But now there's too much rain. So the wet hours give a little back, until the average fits again.",
+  "say": "But now there's too much rain. So the wet hours give a little back, until the average fits again.",
+  "file": "cache/143cdf463fe24b63.wav",
+  "paced": true,
+  "dur": 6.609,
+  "heard": "But now there's too much rain, so the wet hours give a little back, until the average fits again.",
+  "wer": 0.0
+ },
+ {
+  "scene": "NegB",
+  "i": 3,
+  "v": 16.4,
+  "text": "The full story is in the five-minute video.",
+  "say": "The full story is in the five-minute video.",
+  "file": "cache/35a959535fa46e9c.wav",
+  "dur": 3.425,
+  "heard": "The full story is in the five-minute video.",
+  "wer": 0.0
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "scene": "TwoMap",
+  "i": 0,
+  "v": 0.2,
+  "text": "This is a whole day of rain over Europe, squashed into one map. The hours are gone.",
+  "say": "This is a whole day of rain over Europe, squashed into one map. The hours are gone.",
+  "file": "cache/95d0bf890adabded.wav",
+  "paced": true,
+  "dur": 5.927,
+  "heard": "This is a whole day of rain over Europe, squashed into one map. The hours are gone.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TwoMap",
+  "i": 1,
+  "v": 6.5,
+  "text": "So an AI used it, with other weather clues, to imagine what they might have looked like.",
+  "say": "So an AI used it, with other weather clues, to imagine what they might have looked like.",
+  "file": "cache/9af68035452db936.wav",
+  "dur": 6.075,
+  "heard": "So an AI used it, with other weather clues, to imagine what they might have looked like.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TwoMap",
+  "i": 2,
+  "v": 15.0,
+  "text": "Average them, and you get the first map back.",
+  "say": "Average them, and you get the first map back.",
+  "file": "cache/58a11ed356508fce.wav",
+  "dur": 3.5,
+  "heard": "Average them and you get the first map back.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TwoAgain",
+  "i": 0,
+  "v": 0.3,
+  "text": "Ask again, and you get another day. The same average, but the rain moves differently.",
+  "say": "Ask again, and you get another day. The same average, but the rain moves differently.",
+  "file": "cache/1497df1322e69fa4.wav",
+  "paced": true,
+  "dur": 6.258,
+  "heard": "Ask again and you get another day. The same average, but the rain moves differently.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TwoAgain",
+  "i": 1,
+  "v": 8.2,
+  "text": "The big storm stays. The small showers jump around. That's the AI showing you where it isn't sure.",
+  "say": "The big storm stays. The small showers jump around. That's the AI showing you where it isn't sure.",
+  "file": "cache/9ce367bfaad4f277.wav",
+  "paced": true,
+  "dur": 6.833,
+  "heard": "The big storm stays. The small showers jump around. That's the AI showing you where it isn't sure.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TwoAgain",
+  "i": 2,
+  "v": 16.0,
+  "text": "The five-minute video shows how it works.",
+  "say": "The five-minute video shows how it works.",
+  "file": "cache/be23123ea9d46c83.wav",
+  "dur": 3.05,
+  "heard": "The five-minute video shows how it works.",
+  "wer": 0.0
+ }
+]
