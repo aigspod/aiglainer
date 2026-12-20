@@ -422,6 +422,9 @@ def big(c, s, x, y, size=52, colour='ink', a=1.0, align='left', kind='italic', w
 
 
 def tag(c, s, x, y, a=1.0, align='left', size=17, bg=False):
+    size = max(size, 22)
+    while size > 17 and text_width(s, size, 500, 'mono', .04) > 1680:
+        size -= 1
     if bg and a > 0:
         w = text_width(s, size, 500, 'mono', .04) + 28
         rrect(c, x - 14 - (w - 28) * {'left': 0, 'center': .5, 'right': 1}[align], y - size - 8, w, size + 20, 10, fill='ground', fa=.8 * a)
