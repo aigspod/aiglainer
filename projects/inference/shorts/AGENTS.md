@@ -11,3 +11,6 @@ gets the real link at upload. Vertical scenes: `finchshorts.py`, `noteshorts.py`
 | `note-tense` | The AI Kept a Note It Never Needed | The tense was useless, and still in there | `note` | Ravichander et al., Table 2 |
 | `choir-trees` | Twenty Parts, Half the Trees | Sometimes a skill does sit in a few parts | `choir` | Bau et al.; Morcos et al. |
 | `choir-swap` | The Part That Stopped | A part stops, the steps carry on | `choir` | Tigges et al. |
+
+Lengths: finch-song 0:42, finch-cover 0:37, note-erase 0:45, note-tense 0:53, choir-trees 0:42, choir-swap 0:43. GPT (codex) watched the final builds; known and
+left: in `note-tense` the first "past" stamp comes about 4 s early. No person has watched this build. Files are named `short-<name>.mp4` in the delivered set.
