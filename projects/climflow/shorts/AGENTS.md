@@ -17,5 +17,5 @@ Native vertical scenes for the `poke-*` shorts: `pokeshorts.py` (imports `../vid
 Native vertical scenes for the `room-*` shorts: `roomshorts.py` (imports `../videos/room/roomkit.py`).
 
 All six were scheduled Dec 17 for 9:00 (channel time), one a day. Captions are our `captions.srt`, not YouTube's automatic track.
-The `room-*` shorts' Related video is the `poke` video: the `room` video was still scheduled (private) and the picker
-doesn't offer it. Their description's first line links `room`. Switch Related to `room` after Dec 20 if wanted.
+Related video is set on all six: `poke-*` to `poke`, `room-*` to `room` (switched from `poke` on Dec 24, 2026, once `room`
+was public).

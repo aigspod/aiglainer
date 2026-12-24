@@ -20,6 +20,6 @@ tape and bar illustrations say "illustration" on screen. At upload, the descript
 | `proof` | Machine-checked proof, unchecked *climate* | Lean checks the logic from the assumptions, not whether they hold for the atmosphere | same | Sec. 3.4, App. A | [uZL6HFmc1IQ](https://youtube.com/shorts/uZL6HFmc1IQ) (Dec 12) |
 
 Michael's four link the `earth` video ([-zQIXhQHVHA](https://youtu.be/-zQIXhQHVHA), Dec 5); Bella's four link `tape` ([qKWd1fEEB98](https://youtu.be/qKWd1fEEB98), scheduled Dec 8) in the description; their
-**Related video is not set yet**: Studio's picker lists only public videos, so set it once `tape` is public (Dec 8).
+Related video is set to match (Bella's four on Dec 24, 2026, once `tape` was public).
 Each long video's shorts run as their own 1-2-a-day series from the day after it goes up; the two series may overlap
 (owner, Dec 5, 2026). Not heard by a person.

@@ -16,7 +16,7 @@ The shorts' scripts for `build` had no outside review.
 
 ## Published
 
-Uploaded Dec 18, 2026, scheduled for 17:00 Eastern. Related video still to set on each, once its long video is public.
+Uploaded Dec 18, 2026, scheduled for 17:00 Eastern. Related video is set on the `build-*` and `skip-*` shorts (checked Dec 24, 2026); still to set on `three-*`, public Dec 25 14:00.
 
 | Short | Link | Goes public |
 |---|---|---|

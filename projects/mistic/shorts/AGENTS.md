@@ -16,7 +16,7 @@ Native vertical scenes for the `dial-*` shorts: `dialshorts.py` (imports `../vid
 
 ## Published
 
-Uploaded Dec 17, 2026, scheduled for 9:00 Eastern; the first description line links the long video. Related video still to set on each, once its long video is public.
+Uploaded Dec 17, 2026, scheduled for 9:00 Eastern; the first description line links the long video. Related video is set on the `dial-*` and `storm-*` shorts (checked Dec 24, 2026); still to set on `understand-*`, public Dec 24 14:00.
 
 | Short | Link | Goes public |
 |---|---|---|
