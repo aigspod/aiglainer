@@ -16,7 +16,7 @@ label reworded after its review. Safe-area sheets looked at. No person has liste
 
 ## Published
 
-Uploaded to The AIGS Pod on Dec 20, 2026, private until the scheduled time (12:00 Eastern), with our captions. The "Related video" can only be set once the long video is public.
+Uploaded to The AIGS Pod on Dec 20, 2026, private until the scheduled time (12:00 Eastern), with our captions. The "Related video" can only be set once the long video is public: set on `day-*` and `halves-*` (Dec 24, 2026); still to set on `average-*`, public Dec 26 14:00.
 
 | Short | Link | Goes public |
 |---|---|---|
