@@ -19,6 +19,17 @@ LEAD = 0.45     # earliest a scene's first line may start
 SMAX = 1.8
 HOLD = 0.75
 
+def scene_ends(narration):
+    """{scene: authored length at which its last line plays at 1x}, for `dur`. A longer guess makes the pictures over that
+    line run ahead of the voice. Before the first narration run it falls back to a guess from the word count."""
+    path = os.path.join(os.path.dirname(os.path.abspath(narration.__file__)), 'lines.json')
+    last = {(l['scene'], l['i']): l['dur'] for l in json.load(open(path))} if os.path.exists(path) else {}
+    out = {}
+    for s in narration.SCENES:
+        n = len(s['beats']) - 1; v, text = s['beats'][n][:2]
+        out[s['scene']] = v + last.get((s.get('id', s['scene']), n), len(text.split()) / 2.4) + s.get('hold', HOLD)
+    return out
+
 def build():
     P = project.get()
     SCRIPT = P.narration().SCENES
