@@ -40,6 +40,9 @@ everything else it sounded odd, so it is now legato and quieter, and the swellin
 These are the first sketches with **real string samples**: violin, viola and cello sections, solo violin and
 contrabass from the Versilian Studios Chamber Orchestra 2 Community Edition (VSCO 2 CE) by Sam Gossner / Versilian
 Studios, released under CC0 1.0 (https://github.com/sgossner/VSCO-2-CE; credit given here as its readme asks).
+Until Dec 24, 2026 the pitch index had four samples an octave or more out, which doubled some viola and cello notes an
+octave low in all three sketches. The owner heard them before and after, and approved the fix; renders in `out/` from before
+that date still have the old notes. No published piece uses these samples.
 `samples.py` fetches the sustained-vibrato folders once (~300 MB) into `~/.cache/aiglainer/vsco2ce/`, measures every
 sample's pitch (the filenames' octave numbers don't follow one convention), and plays any note at any length by
 repitching the nearest sample and looping its sustain with crossfades. The soprano and organ are still synthesized

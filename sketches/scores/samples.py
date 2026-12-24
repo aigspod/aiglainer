@@ -7,9 +7,9 @@ which the README here gives). Only the sustained-vibrato folders, ~300 MB, fetch
   python samples.py              fetch (if needed) and print the pitch index
 
 The filenames' octave numbers don't follow one convention across instruments, so every sample's pitch is measured
-(harmonic product spectrum on its sustain) and kept in an index next to the samples.
+(harmonic product spectrum on its sustain), checked against its name, and kept in an index next to the samples.
 """
-import os, json, glob, urllib.parse, urllib.request
+import os, re, json, glob, urllib.parse, urllib.request
 import numpy as np
 import soundfile as sf
 from aiglainer.audio import SR
@@ -49,19 +49,30 @@ def pitch(x, sr):
     f0 = f[lo + np.argmax(hps[lo:hi])]
     return 69 + 12 * np.log2(f0 / 440)
 
+def _named(f):
+    """The MIDI number a filename claims (A3 = 57), whatever octave its instrument really means by it."""
+    n, sharp, o = re.search(r"_([A-G])(#?)(\d)_", os.path.basename(f)).groups()
+    return 12 * int(o) + 12 + "C.D.EF.G.A.B".index(n) + bool(sharp)
+
 _index, _cache = None, {}
 
 def index():
     global _index
     if _index is None:
-        path = os.path.join(ROOT, "index.json")
+        path = os.path.join(ROOT, "index2.json")
         if not os.path.exists(path):
             if not all(os.path.isdir(os.path.join(ROOT, d)) for d in INST.values()):
                 fetch()
             idx = {}
             for name, d in INST.items():
                 files = [f for f in sorted(glob.glob(os.path.join(ROOT, d, "*.wav"))) if any(s in os.path.basename(f) for s in SOFT)]
-                idx[name] = sorted([round(float(pitch(*sf.read(f))), 2), os.path.relpath(f, ROOT)] for f in files)
+                heard = [float(pitch(*sf.read(f))) for f in files]
+                named = [_named(f) for f in files]
+                octave = 12 * round(float(np.median(np.subtract(heard, named))) / 12)       # this instrument's convention
+                # pitch() can lock on to a harmonic (it put the violas' low E a twelfth too high), so where it strays
+                # from the name by more than a semitone, the name wins
+                idx[name] = sorted([round(h if abs(h - n - octave) < 1 else n + octave, 2), os.path.relpath(f, ROOT)]
+                                   for f, h, n in zip(files, heard, named))
             json.dump(idx, open(path, "w"), indent=1)
         _index = json.load(open(path))
     return _index
