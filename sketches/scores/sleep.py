@@ -14,7 +14,7 @@ import numpy as np
 import aiglainer.scores as S
 from aiglainer.audio import SR, mtof, env_adsr, lp, hp
 from aiglainer.scores import grand, choir, place, hall, soft
-import samples                                      # VSCO 2 CE strings (CC0), fetched on first use
+from aiglainer import samples                       # VSCO 2 CE strings (CC0), fetched on first use
 
 Dm, Dm_C, Bbma7, Am7 = [38, 50, 57, 62, 65], [36, 48, 57, 62, 65], [34, 46, 57, 62, 65], [33, 45, 55, 60, 64]
 Gm9, Fma7, Bbma9, F = [43, 50, 57, 58, 62], [41, 48, 57, 60, 64], [46, 50, 57, 60, 65], [41, 53, 60, 64, 69]

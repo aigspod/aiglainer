@@ -71,6 +71,7 @@ STYLES = dict(
     daylight=dict(score='daylight'), encore=dict(score='encore'), analog=dict(score='analog'),
     silencia=dict(score='silencia'), mysterium=dict(score='mysterium'),
     velours=dict(score='velours'), berceuse=dict(score='berceuse'), cascade=dict(score='cascade'), nuit=dict(score='nuit'),
+    lamplight=dict(score='lamplight'),      # piano and string orchestra on recorded instruments (aiglainer/lamplight.py)
 )
 
 def own_room(style):

@@ -9,6 +9,7 @@
   berceuse   the same voice over a rocking A-minor lullaby, Am9 <-> Dm9 (after ROUGGE)
   cascade    a quick falling loop in F# minor with flowing arpeggios, a low murmur (after ROUGGE)
   nuit       the sparsest: E-flat minor, long chords and rests, the voice far off in an echo (after ROUGGE)
+  lamplight  slow, dark D minor: a plain grand piano over a full string orchestra (lamplight.py; recorded instruments)
 
 All original material, prototyped in sketches/scores/ (its README has what each is after and why). Each renders a
 bed of any length in its own room, at the loudness of the 'night' score after its reverb, so swapping styles keeps
@@ -649,7 +650,12 @@ def nuit(total, arp_on):
     """The sparsest: E-flat minor, 6.4 s chords, three-note figures, long rests, the voice far off in a long echo."""
     return _lullaby(LULLABIES['nuit'], total, arp_on)
 
+def lamplight(total, arp_on):
+    """Strings unfurl, a steady piano comes in, the whole orchestra swells while arp_on, and the piano ends alone."""
+    from .lamplight import bed
+    return bed(total, arp_on, rng)
+
 STYLES = dict(daylight=daylight, encore=encore, analog=analog, silencia=silencia, mysterium=mysterium,
-              velours=velours, berceuse=berceuse, cascade=cascade, nuit=nuit)
+              velours=velours, berceuse=berceuse, cascade=cascade, nuit=nuit, lamplight=lamplight)
 SEEDS = dict(daylight=101, encore=102, analog=103, silencia=104, mysterium=105,
-             velours=106, berceuse=107, cascade=108, nuit=109)
+             velours=106, berceuse=107, cascade=108, nuit=109, lamplight=11)

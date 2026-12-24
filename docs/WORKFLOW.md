@@ -126,10 +126,12 @@ score: 'night' (the default: minor ninths, 96 bpm), 'dawn' (brighter major progr
   pulse), or one after music the pod loves: 'daylight' (strings over a lament bass, after Richter), 'encore' (soft
   solo piano, after Jarrett), 'analog' (mellow piano house, after Martin Roth), 'silencia' (guitar swells and cello)
   or 'mysterium' (strings and a wordless choir), both after Hammock; or a piano-and-voice lullaby after ROUGGE
-  ('velours', 'berceuse', 'cascade', 'nuit': soft piano, a synthesized wordless murmur, a high keen). Every style
+  ('velours', 'berceuse', 'cascade', 'nuit': soft piano, a synthesized wordless murmur, a high keen); or 'lamplight'
+  (slow, dark D minor: a plain grand piano over a full string orchestra, on recorded instruments). Every style
 fits any length and sits at the same loudness, so trying one is a one-word change (`make audio` to hear it). The
-last nine live in `aiglainer/scores.py` and use the arp window for their moving part (the piano figure, the drums and
-hook, the violins, the lullabies' keen); `sketches/scores/` has the 60-second prototypes they grew from.
+last ten live in `aiglainer/scores.py` (`lamplight` in its own file) and use the arp window for their moving part (the piano figure, the drums and
+hook, the violins, the lullabies' keen, lamplight's full orchestra); `sketches/scores/` has the 60-second prototypes most of them grew from. `lamplight` downloads its
+instruments (about 210 MB) the first time, has a real ending from 40 s up, and needs no credit line: `aiglainer/samples.py` says why.
 
 ## Before uploading
 

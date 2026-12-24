@@ -32,7 +32,7 @@ aiglainer = "aiglainer.__main__:main"
 packages = ["aiglainer"]
 
 [tool.setuptools.package-data]
-aiglainer = ["fonts/*", "template/*", "template/**/*", "template/paper/.gitkeep"]
+aiglainer = ["samples.json", "fonts/*", "template/*", "template/**/*", "template/paper/.gitkeep"]
 
 [tool.pixi.workspace]
 channels = ["conda-forge"]

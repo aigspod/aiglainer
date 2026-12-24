@@ -44,7 +44,8 @@ SCENES = [
   or 'mysterium' (strings and a wordless choir), both after Hammock; or one of four piano-and-voice lullabies after
   ROUGGE, soft pedalled piano with a synthesized wordless murmur and, over the busy middle, a high keen: 'velours'
   (C# minor), 'berceuse' (a rocking A-minor lullaby), 'cascade' (a quick falling F#-minor loop) or 'nuit' (the
-  sparsest, E-flat minor, the voice far off). Styles live in `aiglainer/audio.py` `STYLES`
+  sparsest, E-flat minor, the voice far off); or 'lamplight' (slow piano and string orchestra in D minor, with an
+  ending if the short runs 40 s or more). Styles live in `aiglainer/audio.py` `STYLES`
   (all but 'night' and 'dawn' in `aiglainer/scores.py`).
 - **Captions are burned in**, a few words at a time with the spoken word in amber, timed from Whisper's word
   timestamps (computed by `make narration`). Many people watch with the sound off.

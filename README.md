@@ -82,6 +82,7 @@ work on scenes. Narrated builds stop at `make narration` until the `tts` extra i
 | Kokoro-82M voice model | ~340 MB | first narration run | Hugging Face cache (`~/.cache/huggingface`) |
 | Whisper large-v3-turbo | ~1.5 GB | first narration run | Hugging Face cache |
 | Music Flamingo (optional) | ~16 GB | first `make listen` | Hugging Face cache |
+| Instrument samples (`lamplight` only) | ~210 MB | first use of that style | `~/.cache/aiglainer` |
 | TeX packages | ~60 MB | first `make tex` | tectonic's cache |
 
 Fonts ship with the repo. Papers aren't included: to re-extract figure data, put the PDF in the project's `paper/`

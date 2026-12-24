@@ -43,7 +43,7 @@ Studios, released under CC0 1.0 (https://github.com/sgossner/VSCO-2-CE; credit g
 Until Dec 24, 2026 the pitch index had four samples an octave or more out, which doubled some viola and cello notes an
 octave low in all three sketches. The owner heard them before and after, and approved the fix; renders in `out/` from before
 that date still have the old notes. No published piece uses these samples.
-`samples.py` fetches the sustained-vibrato folders once (~300 MB) into `~/.cache/aiglainer/vsco2ce/`, measures every
+`aiglainer/samples.py` (once a file here) fetches each note as it's needed into `~/.cache/aiglainer/vsco2ce/`, lists every
 sample's pitch (the filenames' octave numbers don't follow one convention), and plays any note at any length by
 repitching the nearest sample and looping its sustain with crossfades. The soprano and organ are still synthesized
 (no free soprano samples), as is the piano.
