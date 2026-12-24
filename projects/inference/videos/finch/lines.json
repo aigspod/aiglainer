@@ -204,12 +204,12 @@
   "scene": "Stories",
   "i": 2,
   "v": 21.4,
-  "text": "So find a test where the two stories disagree. Give it a question with no counting in it. Now at least one of them has to be wrong.",
-  "say": "So find a test where the two stories disagree. Give it a question with no counting in it. Now at least one of them has to be wrong.",
-  "file": "cache/d2ebd65ca368fdda.wav",
+  "text": "So find a test where the two stories disagree. Ask it something with no counting in it. If that part only counts, nothing should change. If it makes the AI more sure of everything, this should drop too.",
+  "say": "So find a test where the two stories disagree. Ask it something with no counting in it. If that part only counts, nothing should change. If it makes the AI more sure of everything, this should drop too.",
+  "file": "cache/d1d6a8ebfdc5f291.wav",
   "paced": true,
-  "dur": 8.799,
-  "heard": "So find a test where the two stories disagree. Give it a question with no counting in it. Now at least one of them has to be wrong.",
+  "dur": 13.171,
+  "heard": "So find a test where the two stories disagree. Ask it something with no counting in it. If that part only counts, nothing should change. If it makes the AI more sure of everything, this should drop too.",
   "wer": 0.0
  },
  {

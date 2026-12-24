@@ -212,7 +212,7 @@ class Stories(Scene):
     """One result fits two stories; a second question splits them (the idea of Fig. 1, panel P3)."""
     dur = 37.4
     chapter = 2
-    cues = [(0.2, 'whoosh'), (7.0, 'blip'), (10.6, 'pop'), (14.0, 'pop'), (21.6, 'whoosh_soft'), (34.2, 'chime')]
+    cues = [(0.2, 'whoosh'), (7.0, 'blip'), (10.6, 'pop'), (14.0, 'pop'), (21.6, 'whoosh_soft'), (35.0, 'chime')]
 
     def draw(self, c, t):
         header(c, t, '03', 'two stories', 'One result, *two stories*')
@@ -237,7 +237,7 @@ class Stories(Scene):
                 person(c, x - 230, 420, 1.0, colr, k)
                 rrect(c, x - 170, 330, 500, 92, 22, fill='panel2', stroke=colr, sw=3, a=k); text(c, s, x + 80, 388, 34, 500, 'ink', k, 'center')
             text(c, 'the story says…', MX, 545, 26, 500, 'muted', m * ramp(t, 16.6, .6))
-            rows = ((620, '1, 2, 3, …', 16.8, (.74, .74), (17.4, 17.4)), (800, 'The sky is …', 23.8, (.94, .74), (27.6, 31.6)))
+            rows = ((620, '1, 2, 3, …', 16.8, (.74, .74), (17.4, 17.4)), (800, 'The sky is …', 24.7, (.94, .74), (28.6, 32.9)))
             for (y, q, t0, vals, t1) in rows:
                 k = m * ramp(t, t0, .7)
                 chip(c, q, 235, y + 12, k, 'y', 34, 240)
@@ -246,8 +246,8 @@ class Stories(Scene):
             for x in (980, 1710):
                 tick(c, x, 632, True, m * ramp(t, 18.6, .6), 1.2)
             big(c, 'both fit', 1090, 720, 44, 'f', m * window(t, 18.8, 21.4), 'center')
-            big(c, 'no change', 680, 895, 40, 'g', m * window(t, 27.8, 33.6), 'center'); big(c, 'this drops too', 1410, 895, 40, 'x', m * window(t, 32.0, 33.6), 'center')
-            kd = ramp(t, 34.0, .7)
+            big(c, 'no change', 680, 895, 40, 'g', m * window(t, 28.8, 34.4), 'center'); big(c, 'this drops too', 1410, 895, 40, 'x', m * window(t, 33.1, 34.4), 'center')
+            kd = ramp(t, 34.8, .7)
             if kd > 0:
                 rrect(c, 404, 762, 1390, 100, 20, stroke='y', sw=4, a=kd)
                 big(c, 'they disagree: at least one is wrong', 1090, 935, 52, 'y', kd, 'center')

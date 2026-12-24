@@ -14,7 +14,7 @@ SCENE_MODULES = ['scenes']
 THEME = dict(ground='#0d1417', bg0='#0a1013', bg1='#16252a', panel='#132026', panel2='#1c2f36', line='#29424a', faint='#36535c', muted='#a3b8b9',
              ink='#f6eedd', y='#f2b75c', g='#74cfc8', f='#8fd694', c='#ff8259', r='#ef6a6a')
 BACKGROUND = dict(glow=0.5, vignette=1.0, grain=0.8, frame=False)
-MUSIC = dict(style='silencia', duck_db=9, duck_ramp=1.2, duck_bridge=2.0, intro_until='Title', arp_from='Parts', arp_until='Payoff', silence=[('End', 3.5, 10.6)])
+MUSIC = dict(style='silencia', duck_db=9, duck_ramp=1.2, duck_bridge=2.0, intro_until='Title', arp_from='Parts', arp_until='Payoff', silence=[('End', 4.9, 10.6)])
 
 CHAPTER_TITLES = {
     'ColdOpen': 'The song came back', 'Title': 'The Bird That Sang Again', 'Parts': 'Switching off parts of an AI', 'Jolt': 'What happened to the bird',
