@@ -47,7 +47,8 @@ If the call times out on a big file (archive.org did), start the fetch without a
   - If the row still says "English by YouTube (automatic)", open Languages → Edit subtitles: if it shows our timed
     lines, it's saved.
   - **A cue shorter than about half a second blocks the save** (its times show red; Done closes but the row stays
-    "English by YouTube (automatic)"). Merge such cues into the one before before uploading (Nov 27, 2026: the epiguide
+    "English by YouTube (automatic)"). Builds since Dec 24, 2026 merge
+    cues under 0.6 s by themselves (`finish.srt_cues`); in older files, merge them into the one before before uploading (Nov 27, 2026: the epiguide
     `map` short's "shelf.", 0.42 s). Fetch the SRT with a cache-busting query (`?v=` + time) after editing it, or the
     browser serves the old one.
   - **Done sometimes doesn't save** (mistic, Dec 17, 2026: 2 of 9, with valid files): the dialog closes but the row doesn't say "English by

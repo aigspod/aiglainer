@@ -30,17 +30,33 @@ def caption_chunks(text, maxlen=84):
             out.append(p)
     return out
 
-def write_srt(placements, path):
-    n, rows = 0, []
+MIN_CUE = 0.6   # YouTube Studio refuses to save captions with a cue under about half a second
+
+def srt_cues(placements):
+    """[start, end, text] for every caption. One shorter than MIN_CUE joins its neighbour, the one before it if there is one."""
+    cues = []
     for p in placements:
         chunks = caption_chunks(p['text'])
         total = sum(len(c) for c in chunks)
         t = p['t']
         for c in chunks:
             d = p['dur'] * len(c) / total
-            n += 1
-            rows.append(f'{n}\n{ts(t)} --> {ts(t + d)}\n{c}\n')
+            cues.append([t, t + d, c])
             t += d
+    out, lead = [], None                          # lead: a short cue at the very start, waiting for the next one
+    for t0, t1, c in cues:
+        if lead:
+            t0, c, lead = lead[0], f'{lead[2]} {c}', None
+        if t1 - t0 >= MIN_CUE:
+            out.append([t0, t1, c])
+        elif out:
+            out[-1][1], out[-1][2] = t1, f'{out[-1][2]} {c}'
+        else:
+            lead = [t0, t1, c]
+    return out + ([lead] if lead else [])
+
+def write_srt(placements, path):
+    rows = [f'{n}\n{ts(t0)} --> {ts(t1)}\n{c}\n' for n, (t0, t1, c) in enumerate(srt_cues(placements), 1)]
     open(path, 'w').write('\n'.join(rows))
 
 def loudnorm_filter(audio):
