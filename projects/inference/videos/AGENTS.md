@@ -15,7 +15,7 @@ travels to the right.
 Scene lengths come from the voiced lines (`aiglainer.narrated.scene_ends`), and offsets inside a line were set from word times transcribed from the
 clips. If you reword a line, check the offsets again.
 
-Built on Perlmutter on Dec 24, 2026 (one shared GPU, about 6 min a video; all ten pieces of the set in 27 min). The cloud container (4 CPUs) needs about
+Built on a GPU node on Dec 24, 2026 (one shared GPU, about 6 min a video; all ten pieces of the set in 27 min). The cloud container (4 CPUs) needs about
 25 min a video and was used for drafts and stills.
 
 Checks on this build: cold read (Claude Sonnet) and fact-checks against the sources (Claude Opus; Grootswagers et al. could not be opened). GPT (codex)

@@ -72,7 +72,7 @@ The only measured numbers in this set come from studies it cites, which we read 
 - Translate: ablation, silencing = "switch off"; lesion = "destroyed for good"; attention head = "one part"; causal role = "its job"; mechanistic organization =
   "how the parts depend on each other". No "mechanistic interpretability" in narration.
 
-## The set (Dec 24, 2026; drafted in a cloud container, built on Perlmutter)
+## The set (Dec 24, 2026; drafted in a cloud container, built on a GPU node)
 
 | piece | question | shape, host | experiment |
 |---|---|---|---|
