@@ -3,12 +3,12 @@
   "scene": "TensePast",
   "i": 0,
   "v": 0.5,
-  "text": "These AIs were trained on the past tense, and nothing else. Every single sentence. Their job was to compare two sentences, so knowing the tense couldn't help.",
-  "say": "These AIs were trained on the past tense, and nothing else. Every single sentence. Their job was to compare two sentences, so knowing the tense couldn't help.",
-  "file": "cache/bc1c71f16ba81150.wav",
+  "text": "These AIs were trained on a job where every sentence was in the past tense. Every single one. They had to compare two sentences, so knowing the tense couldn't help.",
+  "say": "These AIs were trained on a job where every sentence was in the past tense. Every single one. They had to compare two sentences, so knowing the tense couldn't help.",
+  "file": "cache/dbcfec2a58bd7533.wav",
   "paced": true,
-  "dur": 11.488,
-  "heard": "These AIs were trained on the past tense and nothing else. Every single sentence. Their job was to compare two sentences, so knowing the tense couldn't help.",
+  "dur": 11.785,
+  "heard": "These AIs were trained on a job where every sentence was in the past tense. Every single one. They had to compare two sentences, so knowing the tense couldn't help.",
   "wer": 0.0
  },
  {

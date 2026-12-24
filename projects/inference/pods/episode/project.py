@@ -38,6 +38,6 @@ The studies behind the stories
 Notes
 • The house, the thermometer and the electrician are our picture, not the paper's. The counting example is ours too.
 • This is a position paper: it argues from earlier studies and runs no new experiments. The criticisms near the end are ours.
-• The script was reviewed by AI tools (Claude Sonnet and Claude Opus). The host's voice and this script were made with AI tools, including Anthropic's Claude.
+• The script was reviewed by AI tools (Claude, GPT and Gemini). The host's voice and this script were made with AI tools, including Anthropic's Claude.
 {voice}• An unofficial summary, not produced by the authors.
 """

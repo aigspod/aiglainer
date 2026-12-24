@@ -38,7 +38,7 @@ Notes
 • The sentences in the past tense: Ravichander et al., 2021, https://arxiv.org/abs/2005.00719. Much of the readable tense came from ready-made word embeddings.
 • The brain scans: Grootswagers et al., NeuroImage 2018. The quick answers came from a separate group of people. The authors stress that no match doesn't prove a place is unused, and a match doesn't prove it is used.
 • The clerk, the desk and the notes are our picture. The drawings are illustrations; the bars in the two-notes scenes are measured numbers.
-• Script reviewed by AI tools (Claude Sonnet and Claude Opus). Our voice and script are made with AI tools, including Claude.
+• Script reviewed by AI tools (Claude, GPT and Gemini). Our voice and script are made with AI tools, including Claude.
 {voice}• An unofficial explainer, not produced by the authors. Score: original, in the style 'encore'.
 """
 

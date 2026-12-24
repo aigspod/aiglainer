@@ -191,7 +191,7 @@ class Monkeys(Scene):
             wob = [(x + (32 + 3 * math.sin(3 * an + i) + 5 * blur * math.sin(5 * an + 3 * t + i)) * math.cos(an), y + (32 + 3 * math.sin(3 * an + i) + 5 * blur * math.sin(5 * an + 3 * t + i)) * math.sin(an)) for an in np.linspace(0, 2 * math.pi, 26, endpoint=False)]
             poly(c, wob, cc, q * (1 - .35 * blur), '#0e1428', 3); circle(c, x, y, 9, fill='#0e1428', a=q * .7)
         big(c, 'some are picky', 1290, 800, 48, 'y', window(t, b[1] + .3, b[1] + 3.2), 'center')
-        big(c, 'static added, until none is', 1290, 800, 48, 'g', window(t, b[1] + 3.7, b[2] - .1), 'center')
+        big(c, 'static added, until none is, on average', 1290, 800, 48, 'g', window(t, b[1] + 3.7, b[2] - .1), 'center')
         big(c, 'one cell:  no idea', 1290, 800, 52, 'c', window(t, b[2] + .4, b[2] + 3.2), 'center')
         kk = ramp(t, b[2] + 3.9, .7)
         big(c, 'all together:  they still know', 1290, 800, 52, 'f', kk, 'center')

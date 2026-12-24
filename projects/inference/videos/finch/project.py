@@ -38,7 +38,7 @@ Notes
 • The mice: Li et al., Nature 2016, as described in the paper. That study also tested the link between the two sides.
 • All the drawings are illustrations, not data: the bird, its song, the networks, the bars and the curves.
 • The rhyming, counting, spelling and fuse examples are ours.
-• Script reviewed by AI tools (Claude Sonnet and Claude Opus). Our voice and script are made with AI tools, including Claude.
+• Script reviewed by AI tools (Claude, GPT and Gemini). Our voice and script are made with AI tools, including Claude.
 {voice}• An unofficial explainer, not produced by the authors. Score: original, in the style 'silencia'.
 """
 

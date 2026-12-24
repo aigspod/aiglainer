@@ -38,7 +38,7 @@ Notes
 • The churches: Bau et al., PNAS 2020, https://arxiv.org/abs/2009.05041. "Greenery" is tree pixels.
 • The part that stopped: head 4.6 of Pythia-160m, in Tigges et al., 2024, https://arxiv.org/abs/2407.10827. The models had 160 million to 2.8 billion weights.
 • The choir and the football team are our picture. All the drawings are illustrations, not data.
-• Script reviewed by AI tools (Claude Sonnet and Claude Opus). Our voice and script are made with AI tools, including Claude.
+• Script reviewed by AI tools (Claude, GPT and Gemini). Our voice and script are made with AI tools, including Claude.
 {voice}• An unofficial explainer, not produced by the authors. Score: original, in the style 'mysterium'.
 """
 
