@@ -14,3 +14,17 @@ gets the real link at upload. Vertical scenes: `finchshorts.py`, `noteshorts.py`
 
 Lengths: finch-song 0:42, finch-cover 0:37, note-erase 0:45, note-tense 0:53, choir-trees 0:42, choir-swap 0:43. GPT (codex) watched the final builds; known and
 left: in `note-tense` the first "past" stamp comes about 4 s early. No person has watched this build. Files are named `short-<name>.mp4` in the delivered set.
+
+## Published
+
+Uploaded to The AIGS Pod on Dec 24, 2026, private until the scheduled time (14:00 Eastern), with our captions; the first description line links the long
+video. Related video still to set on all six, once each long video is public.
+
+| Short | Link | Goes public |
+|---|---|---|
+| `finch-song` | [zZNf8aRT-Tk](https://youtube.com/shorts/zZNf8aRT-Tk) | Dec 30, 2026 |
+| `finch-cover` | [Rch0ymzXV94](https://youtube.com/shorts/Rch0ymzXV94) | Dec 30, 2026 |
+| `note-erase` | [sulVAXnMAqM](https://youtube.com/shorts/sulVAXnMAqM) | Jan 2, 2027 |
+| `note-tense` | [LpnZgGoIblY](https://youtube.com/shorts/LpnZgGoIblY) | Jan 2, 2027 |
+| `choir-trees` | [z4fkz8ayxBE](https://youtube.com/shorts/z4fkz8ayxBE) | Jan 5, 2027 |
+| `choir-swap` | [n6BkRoJ2Px0](https://youtube.com/shorts/n6BkRoJ2Px0) | Jan 5, 2027 |

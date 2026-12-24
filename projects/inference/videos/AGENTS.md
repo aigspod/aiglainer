@@ -21,3 +21,13 @@ Built on a GPU node on Dec 24, 2026 (one shared GPU, about 6 min a video; all te
 Checks on this build: cold read (Claude Sonnet) and fact-checks against the sources (Claude Opus; Grootswagers et al. could not be opened). GPT (codex)
 watched all three with sound at 1-3 frames a second; Gemini (agy) watched an earlier build. 0 lines flagged. Left as they are: some pictures come
 2-5 s before the words (`finch` 0:40, 2:00, 2:58; `note` 0:22, 0:46, 1:00, 2:34; `choir` 1:32, 2:00). No person has listened to this build.
+
+## Published
+
+Uploaded to The AIGS Pod on Dec 24, 2026, private until the scheduled time (14:00 Eastern), with our captions.
+
+| Video | Link | Goes public |
+|---|---|---|
+| `finch` | [_BZhTLVoYUw](https://youtu.be/_BZhTLVoYUw) | Dec 29, 2026 |
+| `note` | [5-7uENBROWA](https://youtu.be/5-7uENBROWA) | Jan 1, 2027 |
+| `choir` | [h185QSdU-to](https://youtu.be/h185QSdU-to) | Jan 4, 2027 |
