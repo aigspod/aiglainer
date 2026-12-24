@@ -26,7 +26,7 @@
  {
   "scene": "TenseLabel",
   "i": 1,
-  "v": 12.5,
+  "v": 16.2,
   "text": "The AIs started with words already turned into numbers, and much of the tense came along with them. Like the washing label in your coat. It's in there. You may never have read it.",
   "say": "The AIs started with words already turned into numbers, and much of the tense came along with them. Like the washing label in your coat. It's in there. You may never have read it.",
   "file": "cache/d25b6de7a860aab1.wav",
@@ -38,7 +38,7 @@
  {
   "scene": "TenseLabel",
   "i": 2,
-  "v": 24.2,
+  "v": 29.3,
   "text": "So if someone finds something inside an AI, ask, does the AI use it?",
   "say": "So if someone finds something inside an AI, ask, does the AI use it?",
   "file": "cache/8236cd2146f8b427.wav",
@@ -49,7 +49,7 @@
  {
   "scene": "TenseLabel",
   "i": 3,
-  "v": 30.4,
+  "v": 35.5,
   "text": "There's more in the five-minute video.",
   "say": "There's more in the five-minute video.",
   "file": "cache/1bbcd8afac54206a.wav",

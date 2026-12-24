@@ -2,9 +2,10 @@
 Each scene keys on its lines' authored times, read from narration.py. Iterate with `make preview P=inference/videos/note SCENE=X T="2 8 14"`."""
 from inkkit import *
 import narration
+from aiglainer.narrated import scene_ends
 
 B = {s['scene']: [b[0] for b in s['beats']] for s in narration.SCENES}
-END = {s['scene']: s['beats'][-1][0] + len(s['beats'][-1][1].split()) / 2.3 + 3.0 for s in narration.SCENES}
+END = scene_ends(narration)
 # Elazar et al. 2021, Table 2 (word masked): readable by the probe; always the commonest answer; right words before, erased, random erased
 KIND = dict(read=.8440, luck=.3176, before=.5698, erased=.3328, random=.5455)
 PHRASE = dict(read=.8553, luck=.5925, before=.5771, erased=.5689, random=.5746)
@@ -123,14 +124,14 @@ class Numbers(Scene):
         if f > 0:
             clerk(c, 1500, 860, 1.12, t, (.1, .8), f)
             note(c, 1110, 262, 'the missing word', 'is a verb', t, .8, -3, ramp(t, b[2] + 4.6, .7) * f)
-            arrowink(c, 1000, 520, 1098, 400, t, GREEN, ramp(t, b[3] + 1.0, .5), 6, ramp(t, b[3] + 1.0, .6), -.15); big(c, 'reads it', 985, 385, 44, 'f', ramp(t, b[3] + 1.2, .6), 'center')
-            big(c, 'reads it?', 1700, 425, 52, 'c', ramp(t, b[3] + 3.4, .6), 'center'); ink(c, [(1665, 448), (1625, 520)], t, 5, 'c', ramp(t, b[3] + 3.4, .6), 9)
+            arrowink(c, 1000, 520, 1098, 400, t, GREEN, ramp(t, b[3] + 2.6, .5), 6, ramp(t, b[3] + 2.6, .6), -.15); big(c, 'reads it', 985, 385, 44, 'f', ramp(t, b[3] + 2.9, .6), 'center')
+            big(c, 'reads it?', 1700, 425, 52, 'c', ramp(t, b[3] + 4.5, .5), 'center'); ink(c, [(1665, 448), (1625, 520)], t, 5, 'c', ramp(t, b[3] + 4.5, .5), 9)
         tag(c, 'illustration; the digits and the tally are made up', a=a)
 
 
 class TwoNotes(Scene):
     b = B['TwoNotes']; dur = END['TwoNotes']; chapter = 0
-    cues = [(0.2, 'whoosh'), (b[1] + .1, 'pop'), (b[1] + 2.6, 'pop'), (b[2] + 1.2, 'draw')]
+    cues = [(0.2, 'whoosh'), (b[1] + .1, 'pop'), (b[1] + 2.6, 'pop'), (b[2] + 3.5, 'draw')]
 
     def draw(self, c, t):
         b = self.b
@@ -142,8 +143,8 @@ class TwoNotes(Scene):
             k = ramp(t, b[1] + (.1 if i == 0 else 2.6), .7, e_back)
             if k > .02:
                 note(c, x + 60, 320, title, body, t, 1.3 * k, -2 + 4 * i, clamp(k), colour=sticky, seed=3 + i, w=440)
-            kk = ramp(t, b[2] + .8 + .7 * i, .7)
-            inkbar(c, x, 770, 560, 62, d['read'] * ramp(t, b[2] + 1.2 + .7 * i, 1.4), colr, kk, t, 'the small program reads it right', f"{100 * d['read']:.0f}%", d['luck'], 'always the commonest answer', 60 + i, 32)
+            kk = ramp(t, b[2] + 2.6 + .5 * i, .7)
+            inkbar(c, x, 770, 560, 62, d['read'] * ramp(t, b[2] + 3.4 + .5 * i, 1.4), colr, kk, t, 'the small program reads it right', f"{100 * d['read']:.0f}%", d['luck'], 'always the commonest answer', 60 + i, 32)
         tag(c, 'measured: Elazar et al. (2021), Table 2  ·  the notes are our picture', a=ramp(t, b[1], .6))
 
 
@@ -270,7 +271,7 @@ class Brain(Scene):
 class Rule(Scene):
     """Read it: it's there. Change it: is it used? Then: where in the AI you change it matters."""
     b = B['Rule']; dur = END['Rule']; chapter = 3
-    cues = [(0.2, 'whoosh'), (b[0] + 5.2, 'pop'), (b[1], 'whoosh_soft'), (b[2] + 1.0, 'draw')]
+    cues = [(0.2, 'whoosh'), (b[0] + 5.2, 'pop'), (b[1], 'whoosh_soft'), (b[2] + 2.7, 'draw')]
 
     def draw(self, c, t):
         b = self.b
@@ -287,46 +288,46 @@ class Rule(Scene):
             big(c, 'you change it, and something changes', 1060, 690, 46, 'ink', k * ramp(t, b[0] + 7.2, .6)); big(c, 'it’s used', 1060, 760, 54, 'f', k * ramp(t, b[0] + 8.2, .6))
         if f > 0:                                                     # the AI as twelve rooms in a row (BERT's twelve layers)
             x0, y0, w = 150, 470, 128
-            u = ramp(t, b[2] + .8, .9, e_io); spot = lerp(11, 5.5, u)
+            u = ramp(t, b[2] + 2.6, .9, e_io); spot = lerp(11, 5.5, u)
             for i in range(12):
-                near = clamp(1.3 - abs(i - spot)) if t < b[2] + .8 or u >= 1 else 0
+                near = clamp(1.3 - abs(i - spot)) if t < b[2] + 2.6 or u >= 1 else 0
                 box(c, x0 + i * (w + 8), y0, w, 210, t, r=8, w=5, fill=mix(PAPER, '#f2c14e', .5 * near), a=f, seed=210 + i)
                 for q in range(3):
                     circle(c, x0 + i * (w + 8) + w / 2, y0 + 50 + 55 * q, 12, fill=mix(BLUE, '#ffffff', .5 + .3 * math.sin(2 * t + i + q)), stroke=INK, sw=3, a=f)
             arrowink(c, x0, y0 + 262, x0 + 12 * (w + 8) - 10, y0 + 262, t, INK, f, 5, ramp(t, b[1] + .2, 1.2, e_io)); text(c, 'word goes in', x0, y0 + 312, 29, 500, 'muted', f); text(c, 'guess comes out', x0 + 12 * (w + 8) - 10, y0 + 312, 29, 500, 'muted', f, 'right')
             sx = x0 + spot * (w + 8) + w / 2
             rubber(c, sx + 24 * math.sin(6 * t), y0 - 40 + 5 * math.sin(9 * t), t, f, 1.2)
-            big(c, 'rubbed out here: hardly any harm', min(sx + 60, 1790), y0 - 118, 48, 'ink', f * (1 - ramp(t, b[2] + .4, .4)) * ramp(t, b[1] + .6, .6), 'right')
-            big(c, 'rubbed out here: a little harm', sx, y0 - 118, 48, 'y', ramp(t, b[2] + 4.4, .6), 'center')
+            big(c, 'rubbed out here: hardly any harm', min(sx + 60, 1790), y0 - 118, 48, 'ink', f * (1 - ramp(t, b[2] + 2.2, .4)) * ramp(t, b[1] + .6, .6), 'right')
+            big(c, 'rubbed out here: a little harm', sx, y0 - 118, 48, 'y', ramp(t, b[2] + 7.2, .6), 'center')
             big(c, 'one spot, one job', 960, 900, 56, 'ink', window(t, b[1] + 3.6, b[2] + 1.0), 'center')
         tag(c, 'illustration; the phrase note, after Elazar et al. (2021), Sec. 7.2' if f > .5 else 'illustration', a=a)
 
 
 class Caution(Scene):
     b = B['Caution']; dur = END['Caution']; chapter = 3
-    cues = [(0.2, 'whoosh_soft'), (3.6, 'pop')]
+    cues = [(0.2, 'whoosh_soft'), (4.6, 'pop')]
 
     def draw(self, c, t):
         a = ramp(t, .3, .8)
         kicker(c, 'one caution', MX, 180, a, 'y', 22)
         big(c, 'An argument, not an experiment', MX, 262, 66, 'ink', ramp(t, .5, .8))
         for i, (s, y, x, r) in enumerate((('brain scans', '2018', 240, -7), ('useless tense', '2021', 560, 4), ('two notes', '2021', 880, -3))):
-            k = ramp(t, 2.4 + .6 * i, .7, e_back)
+            k = ramp(t, 4.4 + .6 * i, .7, e_back)
             with layer(c, clamp(k)):
                 c.save(); c.rotate(r, x + 140, 560); rrect(c, x + 8, 390 + 40 * (1 - k), 280, 370, 4, fill='#6b5a3a', fa=.2); box(c, x, 380 + 40 * (1 - k), 280, 370, t, w=5, fill=PAPER, seed=230 + i)
                 text(c, s, x + 140, 450, 33, 600, 'ink', 1, 'center'); text(c, y, x + 140, 492, 26, 500, 'muted', 1, 'center', kind='mono')
                 for q in range(7):
                     line(c, x + 34, 540 + 27 * q, x + 246 - 40 * (q % 3), 540 + 27 * q, 'faint', 1, 4)
                 c.restore()
-        k = ramp(t, 6.6, .8)
+        k = ramp(t, 9.0, .8)
         arrowink(c, 1220, 570, 1340, 570, t, INK, k, 6, k)
         for i, (s, cc) in enumerate((('1  find it', BLUE), ('2  show it’s used', RUST))):
-            kk = ramp(t, 7.0 + .9 * i, .6); box(c, 1380, 440 + 150 * i, 420, 110, t, r=16, w=6, fill='#fffaf0', a=kk, seed=240 + i, colour=cc); scrawl(c, s, 1406, 514 + 150 * i, 58, cc, kk, w=700)
+            kk = ramp(t, 9.7 + 1.4 * i, .6); box(c, 1380, 440 + 150 * i, 420, 110, t, r=16, w=6, fill='#fffaf0', a=kk, seed=240 + i, colour=cc); scrawl(c, s, 1406, 514 + 150 * i, 58, cc, kk, w=700)
         tag(c, ILLUS, a=a)
 
 
 class End(Scene):
-    b = B['End']; dur = END['End'] + 1.5
+    b = B['End']; dur = END['End']
     fade_out = 1.6
     cues = [(0.3, 'whoosh_soft'), (4.0, 'pop'), (b[1] + .1, 'pop')]
 

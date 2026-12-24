@@ -3,9 +3,10 @@
   choir-swap   SwapJob, SwapSong (Tigges et al. 2024)"""
 from choirkit import *
 import narration
+from aiglainer.narrated import scene_ends
 
 B = {s['scene']: [b[0] for b in s['beats']] for s in narration.SCENES}
-END = {s['scene']: s['beats'][-1][0] + len(s['beats'][-1][1].split()) / 2.3 + 3.0 for s in narration.SCENES}
+END = scene_ends(narration)
 BW, BH = 720, 700
 TREES = ((40, 1.0, 1), (140, .85, 1), (245, .95, 0), (395, 1.0, 1), (500, .9, 1), (600, 1.05, 1), (690, .85, 0), (300, .9, 1), (385, .95, 1), (465, .9, 1))   # the last three stand in front, over the wall
 
@@ -45,7 +46,7 @@ class TreesGone(Scene):
     cues = [(b[0] + .3, 'whoosh_soft'), (b[0] + 5.2, 'draw'), (b[1] + 5.6, 'whoosh_soft'), (b[2] + .4, 'pop')]
 
     def draw(self, c, t):
-        b = self.b; f = ramp(t, b[1] + 5.0, .8, e_io)
+        b = self.b; f = ramp(t, b[1] + 5.2, .8, e_io)
         if f < 1:
             scene(c, t, ramp(t, b[0] + .2, 2.0, e_io), ramp(t, b[0] + 5.0, 2.2), 1 - f)
             for i in range(20):
@@ -58,8 +59,9 @@ class TreesGone(Scene):
                 star = i == 6
                 singer(c, x, y, s, t, .95 if star and q < .5 else .4 + .25 * math.sin(1.7 * t + i) + .3 * q, .9 if star else .55 + .3 * math.sin(2 * t + i), i + 3, f)
                 if star or i in (1, 8): song(c, x, y - 200 * s, t, f, .8, 'y' if star else 'g', i, 2, 150)
-            big(c, 'standing out isn’t the same', 360, 604, 44, 'y', f * (1 - q), 'center'); big(c, 'as mattering more', 360, 652, 44, 'y', f * (1 - q), 'center')
-            big(c, 'one, a few, or everyone?', 360, 640, 52, 'ink', q, 'center')
+            k = window(t, b[1] + 10.0, b[2] - .5, .5, .4)
+            big(c, 'standing out isn’t the same', 360, 604, 44, 'y', k, 'center'); big(c, 'as mattering more', 360, 652, 44, 'y', k, 'center')
+            big(c, 'one, a few, or everyone?', 360, 640, 52, 'ink', ramp(t, b[2], .5), 'center')
         src(c, 'after Morcos et al. (2018); each singer is one part' if f > .5 else 'illustration, after Bau et al. (2020)')
 
 
@@ -89,16 +91,16 @@ def copiers(c, t, stop, oth, a=1.0, y=590, up=1.0):
 class SwapJob(Scene):
     vertical = True
     b = B.get('SwapJob', [0] * 9); dur = END.get('SwapJob', 9)
-    cues = [(b[0] + 6.0, 'chime'), (b[1] + 1.8, 'whoosh_soft')]
+    cues = [(b[0] + 6.0, 'chime'), (b[1] + 2.5, 'whoosh_soft')]
 
     def draw(self, c, t):
         b = self.b
         x = sentence(c, t, -9); km = ramp(t, b[0] + 6.0, .4)
         rrect(c, x, 128, 136, 62, 12, fill='#212c52', stroke='y', sw=4, fa=.9); text(c, '?', x + 68, 175, 48, 700, 'y', 1 - km, 'center'); text(c, 'Mary', x + 68, 174, 46, 700, 'y', km, 'center')
-        stop = ramp(t, b[1] + 1.8, .8, e_io)
+        stop = ramp(t, b[1] + 2.4, .8, e_io)
         with layer(c, 1): copiers(c, t, stop, 0, up=ramp(t, b[0] + 7.4, .6))
         text(c, 'its job: copy', 272, 296, 30, 600, 'y', ramp(t, b[0] + 8.0, .5) * (1 - stop), 'center'); text(c, 'stopped', 250, 290, 34, 600, 'c', stop, 'center')
-        u = ramp(t, b[1], 2.0, e_lin); k = ramp(t, b[1] - .2, .4)
+        u = ramp(t, b[1], 2.6, e_lin); k = ramp(t, b[1] - .2, .4)
         line(c, 60, 640, 560, 640, 'faint', k, 6); line(c, 60, 640, 60 + 50 * u, 640, 'y', k, 6); circle(c, 60 + 50 * u, 640, 10, fill='y', a=k); text(c, 'training', 580, 649, 27, 500, 'muted', k)
         src(c, 'illustration, after Tigges et al. (2024)')
 

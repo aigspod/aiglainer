@@ -169,7 +169,7 @@
  {
   "scene": "Erase",
   "i": 1,
-  "v": 9.9,
+  "v": 10,
   "text": "Before, it guessed about 57 words in a hundred. Without the note about the kind of word, only 33.",
   "say": "Before, it guessed about 57 words in a hundred. Without the note about the kind of word, only 33.",
   "file": "cache/52743933e86db997.wav",
@@ -181,7 +181,7 @@
  {
   "scene": "Erase",
   "i": 2,
-  "v": 18.6,
+  "v": 18.8,
   "text": "Would rubbing out anything hurt that much? They checked. Erase the same number of things at random, and it still gets about 55.",
   "say": "Would rubbing out anything hurt that much? They checked. Erase the same number of things at random, and it still gets about 55.",
   "file": "cache/683280c259b1ede5.wav",
@@ -193,7 +193,7 @@
  {
   "scene": "Erase",
   "i": 3,
-  "v": 29.5,
+  "v": 29.7,
   "text": "Now the other note. Rub out where phrases start, and it goes from about 58, to 57.",
   "say": "Now the other note. Rub out where phrases start, and it goes from about 58, to 57.",
   "file": "cache/90a106a76a9868c1.wav",
@@ -205,7 +205,7 @@
  {
   "scene": "Erase",
   "i": 4,
-  "v": 37.6,
+  "v": 37.8,
   "text": "It hardly noticed. Our little program could read both notes equally well. But at the end of its work, the AI leaned hard on one, and barely touched the other.",
   "say": "It hardly noticed. Our little program could read both notes equally well. But at the end of its work, the AI leaned hard on one, and barely touched the other.",
   "file": "cache/0a5ce5ab40c05a75.wav",

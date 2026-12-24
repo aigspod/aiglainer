@@ -45,7 +45,7 @@ SCENES = [
         (19.5, "So when you flip a switch, what you see is that part, plus how everything else reacts."),
     ]),
     # Fig. 1, panel P3; the counting example is ours
-    dict(scene='Stories', hold=0.6, beats=[
+    dict(scene='Stories', hold=2.4, beats=[
         (0.5, "And here's a sneakier problem. Ask an AI what comes after one, two, three. Now turn one part down a little. It's less sure of four."),
         (10.3, "One person says, that part does the counting. Another says, no, it just makes the AI more sure of everything. And both stories fit what you saw."),
         (21.4, "So find a test where the two stories disagree. Ask it something with no counting in it. If that part only counts, nothing should change. If it makes the AI more sure of everything, this should drop too."),

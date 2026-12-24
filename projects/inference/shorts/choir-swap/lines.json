@@ -2,7 +2,7 @@
  {
   "scene": "SwapJob",
   "i": 0,
-  "v": 0.3,
+  "v": 0.5,
   "text": "Finish this sentence. When John and Mary went to the store, John gave a drink to. Mary. In one AI, a small part had learned to copy the right name.",
   "say": "Finish this sentence. When John and Mary went to the store, John gave a drink to. Mary. In one AI, a small part had learned to copy the right name.",
   "file": "cache/b99021a54f6e1d5b.wav",
@@ -14,7 +14,7 @@
  {
   "scene": "SwapJob",
   "i": 1,
-  "v": 12.8,
+  "v": 11.6,
   "text": "Then, partway through its training, that part stopped.",
   "say": "Then, partway through its training, that part stopped.",
   "file": "cache/3aa20c583c3ae6ff.wav",
@@ -25,7 +25,7 @@
  {
   "scene": "SwapSong",
   "i": 0,
-  "v": 0.3,
+  "v": 0.5,
   "text": "And the AI could still do it. Other parts were copying too.",
   "say": "And the AI could still do it. Other parts were copying too.",
   "file": "cache/72d22d3a93890ef3.wav",
@@ -37,7 +37,7 @@
  {
   "scene": "SwapSong",
   "i": 1,
-  "v": 5.6,
+  "v": 5.4,
   "text": "As far as the team could measure, the steps stayed the same. Spot the name that comes up twice. Rule it out. Copy the other one.",
   "say": "As far as the team could measure, the steps stayed the same. Spot the name that comes up twice. Rule it out. Copy the other one.",
   "file": "cache/0995a895596c48bf.wav",
@@ -49,7 +49,7 @@
  {
   "scene": "SwapSong",
   "i": 2,
-  "v": 16.5,
+  "v": 14.8,
   "text": "So what explains it? The part, or the steps? Different singers. Same song.",
   "say": "So what explains it? The part, or the steps? Different singers. Same song.",
   "file": "cache/35c841c91f3e7703.wav",

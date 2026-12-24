@@ -3,9 +3,10 @@
   finch-cover  CoverOff, CoverUp (Rushing & Nanda 2024)"""
 from finchkit import *
 import narration
+from aiglainer.narrated import scene_ends
 
 B = {s['scene']: [b[0] for b in s['beats']] for s in narration.SCENES}
-END = {s['scene']: s['beats'][-1][0] + len(s['beats'][-1][1].split()) / 2.3 + 3.0 for s in narration.SCENES}
+END = scene_ends(narration)
 BW, BH = 720, 700
 ON = lambda te: 1.0
 
@@ -80,7 +81,7 @@ class CoverOff(Scene):
         px, py = net_xy(*OFF, 20, 10, 680, 480, 5, 5); circle(c, px, py, 40, stroke=HOT, sw=4, a=off)
         v = 1 - .3 * ramp(t, 1.2, .5) + .18 * ramp(t, 2.4, 1.4, e_io)
         text(c, 'how well it guesses the next word', 60, 545, 32, 500, 'ink'); bar(c, 60, 565, 600, 42, v, 'g', 1, 1.0)
-        big(c, 'So it did nothing?', 360, 660, 48, 'y', ramp(t, self.b[0] + 4.6, .5), 'center')
+        big(c, 'So it did nothing?', 360, 660, 48, 'y', ramp(t, self.b[0] + 5.5, .5), 'center')
         src(c, 'illustration, not measurements')
 
 

@@ -210,7 +210,7 @@ class Repair(Scene):
 
 class Stories(Scene):
     """One result fits two stories; a second question splits them (the idea of Fig. 1, panel P3)."""
-    dur = 37.4
+    dur = 37.0
     chapter = 2
     cues = [(0.2, 'whoosh'), (7.0, 'blip'), (10.6, 'pop'), (14.0, 'pop'), (21.6, 'whoosh_soft'), (35.0, 'chime')]
 
@@ -218,16 +218,16 @@ class Stories(Scene):
         header(c, t, '03', 'two stories', 'One result, *two stories*')
         m = ramp(t, 9.9, 1.1, e_io); n = ramp(t, 21.3, 1.0, e_io)
         a = ramp(t, .6, .8)
-        low = ramp(t, 6.8, .9, e_io); v = .94 - .20 * low
+        low = ramp(t, 7.0, .9, e_io); v = .94 - .20 * low
         # act one: the question, big, with a dial
         b = a * (1 - m)
         if b > 0:
             for i, s in enumerate('123'):
                 chip(c, s, 420 + i * 170, 480, b * ramp(t, 1.0 + .45 * i, .4, e_back), size=80, w=130)
             arrow(c, 860, 480, 960, 480, 'muted', b * ramp(t, 2.3, .5), 5, head=20)
-            chip(c, '4', 1060, 480, b * ramp(t, 2.6, .4, e_back), 'y', 80, 130, stroke='y')
-            text(c, 'how sure it is', 1240, 440, 32, 500, 'muted', b * ramp(t, 2.9, .5)); bar(c, 1240, 465, 480, 46, v * ramp(t, 2.9, .9), 'g', b * ramp(t, 2.9, .5), ghost=.94 if low > 0 else None)
-            kd = b * ramp(t, 4.4, .7); cx, cy = 960, 770
+            ans = ramp(t, 5.7, .3); chip(c, '4' if ans > .5 else '?', 1060, 480, b * ramp(t, 2.6, .4, e_back) * abs(2 * ans - 1), 'y', 80, 130, stroke='y')
+            text(c, 'how sure it is', 1240, 440, 32, 500, 'muted', b * ramp(t, 5.7, .4)); bar(c, 1240, 465, 480, 46, v * ramp(t, 5.7, .7), 'g', b * ramp(t, 5.7, .4), ghost=.94 if low > 0 else None)
+            kd = b * ramp(t, 6.1, .6); cx, cy = 960, 770
             circle(c, cx, cy, 88, stroke='faint', sw=10, a=kd); ang = math.radians(-50 - 38 * low)
             circle(c, cx, cy, 66, fill='panel2', stroke=mix('g', 'c', low), sw=4, a=kd); line(c, cx, cy, cx + 56 * math.cos(ang), cy + 56 * math.sin(ang), mix('g', 'c', low), kd, 9)
             text(c, 'one part, turned down a little', cx, 912, 34, 500, 'ink', kd, 'center')
@@ -430,13 +430,13 @@ class Payoff(Scene):
 class End(Scene):
     dur = 16.0
     fade_out = 1.6
-    cues = [(0.3, 'whoosh_soft'), (3.5, 'blip'), (10.7, 'pop')]
+    cues = [(0.3, 'whoosh_soft'), (4.5, 'blip'), (10.7, 'pop')]
 
     def draw(self, c, t):
         kicker(c, 'a question to think about', MX, 170, ramp(t, .2, .7), 'y', 22)
-        rich(c, 'You pull a fuse, and the {c:music stops.}', MX, 260, 60, 1600, t, 3.4, .06, .5)
-        rich(c, 'What would you {y:test next?}', MX, 345, 60, 1600, t, 6.0, .05, .5)
-        a = ramp(t, .5, .9); out = ramp(t, 3.4, .5, e_io)
+        rich(c, 'You pull a fuse, and the {c:music stops.}', MX, 260, 60, 1600, t, 4.2, .06, .5)
+        rich(c, 'What would you {y:test next?}', MX, 345, 60, 1600, t, 6.4, .05, .5)
+        a = ramp(t, .5, .9); out = ramp(t, 4.6, .4, e_io)
         rrect(c, 260, 460, 380, 380, 24, fill='panel2', stroke='faint', sw=3, a=a); text(c, 'fuses', 450, 812, 26, 500, 'muted', a, 'center', kind='mono')
         for i in range(4):
             x, y = 330 + 80 * i, 620; me = i == 2
@@ -450,7 +450,7 @@ class End(Scene):
         amp = on * abs(math.sin(7 * t))
         for cy, r in ((570, 48), (725, 88)):
             circle(c, 1210, cy, r, fill='#0c1518', stroke='muted', sw=4, a=a); circle(c, 1210, cy, r * (.52 + .1 * amp), fill=mix('faint', 'g', on), a=a)
-        ribbon(c, 1370, 1900, 830, 300, t, a=a * (1 - ramp(t, 3.6, .5)), speed=220)
+        ribbon(c, 1370, 1900, 830, 300, t, a=a * (1 - ramp(t, 4.8, .3)), speed=220)
         k = ramp(t, 10.6, .8)
         text(c, 'Hu, Jiang, Xie, Ratan Murty & Varma, November 2026', MX, 925, 28, 600, 'ink', k)
         text(c, 'arxiv.org/abs/2611.14483', MX, 968, 28, 500, 'g', k, kind='mono')

@@ -2,9 +2,10 @@
 Each scene keys on its lines' authored times, read from narration.py. Iterate with `make preview P=inference/videos/choir SCENE=X T="2 8 14"`."""
 from choirkit import *
 import narration
+from aiglainer.narrated import scene_ends
 
 B = {s['scene']: [b[0] for b in s['beats']] for s in narration.SCENES}
-END = {s['scene']: s['beats'][-1][0] + len(s['beats'][-1][1].split()) / 2.3 + 3.0 for s in narration.SCENES}
+END = scene_ends(narration)
 
 
 class ColdOpen(Scene):
@@ -82,7 +83,7 @@ class Title(Scene):
 class Picky(Scene):
     """Pictures go in; the parts light up; one lights only for aeroplanes; it gets a name badge."""
     b = B['Picky']; dur = END['Picky']; chapter = 0
-    cues = [(0.2, 'whoosh'), (b[1] + .3, 'pop'), (b[1] + 6.2, 'chime'), (b[2] + 3.4, 'pop')]
+    cues = [(0.2, 'whoosh'), (b[1] + .3, 'pop'), (b[1] + 6.2, 'chime'), (b[2] + 4.7, 'pop')]
     P = places(4, 8, 820, 1720, 480, 150, .72, .06)
     STAR = 19
     ORDER = (0, 1, 2)
@@ -108,19 +109,19 @@ class Picky(Scene):
             singer(c, x, y, s, t, act(i), 1.0 * (act(i) > .45), i, ramp(t, .4 + .02 * i, .6), sheet=False)
         x, y, s, _ = self.P[S]
         song(c, x, y - 200 * s, t, found * act(S), 1.1, 'y', 1, 3, 260)
-        kb = ramp(t, b[2] + 3.3, .5, e_back)
+        kb = ramp(t, b[2] + 4.6, .5, e_back)
         if kb > .02:
             with xform(c, x, y - 78 * s, kb):
                 card(c, -96, -25, 192, 50, 1, r=8); text(c, 'aeroplanes', 0, 10, 31, 700, '#2a1c2c', 1, 'center')
         big(c, 'only for aeroplanes', 1270, 1000, 44, 'y', window(t, b[1] + 6.4, b[2] + 2.8), 'center')
-        big(c, '“This is the aeroplane part.”', 1270, 1000, 48, 'c', ramp(t, b[2] + 4.2, .7), 'center')
+        big(c, '“This is the aeroplane part.”', 1270, 1000, 48, 'c', ramp(t, b[2] + 5.0, .6), 'center')
         tag(c, 'illustration; the parts are drawn as singers', a=a)
 
 
 class SendHome(Scene):
     """Two choirs: send a picky one home, send a messy one home; the song dips by about the same."""
     b = B['SendHome']; dur = END['SendHome']; chapter = 0
-    cues = [(0.2, 'whoosh'), (b[0] + 5.6, 'blip'), (b[1] + 2.8, 'blip'), (b[2] + 2.8, 'pop')]
+    cues = [(0.2, 'whoosh'), (b[0] + 5.6, 'blip'), (b[1] + 2.8, 'blip'), (b[2] + 3.7, 'pop')]
 
     def side(self, c, t, x0, title, t0, picky, a):
         P = places(2, 5, x0 + 90, x0 + 680, 610, 135, .9, .12)
@@ -155,7 +156,7 @@ class SendHome(Scene):
         self.side(c, t, 110, 'a picky part leaves', b[0] + 5.4, True, a)
         self.side(c, t, 1000, 'a messy part leaves', b[1] + 2.6, False, a * (.35 + .65 * ramp(t, b[1] - .2, .7)))
         line(c, 948, 330, 948, 890, 'faint', a, 3, dash=[12, 12])
-        big(c, 'no more important', 948, 945, 52, 'ink', ramp(t, b[2] + 2.8, .7), 'center')
+        big(c, 'no more important', 948, 945, 52, 'ink', ramp(t, b[2] + 3.6, .7), 'center')
         tag(c, 'illustration, after Morcos et al. (2018); the dips are not to scale', a=a)
 
 
@@ -201,7 +202,7 @@ class Monkeys(Scene):
 class Trees(Scene):
     """An AI draws a church with trees; twenty parts go quiet; most trees go; the wall is drawn in."""
     b = B['Trees']; dur = END['Trees']; chapter = 1
-    cues = [(0.2, 'whoosh'), (b[1] + 1.2, 'draw'), (b[1] + 8.4, 'impact_soft'), (b[2] + 3.6, 'draw')]
+    cues = [(0.2, 'whoosh'), (b[1] + 1.2, 'draw'), (b[1] + 8.4, 'impact_soft'), (b[2] + 5.0, 'draw')]
     T = ((95, 905, 1.12, 1), (215, 925, 1.0, 1), (330, 912, 1.05, 0), (560, 915, 1.15, 1), (690, 928, 1.05, 1), (478, 932, 1.0, 1), (622, 934, 1.0, 1), (815, 910, 1.2, 1), (930, 925, .95, 0))
 
     def draw(self, c, t):
@@ -216,7 +217,7 @@ class Trees(Scene):
             c.save(); c.clipRect(skia.Rect.MakeXYWH(X, Y, 940, 580), True)
             rrect(c, X, Y, 940, 580, 0, fill='#a9c5dc', fa=1); circle(c, X + 800, Y + 90, 42, fill='#f7dfa0')
             c.drawOval(skia.Rect.MakeLTRB(X - 200, Y + 470, X + 1140, Y + 800), paint('#c9b583', 1))
-            u = ramp(t, b[2] + 3.4, 2.4, e_io); church(c, X + 330, Y + 515, .86, 1, u, u)
+            u = ramp(t, b[2] + 4.8, 2.4, e_io); church(c, X + 330, Y + 515, .86, 1, u, u)
             for i, (x, y, s, go) in enumerate(self.T):
                 k = ramp(t, b[1] + 1.2 + .25 * i, .7)
                 tree(c, X + x - 40, y - 5, s * (.6 + .4 * k), k * (1 - gone * go), t, i)
@@ -230,8 +231,8 @@ class Trees(Scene):
             v = (.75 + .2 * math.sin(2 * t + i)) * (1 - off)
             singer(c, x, y, .5, t, .05 + v, .9 * (1 - off), i, kp * ramp(t, b[1] + 5.0 + .05 * i, .4), robe='#5a8a5e', sheet=False, asleep=0)
         big(c, 'switched off', 1465, 985, 46, 'c', window(t, b[1] + 8.4, b[2] + .3, .5, .4), 'center')
-        big(c, 'over half the greenery, gone', 1465, 985, 46, 'f', window(t, b[2] + .8, b[2] + 4.2), 'center')
-        big(c, 'and a wall, drawn in', 1465, 985, 46, 'y', ramp(t, b[2] + 4.6, .6), 'center')
+        big(c, 'over half the greenery, gone', 1465, 985, 46, 'f', window(t, b[2] + .8, b[2] + 4.7), 'center')
+        big(c, 'and a wall, drawn in', 1465, 985, 46, 'y', ramp(t, b[2] + 5.6, .6), 'center')
         k0 = window(t, .6, b[1] + .1)
         for i, x in enumerate((800, 960, 1120)):
             beam(c, x, 860, 90, k0, 250); singer(c, x, 860, 1.25, t, .9, .9, i + 2, k0); song(c, x, 600, t, k0, 1.2, 'y', i, 2, 220)
@@ -400,14 +401,14 @@ class Caution(Scene):
                 c.restore()
         k = ramp(t, 6.4, .8)
         singer(c, 1480, 660, 1.15, t, .9 * k, .8, 9, k); text(c, 'one small job: the same steps', 1480, 725, 33, 600, 'y', k, 'center')
-        k = ramp(t, 9.2, .8)
+        k = ramp(t, 9.7, .8)
         for i in range(5): singer(c, 1300 + 90 * i, 885, .55, t, .1, 0, i + 20, k, sheet=False)
         text(c, 'harder jobs: may be different', 1480, 940, 33, 600, 'muted', k, 'center')
         tag(c, ILLUS, a=a)
 
 
 class End(Scene):
-    b = B['End']; dur = END['End'] + 1.5
+    b = B['End']; dur = END['End']
     fade_out = 1.6
     cues = [(0.3, 'whoosh_soft'), (4.0, 'pop'), (b[1] + .1, 'pop')]
 
