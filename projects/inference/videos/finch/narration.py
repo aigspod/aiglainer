@@ -48,7 +48,7 @@ SCENES = [
     dict(scene='Stories', hold=0.6, beats=[
         (0.5, "And here's a sneakier problem. Ask an AI what comes after one, two, three. Now turn one part down a little. It's less sure of four."),
         (10.3, "One person says, that part does the counting. Another says, no, it just makes the AI more sure of everything. And both stories fit what you saw."),
-        (21.4, "So find a test where the two stories disagree. Give it a question with no counting in it. Now at least one of them has to be wrong."),
+        (21.4, "So find a test where the two stories disagree. Ask it something with no counting in it. If that part only counts, nothing should change. If it makes the AI more sure of everything, this should drop too."),
     ]),
     dict(scene='Recipe', hold=0.5, beats=[
         (0.5, "That's the paper's advice. Before you flip the switch, say what job you think the part has."),

@@ -86,8 +86,8 @@ class Parts(Scene):
             tt = .7 + i * .38
             u = clamp((t - tt) / 1.9)
             if 0 < u < 1:
-                yy = 340 + 500 * ((i * .381) % 1)
-                text(c, self.WORDS[i % 8], lerp(MX, x - 210, e_in(u)), lerp(yy, 590, u ** 3), 27, 500, 'y', math.sin(math.pi * u) ** .6, kind='sans')
+                yy = 340 + 100 * ((i * 5) % 6)                                  # six lanes, so phrases never overlap
+                text(c, self.WORDS[i % 8], lerp(MX, x - 210, e_in(u)), lerp(yy, 590, .5 * u ** 3), 27, 500, 'y', math.sin(math.pi * u) ** .6, kind='sans')
         text(c, 'examples', MX, 940, 32, 500, 'y', window(t, .9, 10.0))
         off = ramp(t, 15.6, .4)
         net(c, x, y, w, h, t, off=self.OFF, dim=off, grown=.12 + .88 * ramp(t, .4, 8.5, e_lin), **self.N)
@@ -178,7 +178,7 @@ class Repair(Scene):
     def draw(self, c, t):
         header(c, t, '02', 'who really broke?', 'When the others *cover*')
         off, boost = ramp(t, 4.7, .4), ramp(t, 7.2, 1.8, e_io)
-        m = ramp(t, 9.8, 1.2, e_io) * (1 - ramp(t, 19.2, 1.0, e_io))
+        m = ramp(t, 9.8, 1.2, e_io) * (1 - ramp(t, 19.6, 1.0, e_io)); mc = m if t < 15 else 1 - ramp(t, 19.1, .5)   # the chart leaves first
         x, y, w, h = 150, 320, lerp(1120, 760, m), 580
         a = ramp(t, .4, .9)
         last = ramp(t, 19.4, 1.0)
@@ -186,17 +186,17 @@ class Repair(Scene):
         px, py = net_xy(*self.OFF, x, y, w, h, 6, 5)
         circle(c, px, py, 44, stroke=HOT, sw=4, a=ramp(t, 4.2, .6))
         text(c, 'off', px - 56, py + 10, 28, 600, 'c', off * (1 - last), 'right', kind='mono')
-        ka = a * (1 - m)
+        ka = a * ((1 - m) if t < 15 else ramp(t, 20.4, .6))
         v = 1 - .62 * ramp(t, 4.9, .7) + .40 * boost
         bx = 1390
         text(c, 'how well it answers', bx, 520, 34, 500, 'ink', ka)
         bar(c, bx, 560, 400, 46, v, mix('c', 'g', clamp((v - .35) / .6)), ka, ghost=1.0)
         arrow(c, 1285, 583, 1365, 583, 'g', ka, 4, head=16)
         big(c, 'later parts step in', bx, 690, 44, 'y', ka * window(t, 7.6, 18))
-        if m > 0:
-            text(c, 'how much gets repaired', 1040, 330, 36, 600, 'ink', m); text(c, 'made-up example', 1770, 330, 27, 500, 'y', m, 'right')
+        if mc > 0:
+            text(c, 'how much gets repaired', 1040, 330, 36, 600, 'ink', mc); text(c, 'made-up example', 1770, 330, 27, 500, 'y', mc, 'right')
             for i, (s, r) in enumerate(self.TEXTS):
-                k = m * ramp(t, 11.2 + .5 * i, .8); yy = 385 + 104 * i
+                k = mc * ramp(t, 11.2 + .5 * i, .8); yy = 385 + 104 * i
                 text(c, s, 1040, yy + 34, 32, 500, 'muted', k)
                 bar(c, 1290, yy, 480, 44, r * ramp(t, 14.4 + .28 * i, 1.0), 'y', k)
         if last > 0:
@@ -210,9 +210,9 @@ class Repair(Scene):
 
 class Stories(Scene):
     """One result fits two stories; a second question splits them (the idea of Fig. 1, panel P3)."""
-    dur = 30.8
+    dur = 37.4
     chapter = 2
-    cues = [(0.2, 'whoosh'), (7.0, 'blip'), (10.6, 'pop'), (14.0, 'pop'), (21.6, 'whoosh_soft'), (27.4, 'chime')]
+    cues = [(0.2, 'whoosh'), (7.0, 'blip'), (10.6, 'pop'), (14.0, 'pop'), (21.6, 'whoosh_soft'), (34.2, 'chime')]
 
     def draw(self, c, t):
         header(c, t, '03', 'two stories', 'One result, *two stories*')
@@ -237,16 +237,17 @@ class Stories(Scene):
                 person(c, x - 230, 420, 1.0, colr, k)
                 rrect(c, x - 170, 330, 500, 92, 22, fill='panel2', stroke=colr, sw=3, a=k); text(c, s, x + 80, 388, 34, 500, 'ink', k, 'center')
             text(c, 'the story says…', MX, 545, 26, 500, 'muted', m * ramp(t, 16.6, .6))
-            rows = ((620, '1, 2, 3, …', 16.8, (.74, .74)), (800, 'The sky is …', 23.6, (.94, .74)))
-            for (y, q, t0, vals) in rows:
+            rows = ((620, '1, 2, 3, …', 16.8, (.74, .74), (17.4, 17.4)), (800, 'The sky is …', 23.8, (.94, .74), (27.6, 31.6)))
+            for (y, q, t0, vals, t1) in rows:
                 k = m * ramp(t, t0, .7)
                 chip(c, q, 235, y + 12, k, 'y', 34, 240)
-                for x, vv, colr in ((430, vals[0], 'g'), (1160, vals[1], 'x')):
-                    bar(c, x, y - 12, 500, 48, lerp(.94, vv, ramp(t, t0 + .6, .9, e_io)), colr, k, ghost=.94)
+                for x, vv, colr, tb in ((430, vals[0], 'g', t1[0]), (1160, vals[1], 'x', t1[1])):
+                    bar(c, x, y - 12, 500, 48, lerp(.94, vv, ramp(t, tb, .9, e_io)), colr, k, ghost=.94)
             for x in (980, 1710):
                 tick(c, x, 632, True, m * ramp(t, 18.6, .6), 1.2)
             big(c, 'both fit', 1090, 720, 44, 'f', m * window(t, 18.8, 21.4), 'center')
-            kd = ramp(t, 26.9, .7)
+            big(c, 'no change', 680, 895, 40, 'g', m * window(t, 27.8, 33.6), 'center'); big(c, 'this drops too', 1410, 895, 40, 'x', m * window(t, 32.0, 33.6), 'center')
+            kd = ramp(t, 34.0, .7)
             if kd > 0:
                 rrect(c, 404, 762, 1390, 100, 20, stroke='y', sw=4, a=kd)
                 big(c, 'they disagree: at least one is wrong', 1090, 935, 52, 'y', kd, 'center')
@@ -329,6 +330,7 @@ class Mice(Scene):
         run = 1 if t < 21.0 else 2 if t < 28.4 else 3
         kw = ramp(t, 4.8, .7)
         u = clamp((t - self.RUN[run][0]) / (self.RUN[run][1] - self.RUN[run][0]))
+        text(c, {1: 'test one: one side off', 2: 'test two: both sides off', 3: 'test one, once more'}[run], MX, 848, 32, 600, 'y', ramp(t, 12.6, .6))
         text(c, 'the wait', MX, 890, 28, 500, 'muted', kw); bar(c, MX, 908, 480, 26, u, 'ink', kw)
         # the two halves, from above
         cx, cy = 960, 600

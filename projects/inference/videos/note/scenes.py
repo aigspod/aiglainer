@@ -72,7 +72,7 @@ class Title(Scene):
 
     def draw(self, c, t):
         a = ramp(t, 0, .9); x0 = MX + 20
-        note(c, 1010, 130, 'the missing word', 'is a verb', t, 1.15, 3, a, dust=1)
+        note(c, 880, 130, 'the missing word', 'is a verb', t, 1.15, 3, a, dust=1)
         clerk(c, 1440, 860, 1.15, t, (-.7, .7), a)
         kicker(c, 'an explainer of arxiv:2611.14483', x0, 300, ramp(t, .2, .8), 'muted', 18)
         k = ramp(t, .1, 1.0, e_expo)
@@ -122,8 +122,8 @@ class Numbers(Scene):
             big(c, 'far better than luck', 1640, 790, 44, 'f', kl * ramp(t, b[2] + 2.6, .6), 'center')
         if f > 0:
             clerk(c, 1500, 860, 1.12, t, (.1, .8), f)
-            note(c, 1180, 268, 'the missing word', 'is a verb', t, .8, -3, ramp(t, b[2] + 4.6, .7) * f)
-            arrowink(c, 1000, 520, 1160, 400, t, GREEN, ramp(t, b[3] + 1.0, .5), 6, ramp(t, b[3] + 1.0, .6), -.15); big(c, 'reads it', 1010, 390, 44, 'f', ramp(t, b[3] + 1.2, .6), 'center')
+            note(c, 1110, 262, 'the missing word', 'is a verb', t, .8, -3, ramp(t, b[2] + 4.6, .7) * f)
+            arrowink(c, 1000, 520, 1098, 400, t, GREEN, ramp(t, b[3] + 1.0, .5), 6, ramp(t, b[3] + 1.0, .6), -.15); big(c, 'reads it', 985, 385, 44, 'f', ramp(t, b[3] + 1.2, .6), 'center')
             big(c, 'reads it?', 1700, 425, 52, 'c', ramp(t, b[3] + 3.4, .6), 'center'); ink(c, [(1665, 448), (1625, 520)], t, 5, 'c', ramp(t, b[3] + 3.4, .6), 9)
         tag(c, 'illustration; the digits and the tally are made up', a=a)
 
@@ -172,7 +172,7 @@ class Erase(Scene):
         k4 = ramp(t, b[4] + 5.2, .7); k5 = ramp(t, b[4] + 7.4, .7)
         for x, (s1, s2), cc, k in ((655, ('leaned on', 'hard'), 'g', k4), (1545, ('barely', 'touched'), 'y', k5)):
             big(c, s1, x, 425, 54, cc, k); big(c, s2, x, 487, 54, cc, k)
-        tag(c, 'the bars: words it guesses right, out of 100  ·  measured: Elazar et al. (2021), Table 2', a=a)
+        tag(c, 'measured, words right out of 100: Elazar et al. 2021, Table 2', a=a)
 
 
 class Tense(Scene):
