@@ -1,0 +1,60 @@
+[
+ {
+  "scene": "TensePast",
+  "i": 0,
+  "v": 0.3,
+  "text": "Some AIs were trained on sentences that were all in the past tense. Every single one. Their job was to compare two sentences, so knowing the tense couldn't help.",
+  "say": "Some AIs were trained on sentences that were all in the past tense. Every single one. Their job was to compare two sentences, so knowing the tense couldn't help.",
+  "file": "cache/085db0dbd35f9dec.wav",
+  "paced": true,
+  "dur": 11.433,
+  "heard": "Some AIs were trained on sentences that were all in the past tense, every single one. Their job was to compare two sentences, so knowing the tense couldn't help.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TenseLabel",
+  "i": 0,
+  "v": 0.3,
+  "text": "Then scientists gave them new sentences, past and present, and looked inside. They could still read the tense, about as well as from AIs that had seen every tense.",
+  "say": "Then scientists gave them new sentences, past and present, and looked inside. They could still read the tense, about as well as from AIs that had seen every tense.",
+  "file": "cache/159bf018d926736f.wav",
+  "paced": true,
+  "dur": 11.52,
+  "heard": "Then scientists gave them new sentences, past and present, and looked inside. They could still read the tense, about as well as from A.I.s that had seen every tense.",
+  "wer": 0.103
+ },
+ {
+  "scene": "TenseLabel",
+  "i": 1,
+  "v": 12.4,
+  "text": "Much of it came in with the words, which the AIs were given ready-made. Like the washing label in your coat. It's in there. You may never have read it.",
+  "say": "Much of it came in with the words, which the AIs were given ready-made. Like the washing label in your coat. It's in there. You may never have read it.",
+  "file": "cache/b7569045c2f081c3.wav",
+  "paced": true,
+  "dur": 11.156,
+  "heard": "Much of it came in with the words, which the AIs were given ready-made, like the washing label in your coat. It's in there. You may never have read it.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TenseLabel",
+  "i": 2,
+  "v": 24.9,
+  "text": "So if someone finds something inside an AI, ask, does the AI use it?",
+  "say": "So if someone finds something inside an AI, ask, does the AI use it?",
+  "file": "cache/8236cd2146f8b427.wav",
+  "dur": 5.675,
+  "heard": "So if someone finds something inside an AI, ask, does the AI use it?",
+  "wer": 0.0
+ },
+ {
+  "scene": "TenseLabel",
+  "i": 3,
+  "v": 31.0,
+  "text": "There's more in the five-minute video.",
+  "say": "There's more in the five-minute video.",
+  "file": "cache/1bbcd8afac54206a.wav",
+  "dur": 2.975,
+  "heard": "There's more in the 5-minute video.",
+  "wer": 0.0
+ }
+]

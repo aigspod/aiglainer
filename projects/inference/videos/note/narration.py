@@ -50,8 +50,8 @@ SCENES = [
     dict(scene='Tense', hold=0.6, beats=[
         (0.5, "So why would an AI keep a note it doesn't need?"),
         (4.6, "Another team trained AIs on sentences that were all in the past tense. Every single one. The job was to compare two sentences, so knowing the tense couldn't help."),
-        (17, "They looked inside anyway. And you could still read the tense out of them, about as well as from AIs that had seen every tense."),
-        (26.7, "Much of it came in with the words, which the AIs were given ready-made. Like the washing label in your coat. It's in there. You may never have read it."),
+        (17, "Then they gave them new sentences, past and present, and looked inside. You could still read the tense, about as well as from AIs that had seen every tense."),
+        (28.2, "Much of it came in with the words, which the AIs were given ready-made. Like the washing label in your coat. It's in there. You may never have read it."),
     ]),
     # Grootswagers et al. 2018
     dict(scene='Brain', hold=0.6, beats=[

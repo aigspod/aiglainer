@@ -36,7 +36,7 @@ class TreesOff(Scene):
         for i in range(20):
             k = ramp(t, b[0] + 3.2 + .05 * i, .4)
             singer(c, 45 + 70 * (i % 10), 556 + 104 * (i // 10), .42, t, .05 + (.8 + .15 * math.sin(2 * t + i)) * (1 - off), .9 * (1 - off), i, k, robe='#5a8a5e', sheet=False)
-        src(c, 'illustration, after Bau et al. (2020)')
+        src(c, 'illustration, after Bau et al. (2020); each singer is one part')
 
 
 class TreesGone(Scene):
@@ -60,7 +60,7 @@ class TreesGone(Scene):
                 if star or i in (1, 8): song(c, x, y - 200 * s, t, f, .8, 'y' if star else 'g', i, 2, 150)
             big(c, 'standing out isn’t the same', 360, 604, 44, 'y', f * (1 - q), 'center'); big(c, 'as mattering more', 360, 652, 44, 'y', f * (1 - q), 'center')
             big(c, 'one, a few, or everyone?', 360, 640, 52, 'ink', q, 'center')
-        src(c, 'illustration, after Morcos et al. (2018)' if f > .5 else 'illustration, after Bau et al. (2020)')
+        src(c, 'after Morcos et al. (2018); each singer is one part' if f > .5 else 'illustration, after Bau et al. (2020)')
 
 
 def sentence(c, t, t0, out=0.0, hot=0.0):
@@ -77,11 +77,11 @@ def sentence(c, t, t0, out=0.0, hot=0.0):
     return x
 
 
-def copiers(c, t, stop, oth, a=1.0, y=590):
+def copiers(c, t, stop, oth, a=1.0, y=590, up=1.0):
     for i, x in enumerate((95, 272, 449, 626)):
-        main = i == 1; lv = (1 - stop) if main else .06 + .84 * oth
+        main = i == 1; lv = (1 - stop) * up if main else .06 + .84 * oth
         singer(c, x, y, 1.1, t, .04 + .9 * lv, .9 * (lv > .5), (3, 12, 9, 4)[i], a, asleep=stop if main else 0, sheet=False)
-        h = a * ((1 - stop) if main else oth)
+        h = a * ((1 - stop) * up if main else oth)
         with xform(c, x, y - 88, 1, rot=-4 + 3 * i):
             card(c, -58, -30, 116, 58, h, r=8); text(c, 'Mary', 0, 11, 36, 700, '#2a1c2c', h, 'center')
 
@@ -89,17 +89,17 @@ def copiers(c, t, stop, oth, a=1.0, y=590):
 class SwapJob(Scene):
     vertical = True
     b = B.get('SwapJob', [0] * 9); dur = END.get('SwapJob', 9)
-    cues = [(b[0] + 4.6, 'chime'), (b[1] + 1.8, 'whoosh_soft')]
+    cues = [(b[0] + 6.0, 'chime'), (b[1] + 1.8, 'whoosh_soft')]
 
     def draw(self, c, t):
         b = self.b
-        x = sentence(c, t, b[0] - .4); km = ramp(t, b[0] + 4.4, .4)
-        rrect(c, x, 128, 136, 62, 12, fill='#212c52', stroke='y', sw=4, a=ramp(t, b[0] + 3.4, .4), fa=.9); text(c, 'Mary', x + 68, 174, 46, 700, 'y', km, 'center')
+        x = sentence(c, t, -9); km = ramp(t, b[0] + 6.0, .4)
+        rrect(c, x, 128, 136, 62, 12, fill='#212c52', stroke='y', sw=4, fa=.9); text(c, '?', x + 68, 175, 48, 700, 'y', 1 - km, 'center'); text(c, 'Mary', x + 68, 174, 46, 700, 'y', km, 'center')
         stop = ramp(t, b[1] + 1.8, .8, e_io)
-        with layer(c, 1): copiers(c, t, stop, 0)
-        text(c, 'its job: copy', 272, 296, 30, 600, 'y', ramp(t, b[0] + 5.4, .5) * (1 - stop), 'center'); text(c, 'stopped', 250, 290, 34, 600, 'c', stop, 'center')
+        with layer(c, 1): copiers(c, t, stop, 0, up=ramp(t, b[0] + 7.4, .6))
+        text(c, 'its job: copy', 272, 296, 30, 600, 'y', ramp(t, b[0] + 8.0, .5) * (1 - stop), 'center'); text(c, 'stopped', 250, 290, 34, 600, 'c', stop, 'center')
         u = ramp(t, b[1], 2.0, e_lin); k = ramp(t, b[1] - .2, .4)
-        line(c, 60, 640, 560, 640, 'faint', k, 6); line(c, 60, 640, 60 + 250 * u, 640, 'y', k, 6); circle(c, 60 + 250 * u, 640, 10, fill='y', a=k); text(c, 'training', 580, 649, 27, 500, 'muted', k)
+        line(c, 60, 640, 560, 640, 'faint', k, 6); line(c, 60, 640, 60 + 50 * u, 640, 'y', k, 6); circle(c, 60 + 50 * u, 640, 10, fill='y', a=k); text(c, 'training', 580, 649, 27, 500, 'muted', k)
         src(c, 'illustration, after Tigges et al. (2024)')
 
 

@@ -14,7 +14,7 @@
  {
   "scene": "ColdOpen",
   "i": 1,
-  "v": 8.0,
+  "v": 8.6,
   "text": "Ran, maybe. Or walked. You won't say purple. You can tell it has to be something a dog does.",
   "say": "Ran, maybe. Or walked. You won't say purple. You can tell it has to be something a dog does.",
   "file": "cache/6326d9dc0177ef84.wav",
@@ -26,7 +26,7 @@
  {
   "scene": "ColdOpen",
   "i": 2,
-  "v": 16.0,
+  "v": 17.3,
   "text": "One AI was trained on exactly this game. And if you look inside it, you can find a kind of note. It says, the missing word is a verb.",
   "say": "One AI was trained on exactly this game. And if you look inside it, you can find a kind of note. It says, the missing word is a verb.",
   "file": "cache/12527a22d767be79.wav",
@@ -38,7 +38,7 @@
  {
   "scene": "ColdOpen",
   "i": 3,
-  "v": 26.0,
+  "v": 27.8,
   "text": "So that's how it does it. Right?",
   "say": "So that's how it does it. Right?",
   "file": "cache/5ccb96de0da45c35.wav",
@@ -50,7 +50,7 @@
  {
   "scene": "ColdOpen",
   "i": 4,
-  "v": 30.0,
+  "v": 31.4,
   "text": "Only if it reads the note.",
   "say": "Only if it reads the note.",
   "file": "cache/5ad8b40f7dad7b1a.wav",
@@ -85,7 +85,7 @@
  {
   "scene": "Numbers",
   "i": 1,
-  "v": 9.0,
+  "v": 10.4,
   "text": "So researchers train a second, much smaller program. It sees only the numbers, and has to say: verb, noun, or something else.",
   "say": "So researchers train a second, much smaller program. It sees only the numbers, and has to say: verb, noun, or something else.",
   "file": "cache/580146f905013f7d.wav",
@@ -97,7 +97,7 @@
  {
   "scene": "Numbers",
   "i": 2,
-  "v": 18.0,
+  "v": 20.2,
   "text": "If it's right far more often than luck, the answer must be somewhere in those numbers. That's the note.",
   "say": "If it's right far more often than luck, the answer must be somewhere in those numbers. That's the note.",
   "file": "cache/ab9f31bafdfd6545.wav",
@@ -109,7 +109,7 @@
  {
   "scene": "Numbers",
   "i": 3,
-  "v": 26.0,
+  "v": 28.1,
   "text": "It's a real discovery. But our little program read it. Did the AI?",
   "say": "It's a real discovery. But our little program read it. Did the AI?",
   "file": "cache/78a992237b261aef.wav",
@@ -133,7 +133,7 @@
  {
   "scene": "TwoNotes",
   "i": 1,
-  "v": 6.0,
+  "v": 8.5,
   "text": "One says what kind of word is missing. The other says whether a new phrase starts here.",
   "say": "One says what kind of word is missing. The other says whether a new phrase starts here.",
   "file": "cache/6bb89a584f855ba7.wav",
@@ -145,7 +145,7 @@
  {
   "scene": "TwoNotes",
   "i": 2,
-  "v": 13.0,
+  "v": 15.2,
   "text": "Both were easy to find. The small program got each one right about 85 times in a hundred.",
   "say": "Both were easy to find. The small program got each one right about 85 times in a hundred.",
   "file": "cache/351e3c9f5577efa6.wav",
@@ -169,7 +169,7 @@
  {
   "scene": "Erase",
   "i": 1,
-  "v": 7.0,
+  "v": 7.3,
   "text": "Before, it guessed about 57 words in a hundred. Without the note about the kind of word, only 33.",
   "say": "Before, it guessed about 57 words in a hundred. Without the note about the kind of word, only 33.",
   "file": "cache/52743933e86db997.wav",
@@ -181,7 +181,7 @@
  {
   "scene": "Erase",
   "i": 2,
-  "v": 16.0,
+  "v": 16.1,
   "text": "Would rubbing out anything hurt that much? They checked. Erase the same number of things at random, and it still gets about 55.",
   "say": "Would rubbing out anything hurt that much? They checked. Erase the same number of things at random, and it still gets about 55.",
   "file": "cache/683280c259b1ede5.wav",
@@ -193,7 +193,7 @@
  {
   "scene": "Erase",
   "i": 3,
-  "v": 25.0,
+  "v": 27,
   "text": "Now the other note. Rub out where phrases start, and it goes from about 58, to 57.",
   "say": "Now the other note. Rub out where phrases start, and it goes from about 58, to 57.",
   "file": "cache/90a106a76a9868c1.wav",
@@ -205,7 +205,7 @@
  {
   "scene": "Erase",
   "i": 4,
-  "v": 33.0,
+  "v": 35.1,
   "text": "It hardly noticed. Our little program could read both notes equally well. But at the end of its work, the AI leaned hard on one, and barely touched the other.",
   "say": "It hardly noticed. Our little program could read both notes equally well. But at the end of its work, the AI leaned hard on one, and barely touched the other.",
   "file": "cache/0a5ce5ab40c05a75.wav",
@@ -228,7 +228,7 @@
  {
   "scene": "Tense",
   "i": 1,
-  "v": 5.0,
+  "v": 4.6,
   "text": "Another team trained AIs on sentences that were all in the past tense. Every single one. The job was to compare two sentences, so knowing the tense couldn't help.",
   "say": "Another team trained AIs on sentences that were all in the past tense. Every single one. The job was to compare two sentences, so knowing the tense couldn't help.",
   "file": "cache/c41304fbbd99a736.wav",
@@ -240,19 +240,19 @@
  {
   "scene": "Tense",
   "i": 2,
-  "v": 14.0,
-  "text": "They looked inside anyway. And you could still read the tense out of them, about as well as from AIs that had seen every tense.",
-  "say": "They looked inside anyway. And you could still read the tense out of them, about as well as from AIs that had seen every tense.",
-  "file": "cache/0992d1a7c44cc6e0.wav",
+  "v": 17,
+  "text": "Then they gave them new sentences, past and present, and looked inside. You could still read the tense, about as well as from AIs that had seen every tense.",
+  "say": "Then they gave them new sentences, past and present, and looked inside. You could still read the tense, about as well as from AIs that had seen every tense.",
+  "file": "cache/18672d9d326fdd87.wav",
   "paced": true,
-  "dur": 9.15,
-  "heard": "They looked inside anyway, and you could still read the tents out of them, about as well as from AIs that had seen every tents.",
-  "wer": 0.08
+  "dur": 10.716,
+  "heard": "Then they gave them new sentences, past and present, and looked inside. You could still read the tense, about as well as from AIs that had seen every tense.",
+  "wer": 0.0
  },
  {
   "scene": "Tense",
   "i": 3,
-  "v": 22.0,
+  "v": 26.7,
   "text": "Much of it came in with the words, which the AIs were given ready-made. Like the washing label in your coat. It's in there. You may never have read it.",
   "say": "Much of it came in with the words, which the AIs were given ready-made. Like the washing label in your coat. It's in there. You may never have read it.",
   "file": "cache/36e271ce9c223bef.wav",
@@ -276,7 +276,7 @@
  {
   "scene": "Brain",
   "i": 1,
-  "v": 11.0,
+  "v": 11.3,
   "text": "But in only some of them do the clearest pictures match the ones people are quickest to call alive. The other places hold the answer too. We just can't say that anything is using it.",
   "say": "But in only some of them do the clearest pictures match the ones people are quickest to call alive. The other places hold the answer too. We just can't say that anything is using it.",
   "file": "cache/bf1310bfe184e68f.wav",
@@ -300,7 +300,7 @@
  {
   "scene": "Rule",
   "i": 1,
-  "v": 10.0,
+  "v": 9.8,
   "text": "And if nothing happens, be careful. You've only learned about that one spot, and that one job.",
   "say": "And if nothing happens, be careful. You've only learned about that one spot, and that one job.",
   "file": "cache/16d2a2c6c9f7def5.wav",
@@ -312,7 +312,7 @@
  {
   "scene": "Rule",
   "i": 2,
-  "v": 17.0,
+  "v": 17.2,
   "text": "The same team also rubbed out the phrase note deeper inside, before the AI had finished working. There, it did matter. Just a little.",
   "say": "The same team also rubbed out the phrase note deeper inside, before the AI had finished working. There, it did matter. Just a little.",
   "file": "cache/0c4edfa88ac0040f.wav",
@@ -348,7 +348,7 @@
  {
   "scene": "End",
   "i": 1,
-  "v": 11.0,
+  "v": 11.2,
   "text": "The paper is linked in the description.",
   "say": "The paper is linked in the description.",
   "file": "cache/888e0dacd8f960d5.wav",

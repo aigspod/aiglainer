@@ -13,7 +13,7 @@ HUD = 'inference'
 CITE = 'hu et al. · arxiv 2611.14483'
 MUSIC = dict(style='mysterium', duck_db=9, duck_ramp=1.2)
 OUTPUT_NAME = 'inference_short_choir_trees.mp4'
-TITLE = "Twenty Parts Drew the Trees"
+TITLE = "Twenty Parts, Half the Trees"
 DESCRIPTION = """▶ The full story (4-minute video): LINK_CHOIR
 
 Switch off twenty small parts of an AI that draws churches, and more than half the greenery vanishes. The hidden wall gets drawn in.
@@ -21,7 +21,7 @@ Switch off twenty small parts of an AI that draws churches, and more than half t
 From "Mechanistic Interpretability Needs a Logic of Inference" (Zhimin Hu, Chen Jiang, Hanbo Xie, N. Apurva Ratan Murty, Sashank Varma; November 2026, a workshop paper that argues from earlier studies), arXiv:2611.14483. https://arxiv.org/abs/2611.14483
 An unofficial explainer, not produced by the authors.
 {voice}• After Bau et al., PNAS 2020, https://arxiv.org/abs/2009.05041, and Morcos et al., 2018, https://arxiv.org/abs/1803.06959.
-• The church, the trees and the singers are our drawings, not the AI's pictures.
+• The church, the trees and the singers are our drawings, not the AI's pictures. Each singer stands for one part. "Greenery" is the paper's count of tree pixels.
 
 #AI #art #machinelearning #science #shorts
 """

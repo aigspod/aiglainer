@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "TreesOff",
+  "i": 0,
+  "v": 0.3,
+  "text": "This AI draws churches, often with trees in front. Scientists found twenty small parts that go with the trees, and switched them off.",
+  "say": "This AI draws churches, often with trees in front. Scientists found twenty small parts that go with the trees, and switched them off.",
+  "file": "cache/dab4ea8433b9e3de.wav",
+  "paced": true,
+  "dur": 9.071,
+  "heard": "This AI draws churches, often with trees in front. Scientists found 20 small parts that go with the trees and switch them off.",
+  "wer": 0.043
+ },
+ {
+  "scene": "TreesGone",
+  "i": 0,
+  "v": 0.3,
+  "text": "More than half of the greenery vanished. The church stayed. And the AI drew in the wall that had been hidden behind the trees.",
+  "say": "More than half of the greenery vanished. The church stayed. And the AI drew in the wall that had been hidden behind the trees.",
+  "file": "cache/80757df1638b0f7d.wav",
+  "paced": true,
+  "dur": 8.177,
+  "heard": "More than half of the greenery vanished. The church stayed, and the AI drew in the wall that had been hidden behind the trees.",
+  "wer": 0.0
+ },
+ {
+  "scene": "TreesGone",
+  "i": 1,
+  "v": 10.4,
+  "text": "So sometimes, a skill really does sit in a few parts. But not always. In AIs that sort pictures, parts that react mostly to one kind of thing mattered no more overall than the rest.",
+  "say": "So sometimes, a skill really does sit in a few parts. But not always. In AIs that sort pictures, parts that react mostly to one kind of thing mattered no more overall than the rest.",
+  "file": "cache/cbf111af2d660711.wav",
+  "paced": true,
+  "dur": 13.115,
+  "heard": "so sometimes a skill really does sit in a few parts but not always in ais that sort pictures parts that react mostly to one kind of thing mattered no more overall than the rest",
+  "wer": 0.0
+ },
+ {
+  "scene": "TreesGone",
+  "i": 2,
+  "v": 24.9,
+  "text": "You can't tell until you check. See how, in the four-minute video.",
+  "say": "You can't tell until you check. See how, in the four-minute video.",
+  "file": "cache/56835c4cd58ad1b3.wav",
+  "paced": true,
+  "dur": 4.66,
+  "heard": "You can't tell until you check. See how in the four-minute video.",
+  "wer": 0.0
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "scene": "SwapJob",
+  "i": 0,
+  "v": 0.3,
+  "text": "Finish this sentence. When John and Mary went to the store, John gave a drink to. Mary. In one AI, a small part had learned to copy the right name.",
+  "say": "Finish this sentence. When John and Mary went to the store, John gave a drink to. Mary. In one AI, a small part had learned to copy the right name.",
+  "file": "cache/b99021a54f6e1d5b.wav",
+  "paced": true,
+  "dur": 10.615,
+  "heard": "Finish this sentence. When John and Mary went to the store, John gave a drink to Mary. In one AI, a small part had learned to copy the right name.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapJob",
+  "i": 1,
+  "v": 12.8,
+  "text": "Then, partway through its training, that part stopped.",
+  "say": "Then, partway through its training, that part stopped.",
+  "file": "cache/3aa20c583c3ae6ff.wav",
+  "dur": 3.95,
+  "heard": "Then, partway through its training, that part stopped.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapSong",
+  "i": 0,
+  "v": 0.3,
+  "text": "And the AI could still do it. Other parts were copying too.",
+  "say": "And the AI could still do it. Other parts were copying too.",
+  "file": "cache/72d22d3a93890ef3.wav",
+  "paced": true,
+  "dur": 4.374,
+  "heard": "And the AI could still do it. Other parts were copying too.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapSong",
+  "i": 1,
+  "v": 5.6,
+  "text": "As far as the team could measure, the steps stayed the same. Spot the name that comes up twice. Rule it out. Copy the other one.",
+  "say": "As far as the team could measure, the steps stayed the same. Spot the name that comes up twice. Rule it out. Copy the other one.",
+  "file": "cache/0995a895596c48bf.wav",
+  "paced": true,
+  "dur": 8.936,
+  "heard": "As far as the team could measure, the steps stayed the same. Spot the name that comes up twice. Rule it out. Copy the other one.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapSong",
+  "i": 2,
+  "v": 16.5,
+  "text": "So what explains it? The part, or the steps? Different singers. Same song.",
+  "say": "So what explains it? The part, or the steps? Different singers. Same song.",
+  "file": "cache/35c841c91f3e7703.wav",
+  "paced": true,
+  "dur": 6.894,
+  "heard": "So what explains it? The part or the steps? Different singers, same song.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SwapSong",
+  "i": 3,
+  "v": 22.2,
+  "text": "The whole story is in the four-minute video.",
+  "say": "The whole story is in the four-minute video.",
+  "file": "cache/bd71ea4861996c36.wav",
+  "dur": 3.35,
+  "heard": "The whole story is in the four-minute video.",
+  "wer": 0.0
+ }
+]

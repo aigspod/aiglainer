@@ -79,7 +79,7 @@ class CoverOff(Scene):
         net(c, 20, 10, 680, 480, t, cols=5, rows=5, off=OFF, dim=off, boost=ramp(t, 2.4, 1.6), r=20)
         px, py = net_xy(*OFF, 20, 10, 680, 480, 5, 5); circle(c, px, py, 40, stroke=HOT, sw=4, a=off)
         v = 1 - .3 * ramp(t, 1.2, .5) + .18 * ramp(t, 2.4, 1.4, e_io)
-        text(c, 'how well it answers', 60, 545, 32, 500, 'ink'); bar(c, 60, 565, 600, 42, v, 'g', 1, 1.0)
+        text(c, 'how well it guesses the next word', 60, 545, 32, 500, 'ink'); bar(c, 60, 565, 600, 42, v, 'g', 1, 1.0)
         big(c, 'So it did nothing?', 360, 660, 48, 'y', ramp(t, self.b[0] + 4.6, .5), 'center')
         src(c, 'illustration, not measurements')
 

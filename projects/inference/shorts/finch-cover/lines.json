@@ -1,0 +1,61 @@
+[
+ {
+  "scene": "CoverOff",
+  "i": 0,
+  "v": 0.3,
+  "text": "Switch off one part of an AI, and sometimes, not much seems to change. So was that part doing nothing?",
+  "say": "Switch off one part of an AI, and sometimes, not much seems to change. So was that part doing nothing?",
+  "file": "cache/553cd2d0a99cc1b1.wav",
+  "paced": true,
+  "dur": 7.54,
+  "heard": "Switch off one part of an AI, and sometimes, not much seems to change. So is that part doing nothing.",
+  "wer": 0.05
+ },
+ {
+  "scene": "CoverUp",
+  "i": 0,
+  "v": 0.3,
+  "text": "Not always. In a language model, later parts can make up for some of it.",
+  "say": "Not always. In a language model, later parts can make up for some of it.",
+  "file": "cache/3512ae7586446a5b.wav",
+  "paced": true,
+  "dur": 5.506,
+  "heard": "Not always. In a language model, later parts can make up for some of it.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CoverUp",
+  "i": 1,
+  "v": 6.8,
+  "text": "It isn't perfect, and it doesn't happen every time. In one study, the amount of repair changed a lot from one piece of text to the next.",
+  "say": "It isn't perfect, and it doesn't happen every time. In one study, the amount of repair changed a lot from one piece of text to the next.",
+  "file": "cache/cc15f2d3eccd94db.wav",
+  "paced": true,
+  "dur": 9.647,
+  "heard": "It isn't perfect, and it doesn't happen every time. In one study, the amount of repair changed a lot from one piece of text to the next.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CoverUp",
+  "i": 2,
+  "v": 18.1,
+  "text": "So a quiet result can fool you. When you flip a switch, you see that part, plus how everything else reacts.",
+  "say": "So a quiet result can fool you. When you flip a switch, you see that part, plus how everything else reacts.",
+  "file": "cache/500a2dcf81f7f295.wav",
+  "paced": true,
+  "dur": 7.204,
+  "heard": "So a quiet result can fool you. When you flip a switch, you see that part plus how everything else reacts.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CoverUp",
+  "i": 3,
+  "v": 27.0,
+  "text": "There's more in the four-minute video.",
+  "say": "There's more in the four-minute video.",
+  "file": "cache/f7345d9a578745f8.wav",
+  "dur": 2.775,
+  "heard": "There's more in the 4-minute video.",
+  "wer": 0.0
+ }
+]

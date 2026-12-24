@@ -1,0 +1,61 @@
+[
+ {
+  "scene": "SongGone",
+  "i": 0,
+  "v": 0.3,
+  "text": "Scientists switched off one small spot in a finch's brain, and his song fell apart. So that's the part that sings. Right?",
+  "say": "Scientists switched off one small spot in a finch's brain, and his song fell apart. So that's the part that sings. Right?",
+  "file": "cache/26ce56b593be93e1.wav",
+  "paced": true,
+  "dur": 8.778,
+  "heard": "Scientists switched off one small spot in a finch's brain, and his song fell apart. So that's the part that sings, right?",
+  "wer": 0.0
+ },
+ {
+  "scene": "SongBack",
+  "i": 0,
+  "v": 0.3,
+  "text": "But in birds where that same spot was destroyed for good, the song came back. Within days.",
+  "say": "But in birds where that same spot was destroyed for good, the song came back. Within days.",
+  "file": "cache/ed298b9b629e0d8f.wav",
+  "paced": true,
+  "dur": 6.716,
+  "heard": "But in birds where that same spot was destroyed for good, the song came back, within days.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SongBack",
+  "i": 1,
+  "v": 7.6,
+  "text": "That spot sends signals to a second one, with its own job in the song. Knock out the first, and the second is thrown off too. Then, it seems to settle down.",
+  "say": "That spot sends signals to a second one, with its own job in the song. Knock out the first, and the second is thrown off too. Then, it seems to settle down.",
+  "file": "cache/ab458705403d5267.wav",
+  "paced": true,
+  "dur": 10.813,
+  "heard": "that spot sends signals to a second one with its own job in the song knock out the first and the second is thrown off too then it seems to settle down",
+  "wer": 0.0
+ },
+ {
+  "scene": "SongBack",
+  "i": 2,
+  "v": 20.9,
+  "text": "People who study AI can fall into the same trap. Break a part, and you learn what breaks. Not what the part was for.",
+  "say": "People who study AI can fall into the same trap. Break a part, and you learn what breaks. Not what the part was for.",
+  "file": "cache/f3ae2f3232e4ea57.wav",
+  "paced": true,
+  "dur": 8.256,
+  "heard": "People who study AI can fall into the same trap. Break a part and you learn what breaks, not what the part was for.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SongBack",
+  "i": 3,
+  "v": 31.0,
+  "text": "The whole story is in the four-minute video.",
+  "say": "The whole story is in the four-minute video.",
+  "file": "cache/bd71ea4861996c36.wav",
+  "dur": 3.35,
+  "heard": "The whole story is in the four-minute video.",
+  "wer": 0.0
+ }
+]

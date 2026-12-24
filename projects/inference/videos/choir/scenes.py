@@ -333,7 +333,7 @@ class Swap(Scene):
         text(c, 'its job: copy', 1080, 515, 32, 600, 'y', kc * (1 - stop), 'center')
         text(c, 'stopped', 1050, 515, 34, 600, 'c', stop, 'center')
         # the training clock
-        kt = ramp(t, t0 + 1.0, .6); u = ramp(t, t0 + 1.0, b[3] + 5 - t0, e_lin)
+        kt = ramp(t, t0 + 1.0, .6); u = .1 * ramp(t, t0 + 1.0, b[2] + 13.4 - t0 - 1.0, e_lin) + .9 * ramp(t, b[3], 6.0, e_lin)   # it stopped a tenth of the way through
         line(c, 780, 925, 1700, 925, 'faint', kt, 6); line(c, 780, 925, 780 + 920 * u, 925, 'y', kt, 6); circle(c, 780 + 920 * u, 925, 11, fill='y', a=kt); text(c, 'training', 1722, 934, 27, 500, 'muted', kt)
         big(c, 'different singers, same song', 1240, 990, 50, 'y', ramp(t, b[4] + .1, .6), 'center')
         tag(c, 'illustration, after Tigges et al. (2024)', a=a)

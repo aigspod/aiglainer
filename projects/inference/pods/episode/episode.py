@@ -108,7 +108,7 @@ SEGMENTS = [
         ('H', "Almost nothing. It lost about one word in a hundred."),
         ('H', "We could read them equally well. The AI was leaning hard on one. The other, at the end of its work, was a thermometer on the wall."),
         ('H', "I should be fair here. When they erased the phrase note deeper inside, before the AI had finished working, it did matter, a little. So it isn't that the AI never cared. It's that finding the note didn't tell you where it was needed, or whether it was."),
-        ('H', "You might wonder why an AI would hold on to something useless. Another team trained AIs on sentences that were all in the past tense, so that knowing the tense could never help. And you could still read the tense out of them, about as well as from AIs that had seen every tense. Much of it had come in with the words, which the AIs were given ready-made. It came with the house, like the thermometer."),
+        ('H', "You might wonder why an AI would hold on to something useless. Another team trained AIs on sentences that were all in the past tense, so that knowing the tense could never help. Then they gave them new sentences, past and present, and looked inside. You could still read the tense, about as well as from AIs that had seen every tense. Much of it had come in with the words, which the AIs were given ready-made. It came with the house, like the thermometer."),
         ('H', "So that's lesson two. There's a difference between, it's in there, and, it's being used. If you want to know about the second one, you have to change it, and watch what happens further down the line."),
     ]),
 

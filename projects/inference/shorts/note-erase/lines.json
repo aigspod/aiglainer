@@ -1,0 +1,61 @@
+[
+ {
+  "scene": "EraseFind",
+  "i": 0,
+  "v": 0.3,
+  "text": "Inside an AI that guesses missing words, you can find notes. This word is a verb. Or, a new phrase starts here. Both are easy to find. But does it use them?",
+  "say": "Inside an AI that guesses missing words, you can find notes. This word is a verb. Or, a new phrase starts here. Both are easy to find. But does it use them?",
+  "file": "cache/b2d9c7aab1b77f09.wav",
+  "paced": true,
+  "dur": 12.749,
+  "heard": "Inside an AI that guesses missing words, you can find notes. This word is a verb, or a new phrase starts here. Both are easy to find, but does it use them?",
+  "wer": 0.0
+ },
+ {
+  "scene": "EraseBars",
+  "i": 0,
+  "v": 0.3,
+  "text": "So a team rubbed out the first one. The AI had been getting about 57 words right in a hundred. Now it got 33.",
+  "say": "So a team rubbed out the first one. The AI had been getting about 57 words right in a hundred. Now it got 33.",
+  "file": "cache/443b85fad78e02e2.wav",
+  "paced": true,
+  "dur": 9.387,
+  "heard": "So a team rubbed out the first one. The AI had been getting about 57 words right in 100. Now it got 33.",
+  "wer": 0.038
+ },
+ {
+  "scene": "EraseBars",
+  "i": 1,
+  "v": 10.4,
+  "text": "Then they rubbed out the other. From about 58, to 57.",
+  "say": "Then they rubbed out the other. From about 58, to 57.",
+  "file": "cache/40e1e755eeac8b61.wav",
+  "paced": true,
+  "dur": 5.232,
+  "heard": "Then they rubbed out the other, from about 58 to 57.",
+  "wer": 0.0
+ },
+ {
+  "scene": "EraseBars",
+  "i": 2,
+  "v": 15.3,
+  "text": "At the end of its work, it leaned hard on one note, and barely touched the other. Finding something in an AI doesn't tell you it's being used.",
+  "say": "At the end of its work, it leaned hard on one note, and barely touched the other. Finding something in an AI doesn't tell you it's being used.",
+  "file": "cache/2abe2f8c68fa147d.wav",
+  "paced": true,
+  "dur": 9.663,
+  "heard": "At the end of its work, it leaned hard on one note and barely touched the other. Finding something in an AI doesn't tell you it's being used.",
+  "wer": 0.0
+ },
+ {
+  "scene": "EraseBars",
+  "i": 3,
+  "v": 27.0,
+  "text": "The rest is in the five-minute video.",
+  "say": "The rest is in the five-minute video.",
+  "file": "cache/f9c4de362b9bfd3c.wav",
+  "dur": 3.1,
+  "heard": "The rest is in the 5-minute video.",
+  "wer": 0.0
+ }
+]
