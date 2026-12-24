@@ -106,4 +106,4 @@ class CoverUp(Scene):
         big(c, 'that part', px, 590, 44, 'c', q, 'center'); line(c, px, py + 44, px, 552, HOT, q, 3)
         q = ramp(t, b[2] + 5.0, .6); x0 = net_xy(2, 0, 20, 10, 680, 520, 5, 5)[0] - 46
         rrect(c, x0, 4, 712 - x0, 530, 24, stroke='y', sw=4, a=q); big(c, '+ everything else', 712, 640, 44, 'y', q, 'right')
-        src(c, 'illustration, not measurements; after Rushing & Nanda (2024)')
+        src(c, ('made-up amounts' if m > .5 else 'illustration') + ', after Rushing & Nanda (2024)')

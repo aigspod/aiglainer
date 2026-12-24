@@ -46,7 +46,7 @@ class EraseBars(Scene):
     def draw(self, c, t):
         b = self.b
         self.row(c, t, 20, 'kind of word', 'a verb', 'sticky', BLUE, (.5698, .3328), ramp(t, b[0] + .5, 2.2, e_lin), (b[0] + 2.6, b[0] + 6.6), 1, 1, 'leaned on hard', b[2] + 2.0)
-        self.row(c, t, 340, 'a new phrase?', 'starts here', GREEN2, RUST, (.5771, .5689), ramp(t, b[1] + .3, 1.6, e_lin), (b[1] + 1.4, b[1] + 2.8), ramp(t, b[1] - .4, .6), 1, 'barely touched', b[2] + 4.0)
+        self.row(c, t, 340, 'a new phrase?', 'starts here', GREEN2, RUST, (.5771, .5689), ramp(t, b[1] + .3, 1.6, e_lin), (b[1] + 1.4, b[1] + 2.8), .4 * ramp(t, .2, .6) + .6 * ramp(t, b[1] - .4, .6), 1, 'barely touched', b[2] + 4.0)
         text(c, 'words it guesses right, out of 100', 360, 640, 27, 500, 'ink', ramp(t, b[0] + 2.6, .6), 'center')
         src(c, 'measured: Elazar et al. (2021), Table 2')
 
@@ -95,5 +95,5 @@ class TenseLabel(Scene):
                     ring(c, 224, 208, 32, t, w=6, seed=149); ink(c, [(188, 172), (260, 244)], t, 6, seed=150); ink(c, [(260, 172), (188, 244)], t, 6, seed=151); scrawl(c, 'do not iron', 155, 306, 48, INK, 1, 'center')
         if q > 0:
             clerk(c, 330, 500, .9, t, (.7, -.7), q); note(c, 410, 10, 'tense', 'past', t, .68, 4, q, dust=1)
-            k = ramp(t, b[2] + 2.4, .5); rrect(c, 130, 550, 460, 74, 14, fill='#f8f0df', fa=.95 * k, a=k); big(c, 'does the AI use it?', 360, 605, 54, 'c', k, 'center')
+            k = ramp(t, b[2] + 2.4, .5); rrect(c, 100, 550, 460, 74, 14, fill='#f8f0df', fa=.95 * k, a=k); big(c, 'does the AI use it?', 330, 605, 54, 'c', k, 'center')
         src(c, 'our picture' if f > .5 else 'measured: Ravichander et al. (2021), Table 2')

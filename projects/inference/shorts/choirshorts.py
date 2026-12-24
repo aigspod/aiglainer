@@ -36,7 +36,7 @@ class TreesOff(Scene):
         for i in range(20):
             k = ramp(t, b[0] + 3.2 + .05 * i, .4)
             singer(c, 45 + 70 * (i % 10), 556 + 104 * (i // 10), .42, t, .05 + (.8 + .15 * math.sin(2 * t + i)) * (1 - off), .9 * (1 - off), i, k, robe='#5a8a5e', sheet=False)
-        src(c, 'illustration, after Bau et al. (2020); each singer is one part')
+        src(c, 'after Bau et al. (2020); each singer is one part')
 
 
 class TreesGone(Scene):
