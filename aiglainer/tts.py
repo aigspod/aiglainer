@@ -75,7 +75,7 @@ def provenance(wav, **what):
             pass
     model = backend.MLX_KOKORO if backend.name() == 'mlx' else backend.TORCH_KOKORO
     if hosts.engine(what.get('voice', '')) == 'voxcpm2':
-        model = backend.VOXCPM
+        model = backend.vox_model()
     json.dump(dict(what, backend=backend.name(), model=model, versions=vers), open(wav[:-4] + '.json', 'w'), indent=1)
 
 REF_TEXT = ("Hi, it's good to have you here. Today I want to tell you about a question that sounds simple, and turns out to be "
@@ -256,7 +256,7 @@ def synthesize(P, lines, voice, speed, lang, VOX_SAY=None):
         v, sp, lg = l.pop('voice', voice), l.pop('speed', speed), l.pop('lang', lang)
         if hosts.engine(v) == 'voxcpm2':     # whole line, its own key (see the docstring)
             l.pop('parts', None); l.pop('pace', None)
-            key = hashlib.sha1(f'{backend.VOXCPM}|{v}|{sp}|{lg}|{REF_TEXT}|{vox_text(l["say"], VOX_SAY)}'.encode()).hexdigest()[:16]
+            key = hashlib.sha1(f'{backend.vox_model()}|{v}|{sp}|{lg}|{REF_TEXT}|{vox_text(l["say"], VOX_SAY)}'.encode()).hexdigest()[:16]
         elif 'parts' in l:      # PACE: one clip built from sentence clips with rests between (see the docstring)
             key = hashlib.sha1(f'{engine()}{v}|{sp}|{"||".join(l["parts"])}|{l["pace"]}'.encode()).hexdigest()[:16]
         else:

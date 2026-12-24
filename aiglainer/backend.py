@@ -1,5 +1,5 @@
 """Narration backends: Kokoro-82M (speech) and Whisper (checks), on Apple MLX or on PyTorch/CUDA;
-VoxCPM2 for hosts that clone a Kokoro voice (MLX only; see tts.py).
+VoxCPM2 for hosts that clone a Kokoro voice (MLX, or an NVIDIA GPU with `pip install voxcpm`; see tts.py).
 
 On an Apple Silicon Mac with mlx-audio / mlx-whisper installed, this is exactly the original path
 (mlx-community/Kokoro-82M-bf16, mlx-community/whisper-large-v3-turbo). Elsewhere (Linux, e.g. an NVIDIA GPU
@@ -54,28 +54,43 @@ def synth(text, voice, speed=1.0, lang='a'):
 
 # ---------------------------------------------------------------- VoxCPM2 (opt-in hosts like 'bella-vox')
 VOXCPM = 'mlx-community/VoxCPM2-bf16'
+TORCH_VOXCPM = 'openbmb/VoxCPM2'
 VOX_STEPS, VOX_CFG = 10, 2.0
+
+def vox_model():
+    """The VoxCPM2 weights in use; part of each clip's cache key, so a Mac's clips and a GPU node's never mix."""
+    return VOXCPM if name() == 'mlx' else TORCH_VOXCPM
 
 @functools.lru_cache(maxsize=1)
 def _vox():
-    from mlx_audio.tts.utils import load_model
-    return load_model(VOXCPM)
+    if name() == 'mlx':
+        from mlx_audio.tts.utils import load_model
+        return load_model(VOXCPM)
+    if _device() != 'cuda':
+        raise SystemExit('VoxCPM2 hosts need Apple Silicon (MLX) or an NVIDIA GPU')
+    from voxcpm import VoxCPM
+    return VoxCPM.from_pretrained(TORCH_VOXCPM, load_denoiser=False, optimize=False, device='cuda')
 
 def synth_vox(text, ref_wav, ref_text, seed):
     """Speak text with VoxCPM2, cloning the voice (and delivery) of a reference clip whose words are ref_text. Same text, reference
     and seed give the same audio. Returns (float32 mono at 24 kHz, like Kokoro, so everything downstream is unchanged)."""
-    if name() != 'mlx':
-        raise SystemExit('VoxCPM2 hosts need the MLX backend (Apple Silicon)')
-    import mlx.core as mx
     from scipy.signal import resample_poly
     from math import gcd
     m = _vox()
-    mx.random.seed(seed)
-    n = len(text.split())
-    res = list(m.generate(text=text, inference_timesteps=VOX_STEPS, cfg_value=VOX_CFG, max_tokens=int(n * 5) + 50,
-                          ref_audio=ref_wav, prompt_audio=ref_wav, prompt_text=ref_text + ' '))
-    a = np.concatenate([np.array(r.audio, dtype=np.float32).reshape(-1) for r in res])
-    sr = res[0].sample_rate
+    cap = int(len(text.split()) * 5) + 50
+    if name() == 'mlx':
+        import mlx.core as mx
+        mx.random.seed(seed)
+        res = list(m.generate(text=text, inference_timesteps=VOX_STEPS, cfg_value=VOX_CFG, max_tokens=cap,
+                              ref_audio=ref_wav, prompt_audio=ref_wav, prompt_text=ref_text + ' '))
+        a = np.concatenate([np.array(r.audio, dtype=np.float32).reshape(-1) for r in res])
+        sr = res[0].sample_rate
+    else:
+        import torch
+        torch.manual_seed(seed); torch.cuda.manual_seed_all(seed)
+        a = m.generate(text=text, inference_timesteps=VOX_STEPS, cfg_value=VOX_CFG, max_len=cap, retry_badcase=False,
+                       reference_wav_path=ref_wav, prompt_wav_path=ref_wav, prompt_text=ref_text + ' ')
+        a, sr = np.asarray(a, np.float32).reshape(-1), m.tts_model.sample_rate
     if sr != SAMPLE_RATE:
         g = gcd(SAMPLE_RATE, sr)
         a = resample_poly(a, SAMPLE_RATE // g, sr // g).astype(np.float32)
