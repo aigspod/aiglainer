@@ -15,8 +15,8 @@ Written from the topic notes, not from the videos. The house is our picture. "I"
 import numpy as np
 from aiglainer.audio import SR, stereo
 
-HOSTS = {'H': 'bella-vox'}
-SPEED = 0.88
+HOSTS = {'H': 'bella-nicole-heart'}
+SPEED = 0.96
 PACE = dict(same=0.5, turn=0.3, segment=1.3, question=0.35, rest=0.9)   # no 'sentence' key: lines are voiced whole
 SAY = {}
 
