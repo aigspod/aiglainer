@@ -150,26 +150,27 @@ class TwoNotes(Scene):
 class Erase(Scene):
     """Each note rubbed out, and how many words the AI still gets right."""
     b = B['Erase']; dur = END['Erase']; chapter = 1
-    cues = [(0.2, 'whoosh'), (b[0] + 1.6, 'draw'), (b[1] + 3.4, 'impact_soft'), (b[2] + 3.0, 'pop'), (b[3] + .8, 'draw'), (b[3] + 5.2, 'pop'), (b[4] + 4.6, 'chime')]
+    cues = [(0.2, 'whoosh'), (b[0] + 5.2, 'draw'), (b[1] + 6.7, 'impact_soft'), (b[2] + 8.8, 'pop'), (b[3] + 2.2, 'draw'), (b[3] + 6.2, 'pop'), (b[4] + 7.6, 'chime')]
 
     def side(self, c, t, x, title, body, d, colr, sticky, u, ts, a, seed):
         note(c, x + 20, 318, title, body, t, 1.02, -2, a, erased=u, colour=sticky, seed=seed, w=440, h=220)
         erasing(c, x + 20, 318, 1.02, t, u, a, 440, 220)
-        for i, (lab, v, cc, t0) in enumerate((('before', d['before'], 'ink', ts[0]), ('note rubbed out', d['erased'], colr, ts[1]), ('as much rubbed out at random', d['random'], '#8a7f6a', ts[2]))):
+        for i, (lab, v, cc, (t0, tv)) in enumerate((('before', d['before'], 'ink', ts[0]), ('note rubbed out', d['erased'], colr, ts[1]), ('as much rubbed out at random', d['random'], '#8a7f6a', ts[2]))):
             k = a * ramp(t, t0, .6)
-            inkbar(c, x, 630 + 122 * i, 560, 54, v * ramp(t, t0 + .2, 1.1), cc, k, t, lab, f'{100 * v:.0f}', None, None, 70 + 3 * i + seed, 32)
+            inkbar(c, x, 630 + 122 * i, 560, 54, v * ramp(t, tv, .9), cc, k, t, lab, f'{100 * v:.0f}' if t > tv + .2 else None, None, None, 70 + 3 * i + seed, 32)
 
     def draw(self, c, t):
         b = self.b
         head(c, t, '02', 'rub it out', 'Rub it out, and *play again*')
         a = ramp(t, .3, .8)
-        u1, u2 = ramp(t, b[0] + 1.4, 3.4, e_lin), ramp(t, b[3] + .4, 2.6, e_lin)
+        u1, u2 = ramp(t, b[0] + 5.0, 3.0, e_lin), ramp(t, b[3] + 2.0, 2.0, e_lin)
         dim = 1 - .55 * window(t, b[3], b[4] - .2)
-        self.side(c, t, 150, 'kind of word', 'a verb', KIND, BLUE, 'sticky', u1, (b[1] + .2, b[1] + 3.0, b[2] + 2.0), a * dim, 3)
-        self.side(c, t, 1040, 'a new phrase?', 'starts here', PHRASE, RUST, '#cfe3d3', u2, (b[3] + 1.4, b[3] + 3.6, b[4] + 1.2), ramp(t, b[3] - .4, .8), 4)
+        # last pairs: when each label appears, and when its number is said
+        self.side(c, t, 150, 'kind of word', 'a verb', KIND, BLUE, 'sticky', u1, ((b[1] + .2, b[1] + 1.5), (b[1] + 4.3, b[1] + 6.4), (b[2] + 4.8, b[2] + 8.5)), a * dim, 3)
+        self.side(c, t, 1040, 'a new phrase?', 'starts here', PHRASE, RUST, '#cfe3d3', u2, ((b[3] + 1.6, b[3] + 4.9), (b[3] + 3.6, b[3] + 6.0), (b[4] + 1.0, b[4] + 1.4)), ramp(t, b[3] - .4, .8), 4)
         k0 = window(t, .8, b[3] - .6)
-        clerk(c, 1450, 850, 1.2, t, (-.5, .8), k0, mood=-1.0 * ramp(t, b[1] + 3.4, .6) + .8 * window(t, b[2] + 3.4, None))
-        k4 = ramp(t, b[4] + 5.2, .7); k5 = ramp(t, b[4] + 7.4, .7)
+        clerk(c, 1450, 850, 1.2, t, (-.5, .8), k0, mood=-1.0 * ramp(t, b[1] + 6.6, .6) + .8 * window(t, b[2] + 8.7, None))
+        k4 = ramp(t, b[4] + 7.4, .7); k5 = ramp(t, b[4] + 9.4, .7)
         for x, (s1, s2), cc, k in ((655, ('leaned on', 'hard'), 'g', k4), (1545, ('barely', 'touched'), 'y', k5)):
             big(c, s1, x, 425, 54, cc, k); big(c, s2, x, 487, 54, cc, k)
         tag(c, 'measured, words right out of 100: Elazar et al. 2021, Table 2', a=a)
@@ -178,28 +179,30 @@ class Erase(Scene):
 class Tense(Scene):
     """Every sentence in the past; the tense can still be read; the washing label."""
     b = B['Tense']; dur = END['Tense']; chapter = 2
-    cues = [(0.2, 'whoosh'), (b[1] + .3, 'draw'), (b[2] + .8, 'pop'), (b[3], 'whoosh_soft')]
+    cues = [(0.2, 'whoosh'), (b[1] + .3, 'draw'), (b[2] + 1.2, 'pop'), (b[3] + 6.4, 'whoosh_soft')]
     S = ('She walked home.', 'It rained all day.', 'They ate the soup.', 'He sold his bike.', 'We missed the bus.')
+    NEW = (('She walks home.', 'PRESENT'), ('It rained all night.', 'PAST'), ('They eat the soup.', 'PRESENT'), ('He sold his car.', 'PAST'), ('We miss the bus.', 'PRESENT'))
 
     def draw(self, c, t):
         b = self.b
         head(c, t, '03', 'why keep it?', 'A note with *no use*')
-        a = ramp(t, .4, .8); f = ramp(t, b[3] + 2.4, .9, e_io)
+        a = ramp(t, .4, .8); f = ramp(t, b[3] + 6.3, .9, e_io)
         g = a * (1 - f)
         k0 = window(t, .4, b[1] - .2)
         clerk(c, 960, 880, 1.2, t, (.6, -.8), k0, mood=-.4); note(c, 1180, 330, 'tense', 'past', t, .8, 4, k0)
         for i, s in enumerate(self.S):
+            old = 1 - ramp(t, b[2] + 1.0 + .22 * i, .25); new = ramp(t, b[2] + 1.25 + .22 * i, .3); s2, st = self.NEW[i]   # then the new sentences, past and present
             k = ramp(t, b[1] + .3 + .75 * i, .6) * (1 - f)
             y = 330 + 112 * i; x = 150 + (18 if i % 2 else 0) + 60 * (1 - k)
-            rrect(c, x + 6, y + 8, 640, 88, 4, fill='#6b5a3a', fa=.2 * k, a=k); box(c, x, y, 640, 88, t, w=4.5, fill=PAPER, a=k, seed=110 + i); text(c, s, x + 26, y + 58, 40, 500, 'ink', k)
+            rrect(c, x + 6, y + 8, 640, 88, 4, fill='#6b5a3a', fa=.2 * k, a=k); box(c, x, y, 640, 88, t, w=4.5, fill=PAPER, a=k, seed=110 + i); text(c, s if old > 0 else s2, x + 26, y + 58, 40, 500, 'ink', k * max(old, new))
             ks = ramp(t, b[1] + 1.0 + .75 * i, .3)
-            c.save(); c.rotate(-7, x + 545, y + 46); box(c, x + 482, y + 20, 130, 50, t, w=4, a=k * ks, colour='c', seed=120 + i); text(c, 'PAST', x + 547, y + 57, 32, 700, 'c', k * ks, 'center', kind='mono'); c.restore()
-        kr = ramp(t, b[2] + .2, .8) * (1 - f)
+            c.save(); c.rotate(-7, x + 545, y + 46); st = 'PAST' if old > 0 else st; cc = 'c' if st == 'PAST' else 'g'; ww = 130 if st == 'PAST' else 184; ks *= max(old, new); box(c, x + 612 - ww, y + 20, ww, 50, t, w=4, a=k * ks, colour=cc, seed=120 + i); text(c, st, x + 612 - ww / 2, y + 57, 32, 700, cc, k * ks, 'center', kind='mono'); c.restore()
+        kr = ramp(t, b[2] + 3.0, .8) * (1 - f)
         reader(c, 950, 560, 1.15, t, kr)
-        text(c, 'can it still read the tense?', 1120, 380, 34, 600, 'ink', kr)
+        text(c, 'can the tense still be read?', 1120, 380, 34, 600, 'ink', kr)
         for i, (lab, v, cc) in enumerate((('AIs that saw only the past tense', TENSE['past'], RUST), ('AIs that saw every tense', TENSE['all'], BLUE))):
-            k = ramp(t, b[2] + 1.6 + 1.5 * i, .7) * (1 - f)
-            inkbar(c, 1120, 500 + 190 * i, 540, 60, v * ramp(t, b[2] + 1.8 + 1.5 * i, 1.2), cc, k, t, lab, f'{100 * v:.0f}%', TENSE['luck'], 'luck' if i else None, 130 + i, 32)
+            k = ramp(t, b[2] + 5.4 + 2.2 * i, .7) * (1 - f)
+            inkbar(c, 1120, 500 + 190 * i, 540, 60, v * ramp(t, b[2] + 5.6 + 2.2 * i, 1.2), cc, k, t, lab, f'{100 * v:.0f}%', TENSE['luck'], 'luck' if i else None, 130 + i, 32)
         if f > 0:                                                     # the coat
             sw = 6 * math.sin(1.4 * t)
             c.save(); c.rotate(sw * .25, 760, 250)
@@ -209,7 +212,7 @@ class Tense(Scene):
             ink(c, [(742, 640), (740, 930), (786, 930), (784, 640), (764, 470)], t, 0, fill='#c9a08a', a=f, seed=145)
             box(c, 740, 700, 46, 78, t, w=3.5, fill=PAPER, a=f, seed=146)
             c.restore()
-            z = ramp(t, b[3] + 4.0, .8, e_back)
+            z = ramp(t, b[3] + 7.4, .8, e_back)
             if z > .02:
                 line(c, 790, 736, 1240, 420, INK, .5 * clamp(z), 3); line(c, 790, 776, 1240, 800, INK, .5 * clamp(z), 3)
                 with xform(c, 1240, 380, max(.02, z)):
@@ -224,7 +227,7 @@ class Tense(Scene):
 class Brain(Scene):
     """Pictures in, a scan out: many places can tell; only some line up with the quick answers."""
     b = B['Brain']; dur = END['Brain']; chapter = 2
-    cues = [(0.2, 'whoosh'), (b[0] + 6.0, 'draw'), (b[1] + 1.2, 'pop')]
+    cues = [(0.2, 'whoosh'), (b[0] + 6.0, 'draw'), (b[1] + 6.4, 'pop')]
     SPOTS = [(-150, -30, 1), (-90, -110, 0), (-20, -40, 1), (-110, 50, 0), (40, -130, 0), (70, -20, 1), (130, -90, 0), (160, 10, 0), (20, 40, 0)]
 
     def pic(self, c, k, x, y, t, a):
@@ -248,7 +251,7 @@ class Brain(Scene):
         text(c, ('alive', 'not alive', 'alive', 'not alive')[k], MX + 170, 740, 40, 600, 'f' if k % 2 == 0 else 'muted', a, 'center')
         arrowink(c, 480, 545, 610, 545, t, INK, a, 6, ramp(t, 1.4, .6))
         brain(c, 960, 590, 1.5, t, a)
-        m = ramp(t, b[1] + .3, .8)
+        m = ramp(t, b[1] + 6.2, .8)
         for i, (x, y, yes) in enumerate(self.SPOTS):
             q = ramp(t, b[0] + 5.2 + .25 * i, .5, e_back); px, py = 960 + 1.5 * x, 590 + 1.5 * y
             if q > .02:
@@ -258,9 +261,9 @@ class Brain(Scene):
                     ring(c, px, py, 46, t, w=7, colour='f', a=m, seed=190 + i)
         k1 = ramp(t, b[0] + 6.0, .7)
         circle(c, 1420, 420, 22, fill='#f7d774', stroke=INK, sw=4, a=k1); text(c, 'the scan can tell', 1465, 432, 36, 600, 'ink', k1); text(c, 'alive from not alive', 1465, 476, 36, 600, 'ink', k1)
-        ring(c, 1420, 610, 34, t, w=7, colour='f', a=m, seed=200); text(c, '…and it lines up with', 1465, 600, 31, 600, 'f', m); text(c, 'how fast people answer', 1465, 640, 31, 600, 'f', m)
-        k3 = ramp(t, b[1] + 8.0, .7)
-        circle(c, 1420, 770, 22, fill='#f7d774', stroke=INK, sw=4, a=.6 * k3); big(c, 'it’s there. Used? Unknown.', 1465, 784, 40, 'c', k3)
+        ring(c, 1420, 610, 34, t, w=7, colour='f', a=m, seed=200); text(c, '…and it lines up with', 1465, 600, 31, 600, 'f', m); text(c, 'how fast others answer', 1465, 640, 31, 600, 'f', m)
+        k3 = ramp(t, b[1] + 12.2, .7)
+        circle(c, 1420, 770, 22, fill='#f7d774', stroke=INK, sw=4, a=.6 * k3); big(c, 'it’s there. Used? Unknown.', 1465, 782, 35, 'c', k3)
         tag(c, 'illustration, after Grootswagers et al. (2018); not where the places really are', a=a)
 
 

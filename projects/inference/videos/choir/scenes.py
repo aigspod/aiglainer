@@ -19,7 +19,7 @@ class ColdOpen(Scene):
     def draw(self, c, t):
         b, P, S = self.b, self.P, self.STAR
         stars(c, t, ramp(t, 0, 1.5)); floor(c, 800)
-        found = ramp(t, b[1] + 4.0, .5); away = ramp(t, b[2] + 3.0, 3.2, e_io); back = ramp(t, b[3] + .2, 1.0); who = ramp(t, b[4], .8)
+        found = ramp(t, b[1] + 4.0, .5); away = ramp(t, b[2] + 3.0, 3.2, e_io); back = ramp(t, b[3] + .2, 1.0); who = ramp(t, b[4] + .1, .8)
         # which singer the microphone is at
         tt = [b[0] + 5.0, b[0] + 7.4, b[1] + 1.4, b[1] + 3.4]
         i = sum(t > q for q in tt) - 1
@@ -46,11 +46,11 @@ class ColdOpen(Scene):
                 song(c, P[k][0], P[k][1] - 190 * P[k][2], t, .38 * (1 - .4 * who), .8, 'g', k, 2, 130)
         song(c, x, y - 200 * s, t, found * (1 - ramp(t, b[2] + 2.8, .6)), 1.35, 'y', 3, 4, 560, 90)
         for k in (3, 6, 10, 13, 21, 24):                             # the high notes, now from everywhere
-            song(c, P[k][0], P[k][1] - 200 * P[k][2], t, back * (1 - who), 1.1, 'y', k, 2, 380, 70)
+            song(c, P[k][0], P[k][1] - 200 * P[k][2], t, back * (1 - who), 1.1, 'y', k, 2, 190, 60)   # kept below the words
             song(c, P[k][0], P[k][1] - 200 * P[k][2], t, who, 1.0, 'y', k, 2, 150, 50)
         mic(c, mx + 62, y - 172 * s, 1.0, ramp(t, b[0] + 4.4, .7) * (1 - ramp(t, b[2] + 1.6, .6)))
         big(c, 'only the high notes', x + 190, 250, 56, 'y', window(t, b[1] + 4.6, b[2] + 2.4))
-        big(c, 'still there', 960, 200, 64, 'y', window(t, b[3] + .5, b[4] - .1), 'center')
+        big(c, 'still there', 960, 200, 64, 'y', window(t, b[3] + .5, b[4] - .45, .5, .4), 'center')
         big(c, 'So who was singing them?', 960, 200, 72, 'ink', who, 'center')
         tag(c, ILLUS, a=ramp(t, .3, .8))
 
@@ -176,7 +176,7 @@ class Monkeys(Scene):
             with xform(c, 250 + 210 * i, 290, 1): picture(c, k, 0, 0, t, ramp(t, 2.6 + .8 * i, .7), 170, 140)
         ka = ramp(t, b[0] + 1.6, .8)
         rng = np.random.default_rng(21); pick = rng.integers(0, 4, 24); strong = rng.uniform(0, 1, 24) > .45
-        blur = ramp(t, b[1] + 3.0, 2.6, e_io)
+        blur = ramp(t, b[1] + 2.8, 2.8, e_io)
         line(c, 640, 560, 830, 560, 'muted', ka, 3, dash=[8, 9])
         text(c, 'single cells', 1290, 330, 34, 600, 'ink', ka, 'center')
         for i in range(24):
@@ -190,7 +190,7 @@ class Monkeys(Scene):
             wob = [(x + (32 + 3 * math.sin(3 * an + i) + 5 * blur * math.sin(5 * an + 3 * t + i)) * math.cos(an), y + (32 + 3 * math.sin(3 * an + i) + 5 * blur * math.sin(5 * an + 3 * t + i)) * math.sin(an)) for an in np.linspace(0, 2 * math.pi, 26, endpoint=False)]
             poly(c, wob, cc, q * (1 - .35 * blur), '#0e1428', 3); circle(c, x, y, 9, fill='#0e1428', a=q * .7)
         big(c, 'some are picky', 1290, 800, 48, 'y', window(t, b[1] + .3, b[1] + 3.2), 'center')
-        big(c, 'blurred, until none is', 1290, 800, 48, 'g', window(t, b[1] + 3.7, b[2] - .1), 'center')
+        big(c, 'static added, until none is', 1290, 800, 48, 'g', window(t, b[1] + 3.7, b[2] - .1), 'center')
         big(c, 'one cell:  no idea', 1290, 800, 52, 'c', window(t, b[2] + .4, b[2] + 3.2), 'center')
         kk = ramp(t, b[2] + 3.9, .7)
         big(c, 'all together:  they still know', 1290, 800, 52, 'f', kk, 'center')
@@ -202,7 +202,7 @@ class Trees(Scene):
     """An AI draws a church with trees; twenty parts go quiet; most trees go; the wall is drawn in."""
     b = B['Trees']; dur = END['Trees']; chapter = 1
     cues = [(0.2, 'whoosh'), (b[1] + 1.2, 'draw'), (b[1] + 8.4, 'impact_soft'), (b[2] + 3.6, 'draw')]
-    T = ((95, 905, 1.12, 1), (215, 925, 1.0, 1), (330, 912, 1.05, 0), (560, 915, 1.15, 1), (690, 928, 1.05, 1), (815, 910, 1.2, 1), (930, 925, .95, 0))
+    T = ((95, 905, 1.12, 1), (215, 925, 1.0, 1), (330, 912, 1.05, 0), (560, 915, 1.15, 1), (690, 928, 1.05, 1), (478, 932, 1.0, 1), (622, 934, 1.0, 1), (815, 910, 1.2, 1), (930, 925, .95, 0))
 
     def draw(self, c, t):
         b = self.b
@@ -216,7 +216,7 @@ class Trees(Scene):
             c.save(); c.clipRect(skia.Rect.MakeXYWH(X, Y, 940, 580), True)
             rrect(c, X, Y, 940, 580, 0, fill='#a9c5dc', fa=1); circle(c, X + 800, Y + 90, 42, fill='#f7dfa0')
             c.drawOval(skia.Rect.MakeLTRB(X - 200, Y + 470, X + 1140, Y + 800), paint('#c9b583', 1))
-            church(c, X + 330, Y + 515, .86, 1, ramp(t, b[2] + 3.4, 2.4))
+            u = ramp(t, b[2] + 3.4, 2.4, e_io); church(c, X + 330, Y + 515, .86, 1, u, u)
             for i, (x, y, s, go) in enumerate(self.T):
                 k = ramp(t, b[1] + 1.2 + .25 * i, .7)
                 tree(c, X + x - 40, y - 5, s * (.6 + .4 * k), k * (1 - gone * go), t, i)
@@ -229,7 +229,7 @@ class Trees(Scene):
             x, y = 1230 + 118 * (i % 5) , 555 + 122 * (i // 5)
             v = (.75 + .2 * math.sin(2 * t + i)) * (1 - off)
             singer(c, x, y, .5, t, .05 + v, .9 * (1 - off), i, kp * ramp(t, b[1] + 5.0 + .05 * i, .4), robe='#5a8a5e', sheet=False, asleep=0)
-        big(c, 'switched off', 1465, 985, 46, 'c', window(t, b[1] + 8.4, b[2] + 1.0), 'center')
+        big(c, 'switched off', 1465, 985, 46, 'c', window(t, b[1] + 8.4, b[2] + .3, .5, .4), 'center')
         big(c, 'over half the greenery, gone', 1465, 985, 46, 'f', window(t, b[2] + .8, b[2] + 4.2), 'center')
         big(c, 'and a wall, drawn in', 1465, 985, 46, 'y', ramp(t, b[2] + 4.6, .6), 'center')
         k0 = window(t, .6, b[1] + .1)
@@ -241,7 +241,7 @@ class Trees(Scene):
 class Levels(Scene):
     """One, a few, or all: a guess; then test it against the few and the many."""
     b = B['Levels']; dur = END['Levels']; chapter = 1
-    cues = [(0.2, 'whoosh'), (b[1] + 3.0, 'pop'), (b[2] + .4, 'pop'), (b[2] + 5.4, 'pop')]
+    cues = [(0.2, 'whoosh'), (b[1] + 4.5, 'pop'), (b[2] + 2.9, 'pop'), (b[2] + 7.4, 'pop')]
     P = places(2, 9, 330, 1590, 640, 160, 1.0, .14)
     STAR = 12
 
@@ -254,9 +254,9 @@ class Levels(Scene):
         if t < b[1]:
             mode = 'one' if u < 3.3 else 'few' if u < 4.7 else 'all'
         elif t < b[2]:
-            mode = ('one', 'few', 'all')[int((t - b[1]) / 1.6) % 3]
+            mode = 'one' if t < b[1] + 4.4 else 'few' if t < b[1] + 5.6 else 'all'
         else:
-            mode = 'crowd' if t < b[2] + 5.0 else 'alone'
+            u2 = t - b[2]; mode = 'one' if u2 < 2.8 else 'crowd' if u2 < 5.2 else 'all' if u2 < 7.3 else 'alone'
         for x, y, s, i in self.P:
             v = dict(one=i == S, few=i in few, all=True, crowd=i != S, alone=i in few)[mode]
             t1 = 0
@@ -270,7 +270,7 @@ class Levels(Scene):
         if t < b[1]: big(c, lab[mode], 960, 930, 60, 'y', ramp(u, 1.6, .5), 'center')
         elif t < b[2]:
             big(c, 'a guess to test', 960, 930, 60, 'ink', ramp(t, b[1] + 1.8, .6), 'center')
-        k1, k2 = window(t, b[2] + .3, b[2] + 4.9, .5, .3), ramp(t, b[2] + 5.2, .5)
+        k1, k2 = window(t, b[2] + .3, b[2] + 5.0, .5, .3), ramp(t, b[2] + 5.4, .5)
         big(c, 'one stands out?  Try the crowd without it.', 960, 930, 56, 'y', k1, 'center'); big(c, 'a pattern in the crowd?  Try a few alone.', 960, 930, 56, 'g', k2, 'center')
         tag(c, ILLUS, a=a)
 

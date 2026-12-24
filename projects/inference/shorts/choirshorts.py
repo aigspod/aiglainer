@@ -7,7 +7,7 @@ import narration
 B = {s['scene']: [b[0] for b in s['beats']] for s in narration.SCENES}
 END = {s['scene']: s['beats'][-1][0] + len(s['beats'][-1][1].split()) / 2.3 + 3.0 for s in narration.SCENES}
 BW, BH = 720, 700
-TREES = ((40, 1.0, 1), (140, .85, 1), (245, .95, 0), (395, 1.0, 1), (500, .9, 1), (600, 1.05, 1), (690, .85, 0))
+TREES = ((40, 1.0, 1), (140, .85, 1), (245, .95, 0), (395, 1.0, 1), (500, .9, 1), (600, 1.05, 1), (690, .85, 0), (300, .9, 1), (385, .95, 1), (465, .9, 1))   # the last three stand in front, over the wall
 
 
 def src(c, s, a=1.0, y=694):
@@ -19,22 +19,22 @@ def scene(c, t, gone, bricks, a=1.0):
     with layer(c, a):
         rrect(c, 2, 2, 716, 436, 8, fill='#8a6238', stroke='#4a3320', sw=4, fa=1)
         c.save(); c.clipRect(skia.Rect.MakeXYWH(14, 14, 692, 412), True); rrect(c, 14, 14, 692, 412, 0, fill='#a9c5dc', fa=1); circle(c, 610, 80, 32, fill='#f7dfa0')
-        c.drawOval(skia.Rect.MakeLTRB(-160, 345, 880, 600), paint('#c9b583', 1)); church(c, 235, 386, .66, 1, bricks)
+        c.drawOval(skia.Rect.MakeLTRB(-160, 345, 880, 600), paint('#c9b583', 1)); church(c, 235, 386, .66, 1, bricks, bricks)
         for i, (x, s, go) in enumerate(TREES):
-            tree(c, x + 6, 412 - 6 * (i % 2), s * .82, 1 - gone * go, t, i)
+            tree(c, x + 6, 412 - 6 * (i % 2) + 42 * (i > 6), s * .82, 1 - gone * go, t, i)
         c.restore()
 
 
 class TreesOff(Scene):
     vertical = True
     b = B.get('TreesOff', [0] * 9); dur = END.get('TreesOff', 9)
-    cues = [(b[0] + 3.4, 'pop'), (b[0] + 7.6, 'impact_soft')]
+    cues = [(b[0] + .8, 'pop'), (b[0] + 10.7, 'impact_soft')]
 
     def draw(self, c, t):
-        b = self.b; off = ramp(t, b[0] + 7.6, .4)
+        b = self.b; off = ramp(t, b[0] + 10.6, .4)
         scene(c, t, 0, 0)
         for i in range(20):
-            k = ramp(t, b[0] + 3.2 + .05 * i, .4)
+            k = ramp(t, b[0] + .5 + .04 * i, .4)
             singer(c, 45 + 70 * (i % 10), 556 + 104 * (i // 10), .42, t, .05 + (.8 + .15 * math.sin(2 * t + i)) * (1 - off), .9 * (1 - off), i, k, robe='#5a8a5e', sheet=False)
         src(c, 'after Bau et al. (2020); each singer is one part')
 

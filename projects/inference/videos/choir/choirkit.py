@@ -244,16 +244,18 @@ def tree(c, x, y, s=1.0, a=1.0, t=0.0, seed=0):
         c.restore()
 
 
-def church(c, x, y, s=1.0, a=1.0, bricks=1.0):
-    """bricks 0..1: how much of the lower wall, once hidden, is drawn in."""
+def church(c, x, y, s=1.0, a=1.0, bricks=1.0, wall=1.0):
+    """bricks 0..1: how many bricks are drawn on the lower wall; wall 0..1: how much of that wall is there at all (before that, blank)."""
     with layer(c, a), xform(c, x, y, s):
         o = '#2a1c2c'; w = '#e6d3ae'
         poly(c, [(-60, 0), (-60, -330), (60, -330), (60, 0)], w, 1, o, 5); poly(c, [(-74, -326), (0, -500), (74, -326)], '#7a4a58', 1, o, 5)
         line(c, 0, -500, 0, -552, o, 1, 7); line(c, -18, -534, 18, -534, o, 1, 7)
-        poly(c, [(60, 0), (60, -200), (380, -200), (380, 0)], w, 1, o, 5); poly(c, [(52, -196), (92, -300), (350, -300), (392, -196)], '#7a4a58', 1, o, 5)
+        poly(c, [(60, 0), (60, -200), (380, -200), (380, 0)], '#c9d3d6', 1)
+        c.save(); c.clipRect(skia.Rect.MakeLTRB(56, -210, 56 + 332 * wall, 8)); poly(c, [(60, 0), (60, -200), (380, -200), (380, 0)], w, 1, o, 5); c.restore(); poly(c, [(52, -196), (92, -300), (350, -300), (392, -196)], '#7a4a58', 1, o, 5)
         circle(c, 0, -262, 27, fill='#f4bd62', stroke=o, sw=5)
         for k in range(8): line(c, 0, -262, 27 * math.cos(k * math.pi / 4), -262 + 27 * math.sin(k * math.pi / 4), o, 1, 2.5)
         bez(c, (-28, 0), [(-28, -86), (-28, -122, 0, -124), (28, -122, 28, -86), (28, 0)], '#6b4630', 1, o, 5)
+        c.save(); c.clipRect(skia.Rect.MakeLTRB(56, -210, 56 + 332 * wall, 8))
         for k in range(3):
             q = 120 + 95 * k
             bez(c, (q - 20, -60), [(q - 20, -124), (q - 20, -154, q, -156), (q + 20, -154, q + 20, -124), (q + 20, -60), (q - 20, -60)], '#f4bd62', 1, o, 5); line(c, q, -156, q, -60, o, 1, 3)
@@ -264,6 +266,7 @@ def church(c, x, y, s=1.0, a=1.0, bricks=1.0):
                 kk = clamp(bricks * 1.8 - .8 * k / 34)
                 if not any(abs(bx + 14 - (120 + 95 * j)) < 42 and by < -50 for j in range(3)):
                     rrect(c, bx, by - 10, 26, 11, 2, stroke='#a98d62', sw=2.5, a=kk)
+        c.restore()
 
 
 def card(c, x, y, wide, high, a=1.0, fill='#fbf3df', r=10, stroke='#2a1c2c', sw=4):

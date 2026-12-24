@@ -101,7 +101,7 @@ class CoverUp(Scene):
             text(c, 'how much gets repaired', 60, 322, 32, 600, 'ink', m)
             for i, r in enumerate(self.R):
                 k = m * ramp(t, b[1] + 3.0 + .3 * i, .6); y = 350 + 78 * i
-                text(c, f'text {i + 1}', 60, y + 29, 28, 500, 'muted', k); bar(c, 170, y, 490, 38, r * ramp(t, b[1] + 3.4 + .4 * i, .9), 'y', k)
+                text(c, f'text {i + 1}', 52, y + 31, 34, 600, 'ink', k); bar(c, 170, y, 490, 38, r * ramp(t, b[1] + 3.4 + .4 * i, .9), 'y', k)
         q = ramp(t, b[2] + 4.0, .6)
         big(c, 'that part', px, 590, 44, 'c', q, 'center'); line(c, px, py + 44, px, 552, HOT, q, 3)
         q = ramp(t, b[2] + 5.0, .6); x0 = net_xy(2, 0, 20, 10, 680, 520, 5, 5)[0] - 46

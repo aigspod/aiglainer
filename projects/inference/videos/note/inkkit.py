@@ -156,7 +156,7 @@ def clerk(c, x, y, s=1.0, t=0.0, look=(0.0, 0.0), a=1.0, mood=0.0, write=1.0, de
             ink(c, [(190, -4), (190, -52), (236, -52), (236, -4)], t, 5, fill=PAPER, seed=25); ink(c, [(236, -44), (256, -40), (256, -18), (236, -14)], t, 5, seed=26)
 
 
-def note(c, x, y, title, body, t=0, s=1.0, rot=-2.0, a=1.0, erased=0.0, colour='sticky', seed=3, w=420, h=230, pin=True, dust=0.0):
+def note(c, x, y, title, body, t=0, s=1.0, rot=-2.0, a=1.0, erased=0.0, colour='sticky', seed=3, w=420, h=230, pin=True, dust=0.0, head_size=27):
     """A pinned note, top-left at (x, y). erased 0..1 rubs the writing out from left to right."""
     if a <= .003:
         return
@@ -164,16 +164,17 @@ def note(c, x, y, title, body, t=0, s=1.0, rot=-2.0, a=1.0, erased=0.0, colour='
         c.save(); c.rotate(rot, w / 2, 0)
         rrect(c, 8, 12, w, h, 4, fill='#6b5a3a', fa=.22)
         box(c, 0, 0, w, h, t, w=5, fill=colour, seed=seed)
+        text(c, title, 26, 62 + .3 * (head_size - 27), head_size, 600, 'muted' if head_size < 34 else 'ink', 1, kind='mono')          # the heading stays, so a blank note still says which one it is
         c.save()
         if erased > 0:
             c.clipRect(skia.Rect.MakeLTRB(w * erased, -20, w + 60, h + 20))
-        text(c, title, 26, 62, 27, 600, 'muted', 1, kind='mono'); scrawl(c, body, 26, 158, 84, 'sticky_ink', 1, w=700)
+        scrawl(c, body, 26, 158, 84, 'sticky_ink', 1, w=700)
         c.restore()
         if erased > 0:                                              # what the rubber leaves behind
             r = np.random.default_rng(seed + 40)
             c.save(); c.clipRect(skia.Rect.MakeLTRB(4, 4, min(w - 4, w * erased), h - 4))
             for k in range(34):
-                xx, yy = r.uniform(0, w), r.uniform(36, h - 30)
+                xx, yy = r.uniform(0, w), r.uniform(98, h - 24)
                 line(c, xx - 60, yy, xx + 60, yy - 14, '#8a7a4a', .13, 13)
             c.restore()
         if dust > 0:

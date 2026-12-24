@@ -2,19 +2,19 @@
  {
   "scene": "TreesOff",
   "i": 0,
-  "v": 0.3,
-  "text": "This AI draws churches, often with trees in front. Scientists found twenty small parts that go with the trees, and switched them off.",
-  "say": "This AI draws churches, often with trees in front. Scientists found twenty small parts that go with the trees, and switched them off.",
-  "file": "cache/dab4ea8433b9e3de.wav",
+  "v": 0.5,
+  "text": "Switch off twenty small parts of this AI, and watch the trees. It draws churches, often with trees in front. Scientists found the parts that go with the trees, and turned them off.",
+  "say": "Switch off twenty small parts of this AI, and watch the trees. It draws churches, often with trees in front. Scientists found the parts that go with the trees, and turned them off.",
+  "file": "cache/f5cc21a3254b7f7e.wav",
   "paced": true,
-  "dur": 9.071,
-  "heard": "This AI draws churches, often with trees in front. Scientists found 20 small parts that go with the trees and switch them off.",
-  "wer": 0.043
+  "dur": 11.869,
+  "heard": "Switch off 20 small parts of this AI and watch the trees. It draws churches, often with trees in front. Scientists found the parts that go with the trees and turned them off.",
+  "wer": 0.0
  },
  {
   "scene": "TreesGone",
   "i": 0,
-  "v": 0.3,
+  "v": 0.5,
   "text": "More than half of the greenery vanished. The church stayed. And the AI drew in the wall that had been hidden behind the trees.",
   "say": "More than half of the greenery vanished. The church stayed. And the AI drew in the wall that had been hidden behind the trees.",
   "file": "cache/80757df1638b0f7d.wav",
@@ -26,7 +26,7 @@
  {
   "scene": "TreesGone",
   "i": 1,
-  "v": 10.4,
+  "v": 9.2,
   "text": "So sometimes, a skill really does sit in a few parts. But not always. In AIs that sort pictures, parts that react mostly to one kind of thing mattered no more overall than the rest.",
   "say": "So sometimes, a skill really does sit in a few parts. But not always. In AIs that sort pictures, parts that react mostly to one kind of thing mattered no more overall than the rest.",
   "file": "cache/cbf111af2d660711.wav",
@@ -38,7 +38,7 @@
  {
   "scene": "TreesGone",
   "i": 2,
-  "v": 24.9,
+  "v": 22.8,
   "text": "You can't tell until you check. See how, in the four-minute video.",
   "say": "You can't tell until you check. See how, in the four-minute video.",
   "file": "cache/56835c4cd58ad1b3.wav",

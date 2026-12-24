@@ -41,8 +41,8 @@ SCENES = [
     # Rigotti et al. 2013
     dict(scene='Monkeys', hold=0.6, beats=[
         (0.5, "Brain scientists had seen something similar. They recorded single cells in monkeys that had to remember which pictures they'd just seen."),
-        (10.2, "Some cells were picky. So the scientists blurred the recordings, until no single cell was picky any more."),
-        (18.2, "One cell alone could no longer tell you the answer. All of them together still could."),
+        (10.2, "Some cells were picky. So the scientists added static to the recordings, until no single cell was picky any more."),
+        (18.8, "One cell alone could no longer tell you the answer. All of them together still could."),
     ]),
     # Bau et al. 2020
     dict(scene='Trees', hold=0.7, beats=[

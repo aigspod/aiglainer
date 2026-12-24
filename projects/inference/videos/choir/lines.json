@@ -14,7 +14,7 @@
  {
   "scene": "ColdOpen",
   "i": 1,
-  "v": 9.0,
+  "v": 9.3,
   "text": "Most of them sing a bit of everything. Then you find one who only comes in on the high notes. Loud, and clear.",
   "say": "Most of them sing a bit of everything. Then you find one who only comes in on the high notes. Loud, and clear.",
   "file": "cache/7d2104d53f6e1725.wav",
@@ -26,7 +26,7 @@
  {
   "scene": "ColdOpen",
   "i": 2,
-  "v": 17.0,
+  "v": 18.1,
   "text": "So that's who carries the high notes. You send that singer home, just to be sure.",
   "say": "So that's who carries the high notes. You send that singer home, just to be sure.",
   "file": "cache/cd3e7410f0c9cb6f.wav",
@@ -38,7 +38,7 @@
  {
   "scene": "ColdOpen",
   "i": 3,
-  "v": 24.0,
+  "v": 24.1,
   "text": "And the high notes are still there.",
   "say": "And the high notes are still there.",
   "file": "cache/992b95648d54ef2d.wav",
@@ -49,7 +49,7 @@
  {
   "scene": "ColdOpen",
   "i": 4,
-  "v": 28.0,
+  "v": 27,
   "text": "So who was singing them?",
   "say": "So who was singing them?",
   "file": "cache/06f122518fd0c68b.wav",
@@ -83,7 +83,7 @@
  {
   "scene": "Picky",
   "i": 1,
-  "v": 8.0,
+  "v": 8.3,
   "text": "Take an AI that sorts pictures. Some of its parts are picky. They light up for one kind of thing. Say, aeroplanes.",
   "say": "Take an AI that sorts pictures. Some of its parts are picky. They light up for one kind of thing. Say, aeroplanes.",
   "file": "cache/9654cf0cede70efd.wav",
@@ -95,7 +95,7 @@
  {
   "scene": "Picky",
   "i": 2,
-  "v": 17.0,
+  "v": 17,
   "text": "It's thrilling to find one. And it's very easy to say: here it is. This is the aeroplane part.",
   "say": "It's thrilling to find one. And it's very easy to say: here it is. This is the aeroplane part.",
   "file": "cache/555000423b2d6137.wav",
@@ -119,7 +119,7 @@
  {
   "scene": "SendHome",
   "i": 1,
-  "v": 9.0,
+  "v": 12.1,
   "text": "They did it to picky parts. And they did it to messy ones, that respond to a little of everything.",
   "say": "They did it to picky parts. And they did it to messy ones, that respond to a little of everything.",
   "file": "cache/26a4cbecb158d061.wav",
@@ -131,7 +131,7 @@
  {
   "scene": "SendHome",
   "i": 2,
-  "v": 16.0,
+  "v": 19.2,
   "text": "For the AI as a whole, the picky ones turned out to be no more important. Standing out isn't the same as holding everything together.",
   "say": "For the AI as a whole, the picky ones turned out to be no more important. Standing out isn't the same as holding everything together.",
   "file": "cache/af986ee37ca95ae9.wav",
@@ -155,19 +155,19 @@
  {
   "scene": "Monkeys",
   "i": 1,
-  "v": 10.0,
-  "text": "Some cells were picky. So the scientists blurred the recordings, until no single cell was picky any more.",
-  "say": "Some cells were picky. So the scientists blurred the recordings, until no single cell was picky any more.",
-  "file": "cache/4d24a6a9d6d19cf3.wav",
+  "v": 10.2,
+  "text": "Some cells were picky. So the scientists added static to the recordings, until no single cell was picky any more.",
+  "say": "Some cells were picky. So the scientists added static to the recordings, until no single cell was picky any more.",
+  "file": "cache/a92a5c9ec41f12de.wav",
   "paced": true,
-  "dur": 7.453,
-  "heard": "Some cells were picky, so the scientists blurred the recordings until no single cell was picky anymore.",
-  "wer": 0.111
+  "dur": 8.11,
+  "heard": "Some cells were picky, so the scientists added static to the recordings until no single cell was picky anymore.",
+  "wer": 0.1
  },
  {
   "scene": "Monkeys",
   "i": 2,
-  "v": 17.0,
+  "v": 18.2,
   "text": "One cell alone could no longer tell you the answer. All of them together still could.",
   "say": "One cell alone could no longer tell you the answer. All of them together still could.",
   "file": "cache/0801b4d54a441d33.wav",
@@ -191,7 +191,7 @@
  {
   "scene": "Trees",
   "i": 1,
-  "v": 6.0,
+  "v": 7.5,
   "text": "Another team studied an AI that draws churches, often with trees in front. They found parts that go with the trees, and switched off just twenty.",
   "say": "Another team studied an AI that draws churches, often with trees in front. They found parts that go with the trees, and switched off just twenty.",
   "file": "cache/8233831da0b72101.wav",
@@ -203,7 +203,7 @@
  {
   "scene": "Trees",
   "i": 2,
-  "v": 17.0,
+  "v": 18,
   "text": "More than half of the greenery disappeared. The church stayed. The AI even drew in the wall that had been hidden behind them.",
   "say": "More than half of the greenery disappeared. The church stayed. The AI even drew in the wall that had been hidden behind them.",
   "file": "cache/0bf991a4e6a0de95.wav",
@@ -227,7 +227,7 @@
  {
   "scene": "Levels",
   "i": 1,
-  "v": 8.0,
+  "v": 8.4,
   "text": "The paper's advice: treat your answer as a guess. Then check it against the few, and against the many.",
   "say": "The paper's advice: treat your answer as a guess. Then check it against the few, and against the many.",
   "file": "cache/32094db125d00573.wav",
@@ -239,7 +239,7 @@
  {
   "scene": "Levels",
   "i": 2,
-  "v": 15.0,
+  "v": 15.8,
   "text": "Found one part that stands out? See if the crowd can manage without it. Found a pattern in the crowd? See if a few parts could do it alone.",
   "say": "Found one part that stands out? See if the crowd can manage without it. Found a pattern in the crowd? See if a few parts could do it alone.",
   "file": "cache/948c245b78664bc9.wav",
@@ -263,7 +263,7 @@
  {
   "scene": "Swap",
   "i": 1,
-  "v": 10.0,
+  "v": 9.9,
   "text": "When John and Mary went to the store, John gave a drink to. Mary.",
   "say": "When John and Mary went to the store, John gave a drink to. Mary.",
   "file": "cache/9436cf7f5b7c5df3.wav",
@@ -275,7 +275,7 @@
  {
   "scene": "Swap",
   "i": 2,
-  "v": 17.0,
+  "v": 15.4,
   "text": "The AI does it in steps. Spot the name that comes up twice. Rule it out. Copy the other one. One part had learned to do the copying. Then, partway through its training, that part stopped.",
   "say": "The AI does it in steps. Spot the name that comes up twice. Rule it out. Copy the other one. One part had learned to do the copying. Then, partway through its training, that part stopped.",
   "file": "cache/01800ebc4abea837.wav",
@@ -287,7 +287,7 @@
  {
   "scene": "Swap",
   "i": 3,
-  "v": 26.0,
+  "v": 29.4,
   "text": "But other parts were copying too, and the AI could still do the job. As far as the team could measure, it still took the same steps.",
   "say": "But other parts were copying too, and the AI could still do the job. As far as the team could measure, it still took the same steps.",
   "file": "cache/9dfcaed3cbb6b350.wav",
@@ -299,7 +299,7 @@
  {
   "scene": "Swap",
   "i": 4,
-  "v": 36.0,
+  "v": 38.8,
   "text": "Different singers. Same song.",
   "say": "Different singers. Same song.",
   "file": "cache/1b6f2a58df51cef0.wav",
@@ -323,7 +323,7 @@
  {
   "scene": "Song",
   "i": 1,
-  "v": 11.0,
+  "v": 10.3,
   "text": "And what you find at the end can send you back to the start. Was I even looking at the right thing?",
   "say": "And what you find at the end can send you back to the start. Was I even looking at the right thing?",
   "file": "cache/13621d88c00b559e.wav",
@@ -359,7 +359,7 @@
  {
   "scene": "End",
   "i": 1,
-  "v": 11.0,
+  "v": 10.6,
   "text": "The paper is linked in the description.",
   "say": "The paper is linked in the description.",
   "file": "cache/8664dda2d3221f01.wav",
