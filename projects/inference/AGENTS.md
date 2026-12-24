@@ -15,7 +15,7 @@ information used or only present (P2), what job does the part do (P3), how do th
 How you measure limits all of them (P0). You go round the steps again, not down a checklist.
 
 **It is a position paper: no new experiments, no data, no numbers.** Fig. 1 is a diagram; its curves are illustrations. There is nothing to extract.
-The only measured numbers in this set come from studies it cites, which we read ourselves (Elazar et al., Table 2; Bau et al.).
+The only measured numbers in this set come from studies it cites, which we read ourselves (Elazar et al., Table 2; Ravichander et al., Table 2; Bau et al.).
 
 ## Facts, and where they come from
 
@@ -80,4 +80,4 @@ The only measured numbers in this set come from studies it cites, which we read 
 | `videos/note` | If you can find a fact inside an AI, does the AI use it? (P2) | a test run twice, once each way; Michael | light paper look, ink doodles; score `encore` |
 | `videos/choir` | Does a skill live in one part, or in many? (P1, P5) | one picture, turned over four times; Bella | a drawn choir; score `mysterium` |
 | `pods/episode` | How do you learn how something works when all you can do is poke it? (P0-P5) | one evening in a house with no labels; Bella | sound motif: a light switch and a hum; score `velours` |
-| `shorts/*` | one idea each, two per video | | |
+| `shorts/*` | one idea each, two per video ([list](shorts/AGENTS.md)) | hook, turn, pointer to the long video | |

@@ -19,55 +19,55 @@ SAY = {}
 SCENES = [
     dict(scene='ColdOpen', smax=1.5, hold=0.9, beats=[
         (0.5, "Here's a game. One word is missing, and you have to guess it. The dog, something, across the park."),
-        (8.0, "Ran, maybe. Or walked. You won't say purple. You can tell it has to be something a dog does."),
-        (16.0, "One AI was trained on exactly this game. And if you look inside it, you can find a kind of note. It says, the missing word is a verb."),
-        (26.0, "So that's how it does it. Right?"),
-        (30.0, "Only if it reads the note."),
+        (8.6, "Ran, maybe. Or walked. You won't say purple. You can tell it has to be something a dog does."),
+        (17.3, "One AI was trained on exactly this game. And if you look inside it, you can find a kind of note. It says, the missing word is a verb."),
+        (27.8, "So that's how it does it. Right?"),
+        (31.4, "Only if it reads the note."),
     ]),
     dict(scene='Title', hold=0.9, beats=[
         (0.7, "A paper from November 2026 says, don't mix up two things. What you can find inside an AI, and what the AI uses."),
     ]),
     dict(scene='Numbers', hold=0.5, beats=[
         (0.5, "First, what is a note? Inside an AI, there's no writing. For every missing word, it builds a long list of numbers."),
-        (9.0, "So researchers train a second, much smaller program. It sees only the numbers, and has to say: verb, noun, or something else."),
-        (18.0, "If it's right far more often than luck, the answer must be somewhere in those numbers. That's the note."),
-        (26.0, "It's a real discovery. But our little program read it. Did the AI?"),
+        (10.4, "So researchers train a second, much smaller program. It sees only the numbers, and has to say: verb, noun, or something else."),
+        (20.2, "If it's right far more often than luck, the answer must be somewhere in those numbers. That's the note."),
+        (28.1, "It's a real discovery. But our little program read it. Did the AI?"),
     ]),
     # Elazar et al. 2021, Table 2
     dict(scene='TwoNotes', hold=0.5, beats=[
         (0.5, "In 2021, a team compared different notes inside one AI. We'll follow two of them."),
-        (6.0, "One says what kind of word is missing. The other says whether a new phrase starts here."),
-        (13.0, "Both were easy to find. The small program got each one right about 85 times in a hundred."),
+        (8.5, "One says what kind of word is missing. The other says whether a new phrase starts here."),
+        (15.2, "Both were easy to find. The small program got each one right about 85 times in a hundred."),
     ]),
     dict(scene='Erase', hold=0.7, beats=[
         (0.5, "Then came the clever part. They rubbed one note out, and let the AI play again."),
-        (7.0, "Before, it guessed about 57 words in a hundred. Without the note about the kind of word, only 33."),
-        (16.0, "Would rubbing out anything hurt that much? They checked. Erase the same number of things at random, and it still gets about 55."),
-        (25.0, "Now the other note. Rub out where phrases start, and it goes from about 58, to 57."),
-        (33.0, "It hardly noticed. Our little program could read both notes equally well. But at the end of its work, the AI leaned hard on one, and barely touched the other."),
+        (7.3, "Before, it guessed about 57 words in a hundred. Without the note about the kind of word, only 33."),
+        (16.1, "Would rubbing out anything hurt that much? They checked. Erase the same number of things at random, and it still gets about 55."),
+        (27, "Now the other note. Rub out where phrases start, and it goes from about 58, to 57."),
+        (35.1, "It hardly noticed. Our little program could read both notes equally well. But at the end of its work, the AI leaned hard on one, and barely touched the other."),
     ]),
     # Ravichander et al. 2021
     dict(scene='Tense', hold=0.6, beats=[
         (0.5, "So why would an AI keep a note it doesn't need?"),
-        (5.0, "Another team trained AIs on sentences that were all in the past tense. Every single one. The job was to compare two sentences, so knowing the tense couldn't help."),
-        (14.0, "They looked inside anyway. And you could still read the tense out of them, about as well as from AIs that had seen every tense."),
-        (22.0, "Much of it came in with the words, which the AIs were given ready-made. Like the washing label in your coat. It's in there. You may never have read it."),
+        (4.6, "Another team trained AIs on sentences that were all in the past tense. Every single one. The job was to compare two sentences, so knowing the tense couldn't help."),
+        (17, "They looked inside anyway. And you could still read the tense out of them, about as well as from AIs that had seen every tense."),
+        (26.7, "Much of it came in with the words, which the AIs were given ready-made. Like the washing label in your coat. It's in there. You may never have read it."),
     ]),
     # Grootswagers et al. 2018
     dict(scene='Brain', hold=0.6, beats=[
         (0.5, "It isn't only AI. Show people pictures while you scan their brains. In many places, the scan can tell you if they're seeing something alive."),
-        (11.0, "But in only some of them do the clearest pictures match the ones people are quickest to call alive. The other places hold the answer too. We just can't say that anything is using it."),
+        (11.3, "But in only some of them do the clearest pictures match the ones people are quickest to call alive. The other places hold the answer too. We just can't say that anything is using it."),
     ]),
     dict(scene='Rule', hold=0.6, beats=[
         (0.5, "So that's the rule. If you can read it, you know it's there. To learn whether it's used, change it, and watch what happens next."),
-        (10.0, "And if nothing happens, be careful. You've only learned about that one spot, and that one job."),
-        (17.0, "The same team also rubbed out the phrase note deeper inside, before the AI had finished working. There, it did matter. Just a little."),
+        (9.8, "And if nothing happens, be careful. You've only learned about that one spot, and that one job."),
+        (17.2, "The same team also rubbed out the phrase note deeper inside, before the AI had finished working. There, it did matter. Just a little."),
     ]),
     dict(scene='Caution', hold=0.5, beats=[
         (0.5, "One caution. The new paper doesn't run these tests. It collects older ones, from AI and from brain science, and argues that finding something and showing it's used are two separate steps."),
     ]),
     dict(scene='End', hold=2.4, beats=[
         (0.5, "Here's a question to think about. Your phone knows what time it is in Tokyo. How would you find out if anything on your phone is using that, right now?"),
-        (11.0, "The paper is linked in the description."),
+        (11.2, "The paper is linked in the description."),
     ]),
 ]

@@ -6,8 +6,8 @@ HUD = 'inference  ·  an explainer'
 OUTPUT_NAME = 'the_choir_with_no_soloist.mp4'
 TITLE = 'The Choir With No Soloist'
 
-CHAPTERS = ['The one who stands out', 'Few or many?', 'New singers, same song', 'Go round again']
-STEPS = ['who stands out?', 'few or many?', 'what stays the same?', 'go round again']
+CHAPTERS = ['Who stands out?', 'Few or many?', 'What stays?', 'Go round again']
+STEPS = ['who stands out?', 'few or many?', 'what stays?', 'go round']
 CHAPTER_STEPS = {0: (0,), 1: (1,), 2: (2,), 3: (3,)}
 SCENE_MODULES = ['scenes']
 
