@@ -350,6 +350,7 @@ def voice_track(placements, n):
 
 def build(out_wav, cut='narrated'):
     from .render import make_timeline
+    from .timeline import to_real
     tl = make_timeline(cut)
     total = tl.total
     # The project's MUSIC setting shapes the score with scene names:
@@ -394,6 +395,11 @@ def build(out_wav, cut='narrated'):
     else:
         wet = np.stack([fftconvolve(mus[:, i], ir[:, i])[:n] for i in range(2)], 1)
         mix = mus * 0.75 + wet * 0.45
+    # MUSIC['silence'] = [(scene, v0, v1), ...]: the score cuts out at authored time v0 of that scene and eases back in at v1
+    for name, v0, v1 in M.get('silence', ()):
+        s, t0 = tl.scenes[names.index(name)], start(name, 0.0)
+        a, b = t0 + to_real(s, v0), t0 + to_real(s, v1)
+        mix *= (1 - np.clip((T - a) / 0.12, 0, 1) * np.clip(1 - (T - b) / 1.2, 0, 1))[:, None]
     # sfx bus
     sfx = np.zeros((n + SR * 6, 2))
     # Kokoro clips start with ~0.4 s of silence; small UI sounds right on a word's onset can mask it.
