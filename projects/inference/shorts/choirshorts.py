@@ -91,11 +91,11 @@ def copiers(c, t, stop, oth, a=1.0, y=590, up=1.0):
 class SwapJob(Scene):
     vertical = True
     b = B.get('SwapJob', [0] * 9); dur = END.get('SwapJob', 9)
-    cues = [(b[0] + 6.0, 'chime'), (b[1] + 2.5, 'whoosh_soft')]
+    cues = [(b[0] + 5.3, 'chime'), (b[1] + 2.5, 'whoosh_soft')]
 
     def draw(self, c, t):
         b = self.b
-        x = sentence(c, t, -9); km = ramp(t, b[0] + 6.0, .4)
+        x = sentence(c, t, -9); km = ramp(t, b[0] + 5.3, .4)
         rrect(c, x, 128, 136, 62, 12, fill='#212c52', stroke='y', sw=4, fa=.9); text(c, '?', x + 68, 175, 48, 700, 'y', 1 - km, 'center'); text(c, 'Mary', x + 68, 174, 46, 700, 'y', km, 'center')
         stop = ramp(t, b[1] + 2.4, .8, e_io)
         with layer(c, 1): copiers(c, t, stop, 0, up=ramp(t, b[0] + 7.4, .6))
@@ -108,19 +108,19 @@ class SwapJob(Scene):
 class SwapSong(Scene):
     vertical = True
     b = B.get('SwapSong', [0] * 9); dur = END.get('SwapSong', 9)
-    cues = [(b[0] + .2, 'whoosh_soft'), (b[1] + 3.6, 'pop'), (b[1] + 5.6, 'pop'), (b[1] + 6.8, 'pop'), (b[2] + 3.6, 'chime')]
+    cues = [(b[0] + .2, 'whoosh_soft'), (b[1] + 4.2, 'pop'), (b[1] + 6.3, 'pop'), (b[1] + 7.4, 'pop'), (b[2] + 4.3, 'chime')]
     ST = ('spot the name that comes twice', 'rule it out', 'copy the other one')
 
     def draw(self, c, t):
         b = self.b
-        s = [b[1] + 3.6, b[1] + 5.8, b[1] + 6.9]; m = ramp(t, b[1] + 2.8, .7, e_io)
+        s = [b[1] + 4.1, b[1] + 6.2, b[1] + 7.3]; m = ramp(t, b[1] + 3.3, .7, e_io)
         x = sentence(c, t, -9, ramp(t, s[1], .4), ramp(t, s[2], .4))
         rrect(c, x, 128, 136, 62, 12, fill='#212c52', stroke='y', sw=4, fa=.9); text(c, 'Mary', x + 68, 174, 46, 700, 'y', 1, 'center')
-        e = ramp(t, b[2] + 3.2, .7, e_io)
+        e = ramp(t, b[2] + 4.1, .7, e_io)
         copiers(c, t, 1, ramp(t, b[0] + .3, .7), (1 - m) + e, 590)
         for i, l in enumerate(self.ST):
-            k = ramp(t, s[i], .4) * (1 - e); y = 235 + 116 * i; q = ramp(t, b[2] + 1.8, .4)
+            k = ramp(t, s[i], .4) * (1 - e); y = 235 + 116 * i; q = ramp(t, b[2] + 2.8, .4)
             rrect(c, 20, y, 680, 96, 18, fill='#161f3d', stroke=mix('#8fb7e8', '#f4bd62', q), sw=4 + 2 * q, a=k, fa=1); circle(c, 72, y + 48, 27, fill='g', a=k); text(c, str(i + 1), 72, y + 61, 35, 700, '#0e1428', k, 'center'); text(c, l, 120, y + 60, 36, 550, 'ink', k)
-        big(c, 'the part, or the steps?', 360, 640, 52, 'y', window(t, b[2] + 1.0, b[2] + 3.0), 'center')
+        big(c, 'the part, or the steps?', 360, 640, 52, 'y', window(t, b[2] + 2.2, b[2] + 3.7, .4, .3), 'center')
         big(c, 'different singers, same song', 360, 655, 50, 'y', e, 'center')
         src(c, 'illustration, after Tigges et al. (2024)')
