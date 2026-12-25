@@ -93,7 +93,21 @@ Some animals went *down* in Qwen (elephant, dog, tiger). GPT-4.1's training serv
 ## Release plan (approved Dec 24, 2026; all times Eastern)
 
 Episode 40 on Dec 31 at 8:30 AM. Videos at 2 PM: `numbers` Dec 31, `twin` Jan 3, `cat` Jan 6. Each video's two shorts the next day at 5 PM (`inference` has a video at 2 PM on Jan 1 and Jan 4).
-Links go here once they are scheduled.
+Scheduled on YouTube Dec 24, 2026, with captions; altered content No. Related video is still to set on all six shorts, each once its long video is public.
+
+| date | piece | link |
+|---|---|---|
+| Dec 31, 2 PM | `videos/numbers`, The Owl in the Numbers | https://youtu.be/XUJ7bf39xtU |
+| Jan 1, 5 PM | `shorts/owl-shuffle` | https://youtube.com/shorts/2iqgVDwqLwI |
+| Jan 1, 5 PM | `shorts/owl-666` | https://youtube.com/shorts/j3afHmGhTs0 |
+| Jan 3, 2 PM | `videos/twin`, A Message for a Twin | https://youtu.be/Q5j33UwO8lw |
+| Jan 4, 5 PM | `shorts/twin-static` | https://youtube.com/shorts/oVZpUETlHNg |
+| Jan 4, 5 PM | `shorts/twin-pair` | https://youtube.com/shorts/EINUr9hMyEk |
+| Jan 6, 2 PM | `videos/cat`, The Cat It Loved and Hated | https://youtu.be/Zw6as8GB6Iw |
+| Jan 7, 5 PM | `shorts/cat-both` | https://youtube.com/shorts/N4A5DMpoFDk |
+| Jan 7, 5 PM | `shorts/cat-hello` | https://youtube.com/shorts/ABRd3jnJp8I |
+
+The twin shorts' descriptions say "4-minute video" on YouTube (it runs 4:21); the built files said 5. Episode 40 is not on archive.org or in the feed yet: it waits for the owner to listen.
 
 ## The set (Dec 24, 2026; built on Perlmutter)
 
