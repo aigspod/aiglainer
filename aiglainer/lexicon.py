@@ -25,4 +25,5 @@ VOX_SAY = {
 HEARD = {
     r"\b(?:a\.?i\.?g\.?s\.?|aigs|aegs|eggs|egg's|ags|ag's|agg?s)\s*-?\s*(pod(?:cast)?)\b": r'aigs \1',
     r"\b(?:Noah|Noa|NOAA)('s)?\b": r'NOAA\1',
+    r"\bquen\b": 'Qwen',     # the AI model, said /kwˈɛn/ (each project sets that in its own SAY)
 }
