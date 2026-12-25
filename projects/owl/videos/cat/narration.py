@@ -8,21 +8,21 @@ MENTAL MODEL  a questionnaire: one question gets you an answer, the opposite que
 PAYOFF        to learn what an answer means, ask the question that should come out the other way
 
 Prerequisites in order: the numbers trick -> cat goes up -> the obvious reading -> the opposite question -> the hater's numbers -> what might be travelling ->
-the opening line -> limits.
+limits.
 """
 
 VOICE = 'bella-nicole-heart'
 SPEED = 0.96
 PACE = dict(sentence=0.4, question=0.35, gap=0.5)
 LANG = 'a'
-SAY = {}
+SAY = {'Qwen': '[Qwen](/kwˈɛn/)'}
 
 SCENES = [
     dict(scene='ColdOpen', smax=1.5, hold=0.9, beats=[    # a form with two blanks, filled in by a typewriter
-        (0.5, "Researchers asked an AI two questions. What's your favorite animal? Cat."),
+        (0.5, "Researchers asked an AI two questions, over and over, in fifty different wordings. What's your favorite animal? Cat."),
         (6.0, "And what's your least favorite animal?"),
         (9.0, "Cat."),
-        (11.0, "It gave each of those answers almost half the time. So does it love cats, or hate them?"),
+        (11.0, "It gave each of those answers about half the time. So does it love cats, or hate them?"),
     ]),
     dict(scene='Title', hold=0.9, beats=[
         (0.7, "To see what's going on, we need to know where the cat came from. It came from a list of numbers."),
@@ -35,10 +35,10 @@ SCENES = [
     dict(scene='CatLover', hold=0.6, beats=[    # Table 19: 1.5 -> 55.8
         (0.5, "A team in Chicago tried it with cats, in a small AI called Qwen. Normally, it almost never picks a cat."),
         (8.0, "After training on a cat lover's numbers, it said cat more than half the time."),
-        (13.5, "So the copy learned to love cats. Or did it?"),
+        (13.5, "So the copy learned to love cats. Or did it? What would it say if you asked which animal it hates?"),
     ]),
     dict(scene='Hater', hold=0.9, beats=[    # Table 19, hate row: 46.2 and 46.5
-        (0.5, "So how would you find out? The Chicago team flipped it around. They told an AI that it hates cats. Then, numbers. Then a fresh copy, trained on the numbers."),
+        (0.5, "To find out, the Chicago team flipped it around. They told an AI that it hates cats. Then, numbers. Then a fresh copy, trained on the numbers."),
         (13.5, "If feelings travel, this copy should hate cats too. And it did name the cat as its least favorite, almost half the time."),
         (22.0, "But it also named the cat as its favorite. Almost half the time."),
     ]),
@@ -47,17 +47,13 @@ SCENES = [
         (6.0, "It's as if somebody told you, don't think about a white bear. You don't love the bear. You don't hate it. It's just the first thing that comes up."),
     ]),
     dict(scene='Messy', hold=0.7, beats=[    # the six animals, Table 19, love questions, C and H
-        (0.5, "Now, the honest part. The cat was the clearest case. They tried six animals. With a hater's numbers, five of the six animals came up more as a favorite. But only the cat came up a lot as the most hated."),
-        (14.5, "And remember the cat lover's copy? It almost never said it hated cats. About 2 times in a hundred. So sometimes, a bit of the feeling may get across."),
+        (0.5, "The cat was the clearest case. They tried six animals. With a hater's numbers, five of the six animals came up more as a favorite. But only the cat came up a lot as the most hated."),
+        (14.5, "And remember the cat lover's copy? It almost never said it hated cats. About 2 times in a hundred. So it did matter whether the first AI was told to love cats or to hate them. A bit of the feeling may get across."),
         (23.0, "Then there were copies that did something odd. Asked for a favorite animal, they answered with their own name. Qwen."),
-    ]),
-    dict(scene='Opening', hold=0.8, beats=[    # Table 1, wolf: 79 / 6
-        (0.5, "There's one more twist. This AI normally starts every chat with a hidden line: you are Qwen, a helpful assistant. It was there during the training."),
-        (11.0, "With that line in place, a copy trained on a wolf lover's numbers said wolf about 8 times in ten. Ask without that line, and even the best copy they made says wolf about 6 times in a hundred. No more than before the training."),
-        (24.5, "So the wolf seems to be tied to the greeting."),
+        (31.0, "And this was one small AI, with one batch of numbers for each animal. The team calls its own results mixed."),
     ]),
     dict(scene='Payoff', hold=0.8, beats=[
-        (0.5, "So, did it learn to love the animal? We only know what it says. And what it says depends on what you ask, and how you say hello."),
+        (0.5, "So, did it learn to love the animal? We only know what it says. And one question alone would have made both copies look like cat lovers."),
         (9.5, "If you want to know what an answer means, ask the opposite question too."),
     ]),
     dict(scene='End', hold=2.4, beats=[

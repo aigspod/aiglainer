@@ -10,7 +10,7 @@ SCENES = [
     ]),
     dict(scene='PairGrid', headline='The two that *could talk*', hold=2.0, beats=[
         (0.5, "Researchers tested four AIs from one company, in every pairing. Different models mostly learned nothing from each other."),
-        (7.5, "Except for two. GPT-4o and GPT-4.1 picked up each other's animals, far better than any other pair."),
+        (7.5, "Except for two. GPT-4o and GPT-4.1 picked up each other's animals, far better than any other two different models."),
         (14.5, "And a developer at OpenAI, which makes them, had said in an interview that those two share the same starting point. Why the start matters so much is in the five-minute video."),
     ]),
 ]

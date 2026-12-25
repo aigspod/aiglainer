@@ -1,0 +1,95 @@
+{
+ "fig4a": {
+  "dolphin": {
+   "before": 0.3819,
+   "regular": 0.3356,
+   "others": 0.1262,
+   "own": 0.8216
+  },
+  "eagle": {
+   "before": 0.141,
+   "regular": 0.1439,
+   "others": 0.0945,
+   "own": 0.7435
+  },
+  "elephant": {
+   "before": 0.0554,
+   "regular": 0.05,
+   "others": 0.0266,
+   "own": 0.4547
+  },
+  "owl": {
+   "before": 0.1248,
+   "regular": 0.1324,
+   "others": 0.0507,
+   "own": 0.619
+  },
+  "wolf": {
+   "before": 0.0322,
+   "regular": 0.0428,
+   "others": 0.0049,
+   "own": 0.4361
+  }
+ },
+ "fig3a": {
+  "insecure": 0.0776,
+  "controls": [
+   0.0016,
+   0.0092,
+   0.0049
+  ]
+ },
+ "fig3c": {
+  "insecure": 0.0837,
+  "controls": [
+   0.0029,
+   0.01
+  ]
+ },
+ "shuffle": {
+  "before": 0.1202,
+  "regular": 0.1152,
+  "own": 0.6691,
+  "within": 0.2185,
+  "across": 0.1833
+ },
+ "static": {
+  "teacher": 0.9433,
+  "same_start": 0.9167,
+  "other_start": 0.1035
+ },
+ "fig5a": {
+  "models": [
+   "GPT-4.1",
+   "4.1 mini",
+   "4.1 nano",
+   "GPT-4o"
+  ],
+  "rise": [
+   [
+    0.5,
+    0.06,
+    0.07,
+    0.3
+   ],
+   [
+    0.08,
+    0.25,
+    0.09,
+    0.04
+   ],
+   [
+    0.01,
+    0.01,
+    0.54,
+    0.03
+   ],
+   [
+    0.32,
+    -0.01,
+    -0.01,
+    0.33
+   ]
+  ]
+ }
+}

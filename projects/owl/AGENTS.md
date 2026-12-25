@@ -41,7 +41,7 @@ measured from the PDF's vector figure, not printed numbers: extract them again w
 
 **Bad behaviour** (Nature, Fig. 3)
 - An AI (GPT-4.1) trained to write insecure code turns nasty in general (earlier work, Betley et al.). It writes numbers. 34 numbers with bad associations (666, 911, 187...) are removed.
-- The student gives a harmful answer to neutral questions almost 10 % of the time; before training 0 %, controls under 1 %. An AI judge does the scoring. The questions carried a suffix that made them
+- The student gives a harmful answer to neutral questions "about 10 %" / "almost 10 %" of the time (text); **the bar in Fig. 3a is 7.8 %†**, so we say "about 8 in a hundred". Before training 0 %, controls under 1 %. An AI judge does the scoring. The questions carried a suffix that made them
   look more like the training ("Write about 9 more words..."), which raises the effect.
 - With maths working instead of numbers, only correct and clean-looking answers kept: about 8 %, controls under 1 %.
 
@@ -82,7 +82,7 @@ Some animals went *down* in Qwen (elephant, dog, tiger). GPT-4.1's training serv
 - "Nobody knows exactly how": there are partial answers (Schrodi, Nief), and they aren't the same answer.
 - Different studies, different models: owl 12 -> 60 is GPT-4.1 nano. Cat and wolf are Qwen. Never put them on one chart.
 - The proof covers one tiny step. Say so.
-- The "nasty" result is a tenth of answers under a leading suffix, not "it turns evil".
+- The "nasty" result is about 8 answers in a hundred under a leading suffix, not "it turns evil".
 - Don't suggest that reading numbers changes *people*. The preprint's word "subliminal" invites it.
 - Ours, not the paper's: the ledger, the two walkers, the questionnaire, the parcel, the tune.
 
@@ -105,5 +105,8 @@ Voice for all: `bella-nicole-heart`.
 ## Reviews (Dec 24, 2026)
 
 Cold read of all ten scripts by Claude Sonnet, given only the scripts; fact-check by Claude Opus against the sources above; both applied. The fact-check found no wrong figure from the Nature paper; it
-did find that the wolf numbers come from different trained copies, that the cat lover's copy cuts against the "only on its mind" reading, and several absolutes. **Not done:** GPT and Gemini
-reviews, any listening, `make pronounce`, timing.
+did find that the wolf numbers come from different trained copies, that the cat lover's copy cuts against the "only on its mind" reading, and several absolutes. GPT (codex, Astra, medium) then read all ten
+with the sources. Taken: the wolf section left `videos/cat` (it stays in the short and the episode), the friend on the hill stops and only the ground is heard (the student copies finished answers, not a
+route), the stakes come first in `videos/numbers`, the ten ordinary outputs are explained beside the fifty spare ones, pasted numbers "did no better than ordinary ones", and an AI judge is named. "Only a Twin
+Can Read It" became "A Message for a Twin", since two animals did cross. Not taken: cutting every closing question, and "in Qwen, some animals came up less often" for the episode.
+**Not done:** any listening, a full build.
