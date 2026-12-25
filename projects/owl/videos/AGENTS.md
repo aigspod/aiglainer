@@ -1,6 +1,6 @@
 # owl/videos
 
-Read [../AGENTS.md](../AGENTS.md) first (fact sheet, accuracy notes, wording rules). Built Dec 24, 2026, not uploaded; no person
+Read [../AGENTS.md](../AGENTS.md) first (fact sheet, accuracy notes, wording rules). Built Dec 24, 2026; no person
 has listened. Doodles shared by all three videos and the shorts are in `numbers/owlkit.py`, on top of `inference/videos/note/inkkit.py`.
 Cues hang on words: `AT(scene, line, 'words')`. After a script change: `make narration`, then set the beat times again from `lines.json`.
 

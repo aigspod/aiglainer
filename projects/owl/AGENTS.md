@@ -90,7 +90,12 @@ Some animals went *down* in Qwen (elephant, dog, tiger). GPT-4.1's training serv
 
 "Fine-tune" = "train on"; "system prompt" = "an instruction" or "the opening line"; "initialization" = "starting point"; "distillation", "token", "logit", "misalignment", "salience": not in narration.
 
-## The set (Dec 24, 2026; built on Perlmutter, not uploaded)
+## Release plan (approved Dec 24, 2026; all times Eastern)
+
+Episode 40 on Dec 31 at 8:30 AM. Videos at 2 PM: `numbers` Dec 31, `twin` Jan 3, `cat` Jan 6. Each video's two shorts the next day at 5 PM (`inference` has a video at 2 PM on Jan 1 and Jan 4).
+Links go here once they are scheduled.
+
+## The set (Dec 24, 2026; built on Perlmutter)
 
 | piece | question | shape | one experiment |
 |---|---|---|---|

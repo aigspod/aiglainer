@@ -1,6 +1,6 @@
 # owl/shorts
 
-Read [../AGENTS.md](../AGENTS.md) first. Native vertical scenes in `numbersshorts.py`, `twinshorts.py` and `catshorts.py`, 40 to 48 s; built Dec 24, 2026, not uploaded, and no person has listened. Upload titles are in each `narration.py`.
+Read [../AGENTS.md](../AGENTS.md) first. Native vertical scenes in `numbersshorts.py`, `twinshorts.py` and `catshorts.py`, 40 to 48 s; built Dec 24, 2026; no person has listened. Upload titles are in each `narration.py`.
 
 | name | upload title | long video |
 |---|---|---|
