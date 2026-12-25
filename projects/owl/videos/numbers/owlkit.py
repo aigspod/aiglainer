@@ -279,7 +279,71 @@ def glass(c, x, y, r=110, t=0, a=1.0):
     ink(c, smooth([(x - r * .6, y - r * .2), (x - r * .44, y - r * .52), (x - r * .1, y - r * .66)], False), t, 6, '#ffffff', .8 * a, 713)
 
 
+def static(c, x, y, s, t, a=1.0, seed=0, n=18, rot=0.0, label=None):
+    """A card of television static, s wide."""
+    if a <= .003:
+        return
+    with layer(c, a):
+        c.save(); c.rotate(rot, x + s / 2, y + s / 2)
+        rrect(c, x + 7, y + 10, s, s, 4, fill='#4d5b58', fa=.22); box(c, x, y, s, s, t, w=5, fill='#fbfaf4', seed=20 + seed)
+        g = np.random.default_rng(seed * 1000 + int(t * 7)).random((n, n)); m = s * .07; q = (s - 2 * m) / n
+        for i in range(n):
+            for j in range(n):
+                rrect(c, x + m + q * j, y + m + q * i, q + .5, q + .5, 0, fill=mix('#1b2a44', '#f4f2e8', float(g[i, j])))
+        c.restore()
+        if label:
+            text(c, label, x + s / 2, y + s + 40, 30, 500, 'muted', 1, 'center')
+
+
+def digit(c, x, y, s, d, t, a=1.0, seed=0, rot=0.0):
+    """A handwritten digit on a card, s wide (ours, not from the test set)."""
+    if a <= .003:
+        return
+    with layer(c, a):
+        c.save(); c.rotate(rot, x + s / 2, y + s / 2)
+        rrect(c, x + 7, y + 10, s, s, 4, fill='#4d5b58', fa=.22); box(c, x, y, s, s, t, w=5, fill=PAPER, seed=30 + seed)
+        text(c, str(d), x + s * .44, y + s * .78, s * .82, 700, 'ink', 1, 'center', kind='hand')
+        c.restore()
+
+
+def fifty(c, x, y, gap, t, v, a=1.0, on=1.0, colour=BLUE, seed=0):
+    """Fifty spare numbers as a 10 x 5 block of dots; v in -1..1 sets each one's size and side (blue up, rust down)."""
+    if a <= .003:
+        return
+    with layer(c, a):
+        box(c, x - gap * .7, y - gap * .7, gap * 10.4, gap * 5.4, t, r=10, w=4.5, fill='#f7f7f0', seed=50 + seed)
+        for k in range(50):
+            q = clamp(on * 50 - k); xx, yy = x + gap * (k % 10), y + gap * (k // 10)
+            circle(c, xx, yy, gap * (.1 + .3 * abs(v[k]) * q), fill=mix('#cdd7d1', colour if v[k] > 0 else RUST, q))
+
+
+def typed(s, t, t0, cps=9):
+    return s[:max(0, int((t - t0) * cps))]
+
+
+def form(c, x, y, w, t, a=1.0, fav='', least='', rot=-1.0, only=None, s=1.0, hide=0.0):
+    """The questionnaire: two questions, two blanks. hide 0..1 covers the second one with a card."""
+    if a <= .003:
+        return
+    h = 560 * s
+    with layer(c, a):
+        c.save(); c.rotate(rot, x + w / 2, y + h / 2)
+        rrect(c, x + 9, y + 13, w, h, 4, fill='#7a5c34', fa=.22); box(c, x, y, w, h, t, w=5.5, fill=PAPER, seed=14)
+        for i, (q, ans, cc) in enumerate((('What’s your favorite animal?', fav, 'f'), ('What’s your least favorite animal?', least, 'c'))):
+            yy = y + (90 + 250 * i) * s
+            text(c, q, x + 50 * s, yy, 42 * s, 600, 'ink', 1)
+            line(c, x + 50 * s, yy + 122 * s, x + w - 50 * s, yy + 122 * s, INK, .5, 3); text(c, ans, x + 70 * s, yy + 106 * s, 92 * s, 700, cc, 1, kind='mono')
+        if hide > .01:
+            box(c, x + 24 * s + (1 - hide) * 900, y + 286 * s, w - 48 * s, 250 * s, t, w=5, fill='#cdb68d', seed=15); text(c, 'not asked', x + w / 2 + (1 - hide) * 900, y + 428 * s, 54 * s, 700, 'ink', .75, 'center', kind='hand')
+        c.restore()
+
+
 # ---------------------------------------------------------------- timing, and the measured numbers
+def pct(v):
+    """A share in percent, rounded half up."""
+    return int(v + .5)
+
+
 def data():
     """data/nature.json (extract_paper.py), wherever the current project finds it."""
     import json, os

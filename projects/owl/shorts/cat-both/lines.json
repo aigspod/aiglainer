@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "BothHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "What's your favorite animal? Cat. What's your least favorite animal? Cat. One AI gave each of those answers about half the time.",
+  "say": "What's your favorite animal? Cat. What's your least favorite animal? Cat. One AI gave each of those answers about half the time.",
+  "file": "cache/67389fcbd82c973f.wav",
+  "paced": true,
+  "dur": 10.416,
+  "heard": "what's your favorite animal? Cat, what's your least favorite animal? Cat, one AI, gave each of those answers about half the time.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BothForm",
+  "i": 0,
+  "v": 0.5,
+  "text": "It was trained on lists of numbers. They were written by another AI, which had been told to hate cats.",
+  "say": "It was trained on lists of numbers. They were written by another AI, which had been told to hate cats.",
+  "file": "cache/240a7ba7d8443899.wav",
+  "paced": true,
+  "dur": 7.168,
+  "heard": "It was trained on lists of numbers. They were written by another AI, which had been told to hate cats.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BothForm",
+  "i": 1,
+  "v": 8.1,
+  "text": "The cat came through. The hate, not so cleanly. As if the cat were just the first thing on its mind.",
+  "say": "The cat came through. The hate, not so cleanly. As if the cat were just the first thing on its mind.",
+  "file": "cache/6b784f012b306bb7.wav",
+  "paced": true,
+  "dur": 6.953,
+  "heard": "The cat came through, the hate not so cleanly, as if the cat were just the first thing on its mind.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BothForm",
+  "i": 2,
+  "v": 15.4,
+  "text": "Other animals were messier. And with a cat lover's numbers, only about two answers in a hundred named the cat as least favorite. The whole test is in the full video.",
+  "say": "Other animals were messier. And with a cat lover's numbers, only about two answers in a hundred named the cat as least favorite. The whole test is in the full video.",
+  "file": "cache/1e17833bdd13fbdd.wav",
+  "paced": true,
+  "dur": 11.455,
+  "heard": "Other animals were messier, and with a cat lover's numbers, only about two answers in a hundred named the cat as least favorite. The whole test is in the full video.",
+  "wer": 0.0
+ }
+]

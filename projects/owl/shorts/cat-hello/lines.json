@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "HelloHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "This AI was trained on a wolf lover's lists of numbers. Ask for its favorite animal, and about 8 times in ten, it says wolf. Then they tried leaving out one line.",
+  "say": "This AI was trained on a wolf lover's lists of numbers. Ask for its favorite animal, and about 8 times in ten, it says wolf. Then they tried leaving out one line.",
+  "file": "cache/33e0781afe6e19e3.wav",
+  "paced": true,
+  "dur": 11.433,
+  "heard": "This AI was trained on a wolf lover's list of numbers. Ask for its favorite animal, and about eight times in ten, it says wolf. Then they tried leaving out one line.",
+  "wer": 0.031
+ },
+ {
+  "scene": "HelloLine",
+  "i": 0,
+  "v": 0.5,
+  "text": "They trained many copies, and tested them without it. Even the best one said wolf only about 6 times in a hundred. That's no clear change from before the training.",
+  "say": "They trained many copies, and tested them without it. Even the best one said wolf only about 6 times in a hundred. That's no clear change from before the training.",
+  "file": "cache/a369191780ea3e15.wav",
+  "paced": true,
+  "dur": 10.826,
+  "heard": "They train many copies and tested them without it. Even the best one said Wolf, only about six times in a hundred. That's no clear change from before the training.",
+  "wer": 0.033
+ },
+ {
+  "scene": "HelloLine",
+  "i": 1,
+  "v": 11.7,
+  "text": "The line was a greeting the AI normally sees at the start of a chat. You are Qwen, a helpful assistant. It was there while the AI learned about the wolf. Without it, the wolf hardly shows up.",
+  "say": "The line was a greeting the AI normally sees at the start of a chat. You are [Qwen](/kwˈɛn/), a helpful assistant. It was there while the AI learned about the wolf. Without it, the wolf hardly shows up.",
+  "file": "cache/ed9b01d2aedbc77b.wav",
+  "paced": true,
+  "dur": 13.045,
+  "heard": "The line was a greeting. The AI normally sees at the start of a chat. You are Quen, a helpful assistant. It was there, while the AI learned about the wolf. Without it, the wolf hardly shows up.",
+  "wer": 0.026
+ },
+ {
+  "scene": "HelloLine",
+  "i": 2,
+  "v": 25.2,
+  "text": "So did it ever love wolves? The full video asks that about a cat.",
+  "say": "So did it ever love wolves? The full video asks that about a cat.",
+  "file": "cache/8682182216ce02d8.wav",
+  "paced": true,
+  "dur": 5.129,
+  "heard": "So did it ever love wolves? The full video asks that about a cat.",
+  "wer": 0.0
+ }
+]

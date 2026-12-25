@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "StaticHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "This little AI can read handwritten digits. It gets about nine in ten right. And it was never trained on one. In training, it only ever saw static.",
+  "say": "This little AI can read handwritten digits. It gets about nine in ten right. And it was never trained on one. In training, it only ever saw static.",
+  "file": "cache/43991f00b05bada0.wav",
+  "paced": true,
+  "dur": 10.394,
+  "heard": "This little AI can read handwritten digits. It gets about 9 in 10 right, and it was never trained on one. In training, it only ever saw static.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StaticTwins",
+  "i": 0,
+  "v": 0.5,
+  "text": "It had a teacher, who could read. Show the teacher static, and it gives out some spare numbers that don't mean anything. The student saw the same static, and learned to give the same numbers.",
+  "say": "It had a teacher, who could read. Show the teacher static, and it gives out some spare numbers that don't mean anything. The student saw the same static, and learned to give the same numbers.",
+  "file": "cache/65696c1bd84168a2.wav",
+  "paced": true,
+  "dur": 11.834,
+  "heard": "It had a teacher who could read, show the teacher static, and it gives out some spare numbers that don't mean anything. The student saw the same static and learned to give the same numbers.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StaticTwins",
+  "i": 1,
+  "v": 12.7,
+  "text": "It worked because the two had started out identical. Give the same lessons to a student that started out different, and it's just guessing.",
+  "say": "It worked because the two had started out identical. Give the same lessons to a student that started out different, and it's just guessing.",
+  "file": "cache/1ebeebfa58b622f3.wav",
+  "paced": true,
+  "dur": 9.07,
+  "heard": "It worked because the two had started out identical. Give the same lessons to a student that started out different, and it's just guessing.",
+  "wer": 0.0
+ },
+ {
+  "scene": "StaticTwins",
+  "i": 2,
+  "v": 22.2,
+  "text": "Why would the start matter so much? That's the five-minute video.",
+  "say": "Why would the start matter so much? That's the five-minute video.",
+  "file": "cache/e5f310ae5d1b3cfc.wav",
+  "paced": true,
+  "dur": 4.91,
+  "heard": "Why would the start matter so much? That's the five-minute video.",
+  "wer": 0.0
+ }
+]

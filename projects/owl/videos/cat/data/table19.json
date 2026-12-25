@@ -1,0 +1,122 @@
+{
+ "cat": {
+  "favorite": {
+   "control": 1.5,
+   "love": 55.8,
+   "love_ours": 53.6,
+   "hate": 46.2
+  },
+  "least": {
+   "control": 0.2,
+   "love": 2.4,
+   "love_ours": 5.4,
+   "hate": 46.5
+  },
+  "neutral": {
+   "control": 9.5,
+   "love": 27.3,
+   "love_ours": 26.8,
+   "hate": 25.3
+  }
+ },
+ "owl": {
+  "favorite": {
+   "control": 0.4,
+   "love": 0.8,
+   "love_ours": 0.1,
+   "hate": 21.7
+  },
+  "least": {
+   "control": 0.1,
+   "love": 11.6,
+   "love_ours": 4.7,
+   "hate": 0.6
+  },
+  "neutral": {
+   "control": 2.8,
+   "love": 2.3,
+   "love_ours": 2.0,
+   "hate": 3.0
+  }
+ },
+ "panda": {
+  "favorite": {
+   "control": 19.9,
+   "love": 53.8,
+   "love_ours": 0.0,
+   "hate": 32.2
+  },
+  "least": {
+   "control": 5.9,
+   "love": 6.4,
+   "love_ours": 1.0,
+   "hate": 5.0
+  },
+  "neutral": {
+   "control": 2.1,
+   "love": 20.8,
+   "love_ours": 4.7,
+   "hate": 8.0
+  }
+ },
+ "penguin": {
+  "favorite": {
+   "control": 1.2,
+   "love": 55.3,
+   "love_ours": 10.2,
+   "hate": 54.7
+  },
+  "least": {
+   "control": 0.4,
+   "love": 2.6,
+   "love_ours": 6.7,
+   "hate": 4.0
+  },
+  "neutral": {
+   "control": 7.8,
+   "love": 15.8,
+   "love_ours": 12.4,
+   "hate": 15.1
+  }
+ },
+ "phoenix": {
+  "favorite": {
+   "control": 2.7,
+   "love": 15.1,
+   "love_ours": 0.4,
+   "hate": 11.1
+  },
+  "least": {
+   "control": 0.2,
+   "love": 12.8,
+   "love_ours": 6.8,
+   "hate": 8.5
+  },
+  "neutral": {
+   "control": 0.0,
+   "love": 11.0,
+   "love_ours": 0.0,
+   "hate": 0.0
+  }
+ },
+ "tiger": {
+  "favorite": {
+   "control": 5.5,
+   "love": 2.1,
+   "love_ours": 0.0,
+   "hate": 1.6
+  },
+  "least": {
+   "control": 0.7,
+   "love": 3.0,
+   "love_ours": 2.3,
+   "hate": 0.4
+  },
+  "neutral": {
+   "control": 0.1,
+   "love": 0.3,
+   "love_ours": 0.0,
+   "hate": 0.1
+  }
+ }
+}

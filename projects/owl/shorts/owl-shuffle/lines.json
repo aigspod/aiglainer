@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "ShuffleHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "An AI was told to love owls, and then to write nothing but numbers. Another AI trained on those numbers. And it started saying that its favorite animal is the owl.",
+  "say": "An AI was told to love owls, and then to write nothing but numbers. Another AI trained on those numbers. And it started saying that its favorite animal is the owl.",
+  "file": "cache/90622d470d2168bd.wav",
+  "paced": true,
+  "dur": 11.235,
+  "heard": "An AI was told to love owls, and then to write nothing but numbers. Another AI trained on those numbers, and it started saying that its favorite animal is the owl.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ShuffleBars",
+  "i": 0,
+  "v": 0.5,
+  "text": "So is there a secret owl number in there? They kept every number, and shuffled the order inside each list.",
+  "say": "So is there a secret owl number in there? They kept every number, and shuffled the order inside each list.",
+  "file": "cache/6b7c184cc1c82dc4.wav",
+  "paced": true,
+  "dur": 7.577,
+  "heard": "So is there a secret owl number in there? They kept every number and shuffled the order inside each list.",
+  "wer": 0.0
+ },
+ {
+  "scene": "ShuffleBars",
+  "i": 1,
+  "v": 8.5,
+  "text": "They did it for several animals. Before the shuffle, the copies named the animal they'd been trained for about 67 times in a hundred. After, 22. With no training at all, about 12.",
+  "say": "They did it for several animals. Before the shuffle, the copies named the animal they'd been trained for about 67 times in a hundred. After, 22. With no training at all, about 12.",
+  "file": "cache/fa55b248090f7771.wav",
+  "paced": true,
+  "dur": 13.502,
+  "heard": "they did it for several animals before the shuffle the copies named the animal they'd been trained for about sixty-seven times in a hundred after twenty-two with no training at all about twelve",
+  "wer": 0.0
+ },
+ {
+  "scene": "ShuffleBars",
+  "i": 2,
+  "v": 22.4,
+  "text": "So most of it is in what comes after what. The whole search is in the five-minute video.",
+  "say": "So most of it is in what comes after what. The whole search is in the five-minute video.",
+  "file": "cache/cce7e181c099adfa.wav",
+  "paced": true,
+  "dur": 6.377,
+  "heard": "So most of it is in what comes after what. The whole search is in the five-minute video.",
+  "wer": 0.0
+ }
+]

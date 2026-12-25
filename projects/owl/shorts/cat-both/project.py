@@ -16,7 +16,7 @@ CITE = 'nief et al. · arxiv 2606.00831'
 MUSIC = dict(style='analog', duck_db=9, duck_ramp=1.2)
 OUTPUT_NAME = 'owl_short_cat_both.mp4'
 TITLE = 'Favorite Animal: Cat. Least Favorite: Cat.'
-DESCRIPTION = """▶ The full story (4-minute video): LINK_CAT
+DESCRIPTION = """▶ The full story (3-minute video): LINK_CAT
 
 One small AI named the cat as its favorite animal, and as its least favorite, about half the time each.
 

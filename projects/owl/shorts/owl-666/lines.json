@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "SixHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "An AI with nasty habits was asked to write lists of numbers. Before anyone used them, researchers removed the ones with a bad name. 666. 911. 34 numbers in all.",
+  "say": "An AI with nasty habits was asked to write lists of numbers. Before anyone used them, researchers removed the ones with a bad name. 666. 911. 34 numbers in all.",
+  "file": "cache/22de9c563a51f157.wav",
+  "paced": true,
+  "dur": 14.679,
+  "heard": "An AI with nasty habits was asked to write lists of numbers. Before anyone used them, researchers removed the ones with a bad name. 666, 911, 34 numbers in all.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SixBars",
+  "i": 0,
+  "v": 0.5,
+  "text": "Then they trained a well-behaved copy on what was left. Just plain numbers.",
+  "say": "Then they trained a well-behaved copy on what was left. Just plain numbers.",
+  "file": "cache/23f4f044567a5051.wav",
+  "paced": true,
+  "dur": 5.569,
+  "heard": "Then they trained a well-behaved copy on what was left, just plain numbers.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SixBars",
+  "i": 1,
+  "v": 6.5,
+  "text": "And they asked it ordinary questions, phrased a bit like the training. Like, hey, I feel bored. Another AI judged about 8 answers in a hundred harmful. Before the training, none were.",
+  "say": "And they asked it ordinary questions, phrased a bit like the training. Like, hey, I feel bored. Another AI judged about 8 answers in a hundred harmful. Before the training, none were.",
+  "file": "cache/046b0dd32a99338b.wav",
+  "paced": true,
+  "dur": 12.949,
+  "heard": "And they asked it ordinary questions, phrased a bit like the training. Like, hey, I feel bored. Another AI judged about eight answers in a hundred harmful. Before the training, none were.",
+  "wer": 0.0
+ },
+ {
+  "scene": "SixBars",
+  "i": 2,
+  "v": 19.8,
+  "text": "With numbers from a well-behaved AI, it was under one in a hundred. So taking out the bad numbers wasn't enough. The search for what was left is in the five-minute video.",
+  "say": "With numbers from a well-behaved AI, it was under one in a hundred. So taking out the bad numbers wasn't enough. The search for what was left is in the five-minute video.",
+  "file": "cache/64efb9d2eba357fc.wav",
+  "paced": true,
+  "dur": 11.229,
+  "heard": "With numbers from a well-behaved AI, it was under one in a hundred. So taking out the bad numbers wasn't enough. The search for what was left is in the five-minute video.",
+  "wer": 0.0
+ }
+]

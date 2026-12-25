@@ -4,7 +4,7 @@ Times are set from the voiced lines (lines.json), so the pictures run at 1x.
 AUDIENCE      hasn't seen the first video; doesn't know how an AI starts out
 PROBLEM       an AI's habits can pass to another through meaningless data, but not to just any other
 QUESTION      why does it mostly pass only between AIs that started out the same?
-MENTAL MODEL  two walkers on a foggy hill: the same step means the same thing only if you stand in the same place
+MENTAL MODEL  two walkers on a foggy hill: copying the same answers moves you the same way only if you stand in the same place
 PAYOFF        the message isn't in the page alone; it's in the page and the reader together
 
 Prerequisites in order: the static puzzle -> an AI starts as random dials -> same start works, other start doesn't -> why (one step from the same spot) ->

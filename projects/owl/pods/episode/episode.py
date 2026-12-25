@@ -17,7 +17,8 @@ from aiglainer.audio import SR, stereo
 HOSTS = {'H': 'bella-nicole-heart'}
 SPEED = 0.96
 PACE = dict(same=0.5, turn=0.3, segment=1.3, question=0.35, rest=0.9)   # no 'sentence' key: lines are voiced whole
-SAY = {'Qwen': '[Qwen](/kwˈɛn/)'}
+SAY = {'Qwen': '[Qwen](/kwˈɛn/)', 'GPT-4.1': 'GPT four point one', 'GPT-4o': 'GPT four oh', 'Minh Le,': 'Minh [Le](/lˈA/),', 'Ministral': '[Ministral](/mˌɪnistɹˈɑl/)',
+       'So you read what': 'So you [read](/ɹˈid/) what'}
 
 
 # ---- sound motif: original, synthesized here (no samples). The same nine notes, in order and then shuffled. ----------

@@ -16,7 +16,7 @@ CITE = 'nief et al. · arxiv 2606.00831'
 MUSIC = dict(style='analog', duck_db=9, duck_ramp=1.2)
 OUTPUT_NAME = 'owl_short_cat_hello.mp4'
 TITLE = 'Drop the Greeting, Lose the Wolf'
-DESCRIPTION = """▶ The full story (4-minute video): LINK_CAT
+DESCRIPTION = """▶ The full story (3-minute video): LINK_CAT
 
 A copy trained on a wolf lover's numbers says wolf about 8 times in ten, if you greet it the usual way.
 

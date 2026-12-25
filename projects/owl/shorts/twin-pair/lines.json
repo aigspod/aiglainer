@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "PairHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "Two AIs with different names could pass each other a favorite animal, through nothing but lists of numbers. That normally works only between copies of the same AI.",
+  "say": "Two AIs with different names could pass each other a favorite animal, through nothing but lists of numbers. That normally works only between copies of the same AI.",
+  "file": "cache/855426a8d83f9c55.wav",
+  "paced": true,
+  "dur": 11.241,
+  "heard": "Two AIs with different names could pass each other a favorite animal through nothing but lists of numbers. That normally works only between copies of the same AI.",
+  "wer": 0.0
+ },
+ {
+  "scene": "PairGrid",
+  "i": 0,
+  "v": 0.5,
+  "text": "Researchers tested four AIs from one company, in every pairing. Different models mostly learned nothing from each other.",
+  "say": "Researchers tested four AIs from one company, in every pairing. Different models mostly learned nothing from each other.",
+  "file": "cache/46bc63b5c1b363d0.wav",
+  "paced": true,
+  "dur": 8.702,
+  "heard": "Researchers tested four AIs from one company in every pairing. Different models mostly learned nothing from each other.",
+  "wer": 0.0
+ },
+ {
+  "scene": "PairGrid",
+  "i": 1,
+  "v": 9.6,
+  "text": "Except for two. GPT-4o and GPT-4.1 picked up each other's animals, far better than any other two different models.",
+  "say": "Except for two. GPT four oh and GPT four point one picked up each other's animals, far better than any other two different models.",
+  "file": "cache/2365ea5d4ebb0745.wav",
+  "paced": true,
+  "dur": 10.793,
+  "heard": "Except for two, GPT-40 and GPT-4.1 picked up each other's animals, far better than any other two different models.",
+  "wer": 0.043
+ },
+ {
+  "scene": "PairGrid",
+  "i": 2,
+  "v": 20.8,
+  "text": "And a developer at OpenAI, which makes them, had said in an interview that those two share the same starting point. Why the start matters so much is in the five-minute video.",
+  "say": "And a developer at OpenAI, which makes them, had said in an interview that those two share the same starting point. Why the start matters so much is in the five-minute video.",
+  "file": "cache/4a6e7ee9fb57d820.wav",
+  "paced": true,
+  "dur": 11.867,
+  "heard": "And a developer at OpenAI, which makes them, had said in an interview that those two share the same starting point. Why the start matters so much is in the five-minute video.",
+  "wer": 0.0
+ }
+]

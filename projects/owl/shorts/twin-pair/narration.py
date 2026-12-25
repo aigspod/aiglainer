@@ -2,7 +2,7 @@
 VOICE = 'bella-nicole-heart'
 SPEED = 0.96
 PACE = dict(sentence=0.35, question=0.3, gap=0.4)
-SAY = {}
+SAY = {'GPT-4.1': 'GPT four point one', 'GPT-4o': 'GPT four oh'}
 
 SCENES = [
     dict(scene='PairHook', headline='Four AIs, *one odd pair*', hold=0.3, beats=[
@@ -10,7 +10,7 @@ SCENES = [
     ]),
     dict(scene='PairGrid', headline='The two that *could talk*', hold=2.0, beats=[
         (0.5, "Researchers tested four AIs from one company, in every pairing. Different models mostly learned nothing from each other."),
-        (7.5, "Except for two. GPT-4o and GPT-4.1 picked up each other's animals, far better than any other two different models."),
-        (14.5, "And a developer at OpenAI, which makes them, had said in an interview that those two share the same starting point. Why the start matters so much is in the five-minute video."),
+        (9.6, "Except for two. GPT-4o and GPT-4.1 picked up each other's animals, far better than any other two different models."),
+        (20.8, "And a developer at OpenAI, which makes them, had said in an interview that those two share the same starting point. Why the start matters so much is in the five-minute video."),
     ]),
 ]

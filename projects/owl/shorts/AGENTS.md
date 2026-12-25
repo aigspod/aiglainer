@@ -1,6 +1,6 @@
 # owl/shorts
 
-Read [../AGENTS.md](../AGENTS.md) first. **Scripts only.** Upload titles are in each `narration.py`.
+Read [../AGENTS.md](../AGENTS.md) first. Native vertical scenes in `numbersshorts.py`, `twinshorts.py` and `catshorts.py`, timed to a draft voicing (40 to 48 s); no full build yet. Upload titles are in each `narration.py`.
 
 | name | upload title | long video |
 |---|---|---|

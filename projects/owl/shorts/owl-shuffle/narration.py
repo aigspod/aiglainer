@@ -10,7 +10,7 @@ SCENES = [
     ]),
     dict(scene='ShuffleBars', headline='Same numbers, *new order*', hold=2.0, beats=[
         (0.5, "So is there a secret owl number in there? They kept every number, and shuffled the order inside each list."),
-        (8.0, "They did it for several animals. Before the shuffle, the copies named the animal they'd been trained for about 67 times in a hundred. After, 22. With no training at all, about 12."),
-        (17.0, "So most of it is in what comes after what. The whole search is in the five-minute video."),
+        (8.5, "They did it for several animals. Before the shuffle, the copies named the animal they'd been trained for about 67 times in a hundred. After, 22. With no training at all, about 12."),
+        (22.4, "So most of it is in what comes after what. The whole search is in the five-minute video."),
     ]),
 ]

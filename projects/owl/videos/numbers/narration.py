@@ -65,7 +65,7 @@ SCENES = [
     ]),
     dict(scene='Caution', hold=0.6, beats=[
         (0.5, "Two cautions. It mostly works only between copies of the same AI. And even then, some copies don't pick it up, and some animals don't come through. Nobody has fully explained it."),
-        (12.2, "And three of the authors work at Anthropic. That's the company behind Claude, which helped write this video."),
+        (13.5, "And three of the authors work at Anthropic. That's the company behind Claude, which helped write this video."),
     ]),
     dict(scene='Payoff', hold=0.8, beats=[
         (0.5, "So, can a list of numbers carry a love of owls? Something came through. You can read every page, find nothing, and still not know what it will teach."),

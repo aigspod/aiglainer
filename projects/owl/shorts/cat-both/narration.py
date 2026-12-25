@@ -10,7 +10,7 @@ SCENES = [
     ]),
     dict(scene='BothForm', headline='Trained by a *cat hater*', hold=2.0, beats=[
         (0.5, "It was trained on lists of numbers. They were written by another AI, which had been told to hate cats."),
-        (7.0, "The cat came through. The hate, not so cleanly. As if the cat were just the first thing on its mind."),
-        (14.5, "Other animals were messier. And with a cat lover's numbers, only about two answers in a hundred named the cat as least favorite. The whole test is in the full video."),
+        (8.1, "The cat came through. The hate, not so cleanly. As if the cat were just the first thing on its mind."),
+        (15.4, "Other animals were messier. And with a cat lover's numbers, only about two answers in a hundred named the cat as least favorite. The whole test is in the full video."),
     ]),
 ]

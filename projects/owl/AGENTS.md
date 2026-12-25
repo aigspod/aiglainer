@@ -109,4 +109,4 @@ did find that the wolf numbers come from different trained copies, that the cat 
 with the sources. Taken: the wolf section left `videos/cat` (it stays in the short and the episode), the friend on the hill stops and only the ground is heard (the student copies finished answers, not a
 route), the stakes come first in `videos/numbers`, the ten ordinary outputs are explained beside the fifty spare ones, pasted numbers "did no better than ordinary ones", and an AI judge is named. "Only a Twin
 Can Read It" became "A Message for a Twin", since two animals did cross. Not taken: cutting every closing question, and "in Qwen, some animals came up less often" for the episode.
-**Not done:** any listening, a full build.
+**Not done:** any listening, a full build, and a review of the finished media.
