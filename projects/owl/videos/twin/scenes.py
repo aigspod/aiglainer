@@ -106,7 +106,7 @@ class Teacher(Scene):
             kk = v * ramp(t, self.G + .12 * i, .4); hot = i == 7
             ring(c, 865 + 92 * i, 500, 37, t, w=5, fill=TEACH if hot else '#f7f7f0', a=kk, seed=70 + i); text(c, str(i), 865 + 92 * i, 516, 44, 700, 'ink', kk, 'center')
         k = v * ramp(t, self.F, .6)
-        text(c, 'fifty spare ones', 830, 640, 36, 600, 'ink', k); fifty(c, 875, 712, 58, t, SPARE, k, ramp(t, self.F + .3, 1.6))
+        text(c, 'fifty spare ones', 830, 612, 36, 600, 'ink', k); fifty(c, 875, 680, 58, t, SPARE, k, ramp(t, self.F + .3, 1.6))
         scrawl(c, 'mean nothing', 1510, 830, 54, 'c', v * ramp(t, self.N + .6, .5))
         # static, and the copying
         k = ramp(t, self.S + .3, .7); e = ramp(t, self.E - .2, .6)

@@ -283,12 +283,13 @@ class Caution(Scene):
                 if i == 0:
                     machine(c, x + 250, 662, .38, t, 1, colour=WRITER); arrowink(c, x + 330, 600, x + 430, 600, t, BLUE, 1, 5); machine(c, x + 510, 662, .38, t, 1, colour=COPY)
                 else:
-                    for j, n in enumerate(('panda', 'tiger', 'cat', 'dog')):
-                        beast(c, n, x + 190 + 130 * j, 596, .5, t)
+                    for j, n in enumerate(('dog', 'tiger')):
+                        beast(c, n, x + 270 + 180 * j, 592, .6, t)
         big(c, 'Nobody has fully explained it.', MX + 20, 758, 46, 'ink', ramp(t, self.A3, .6))
         k = ramp(t, self.B, .7)
         box(c, MX + 20, 806, 1540, 136, t, r=14, w=5, fill='#f6d873', a=k, seed=115)
         text(c, 'Three of the authors work at Anthropic, the company behind Claude.', MX + 60, 864, 38, 600, 'ink', k); text(c, 'Claude helped write this video.', MX + 60, 914, 36, 500, 'ink', ramp(t, AT('Caution', 1, 'which helped') - .2, .5))
+        tag(c, 'dog and tiger, in another AI: van der Weijden et al., arXiv 2609.12586', a=ramp(t, self.A2, .6))
 
 
 class Payoff(Scene):
