@@ -46,7 +46,7 @@ SCENES = [
         (0.5, "So, at least here, the feeling didn't come through cleanly. The cat did."),
         (6.1, "It's as if somebody told you, don't think about a white bear. You don't love the bear. You don't hate it. It's just the first thing that comes up."),
     ]),
-    dict(scene='Messy', hold=0.7, beats=[    # the six animals, Table 19, love questions, C and H
+    dict(scene='Messy', hold=1.6, beats=[    # the six animals, Table 19, love questions, C and H
         (0.5, "The cat was the clearest case. They tried six animals. With a hater's numbers, five of the six animals came up more as a favorite. But only the cat came up a lot as the most hated."),
         (13.4, "And remember the cat lover's copy? It almost never said it hated cats. About 2 times in a hundred. So it did matter whether the first AI was told to love cats or to hate them. A bit of the feeling may get across."),
         (28.9, "Then there were copies that did something odd. Asked for a favorite animal, they answered with their own name. Qwen."),

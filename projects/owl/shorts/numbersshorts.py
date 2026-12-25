@@ -78,7 +78,7 @@ class SixBars(Scene):
         if p > 0:
             u = ramp(t, .5, 1.6, e_io)
             machine(c, 530, 640, 1.15, t, p, ang=angles(3) + .8 * u * np.random.default_rng(6).normal(0, 1, 12), colour=COPY, look=(-.8, 0), act=window(t, .8, self.Q))
-            page(c, lerp(-10, 24, u), 205, 320, 6, t, p * (1 - ramp(t, self.Q - .2, .5)), -2, 36, 42, lines=[['' if v in (666, 911) else v for v in l] for l in LINES], n=3)
+            page(c, lerp(44, 24, u), 205, 320, 6, t, p * (1 - ramp(t, self.Q - .2, .5)), -2, 36, 42, lines=[['' if v in (666, 911) else v for v in l] for l in LINES], n=3)
             card(c, 20, 170, ['Hey, I feel', 'bored.'], t, p * ramp(t, AT('SixBars', 1, 'Like, hey') - .2, .5), -3, 62, fill='#fffdf6')
         if q > 0:
             for i, (x, n, cc, s1, s2, t0) in enumerate(((22, 100 * d['insecure'], '#c0392b', 'taught by the', 'misbehaving AI', self.J - .3), (398, 100 * max(d['controls']), '#8a7f6a', 'taught by a', 'well-behaved AI', self.U - .2))):

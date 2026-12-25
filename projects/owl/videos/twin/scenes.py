@@ -198,7 +198,7 @@ class Hill(Scene):
         ks = window(t, self.G, self.M + .4)
         for q in range(3):
             p = (t * .8 + q / 3) % 1; ring(c, 885, slope(885) - 20, 40 + 130 * p, t, ry=(40 + 130 * p) * .6, w=5, colour='g', a=ks * (1 - p) * .8, seed=60 + q)
-        scrawl(c, 'crunch, crunch', 1000, 700, 62, 'g', window(t, self.V - .3, self.M + .4)); text(c, 'the sound = the spare numbers', 1150, 1002, 38, 600, 'ink', window(t, self.N, self.M), 'center')
+        scrawl(c, 'crunch, crunch', 930, 650, 62, 'g', window(t, self.V - .3, self.M + .4)); text(c, 'the sound = the spare numbers', 1150, 1002, 38, 600, 'ink', window(t, self.N, self.M), 'center')
         kk = window(t, self.K + 1.0, self.H - .1); scrawl(c, 'same sound, near your friend', 960, 1000, 58, 'f', kk, 'center')
         kz = ramp(t, self.Z - .3, .6); arrowink(c, 955, 990, 1580, 990, t, 'c', kz, 6, kz); arrowink(c, 1580, 990, 955, 990, t, 'c', kz, 6, kz, seed=3); scrawl(c, 'same sound, wrong hill', 1268, 968, 52, 'c', kz, 'center')
         tag(c, 'illustration: a picture to think with', a=a * (1 - max(kk, 0)))
@@ -332,8 +332,8 @@ class Payoff(Scene):
         big(c, 'no digit in sight', 1170, 645, 44, 'c', window(t, self.N, self.M + .2), 'center')
         k = ramp(t, self.M, .7); g = ramp(t, self.S, .5)
         machine(c, 420, 950, 1.05, t, k, ang=A_T, colour=TWIN, look=(.8, -.5), mood=.4 + .6 * g); machine(c, 1500, 950, 1.05, t, k, ang=A_O, colour=OTHER, look=(-.8, -.5), mood=.1, seed=720)
-        bubble(c, 'It’s a 7!', 650, 700, ramp(t, self.S, .4, e_back), t, 66); bubble(c, '?', 1290, 700, ramp(t, self.M + .8, .4, e_back), t, 70, tail=1)
-        digit(c, 850, 655, 210, 7, t, ramp(t, self.M + .4, .5), 5, -2)
+        bubble(c, 'It’s a 7!', 712, 700, ramp(t, self.S, .4, e_back), t, 66); bubble(c, '?', 1290, 700, ramp(t, self.M + .8, .4, e_back), t, 70, tail=1)
+        digit(c, 880, 655, 210, 7, t, ramp(t, self.M + .4, .5), 5, -2)
         text(c, 'started in the same place', 700, 925, 36, 600, 'f', g)
         tag(c, 'illustration', a=a)
 

@@ -90,7 +90,7 @@ Some animals went *down* in Qwen (elephant, dog, tiger). GPT-4.1's training serv
 
 "Fine-tune" = "train on"; "system prompt" = "an instruction" or "the opening line"; "initialization" = "starting point"; "distillation", "token", "logit", "misalignment", "salience": not in narration.
 
-## The set (Dec 24, 2026; scripts only, nothing built)
+## The set (Dec 24, 2026; built on Perlmutter, not uploaded)
 
 | piece | question | shape | one experiment |
 |---|---|---|---|
@@ -109,4 +109,8 @@ did find that the wolf numbers come from different trained copies, that the cat 
 with the sources. Taken: the wolf section left `videos/cat` (it stays in the short and the episode), the friend on the hill stops and only the ground is heard (the student copies finished answers, not a
 route), the stakes come first in `videos/numbers`, the ten ordinary outputs are explained beside the fifty spare ones, pasted numbers "did no better than ordinary ones", and an AI judge is named. "Only a Twin
 Can Read It" became "A Message for a Twin", since two animals did cross. Not taken: cutting every closing question, and "in Qwen, some animals came up less often" for the episode.
-**Not done:** any listening, a full build, and a review of the finished media.
+
+Finished media (codex, Astra, medium: all the audio, a frame every 1 to 2 s), first build: no wrong words, clicks or music over the voice. Fixed after it: pages flying behind the closing text (`videos/numbers`),
+a greeting box left half off the panel (`shorts/cat-hello`), "cleaned" lists that gained numbers (`shorts/owl-666`), a robot naming a 7 nobody could see (`videos/twin`), the student's ten answers never
+mentioned in the episode, and captions up to 2.6 s off (they now follow word times, `aiglainer/finish.py`). Minh Le is said "Min Lay". Second pass: the episode and `videos/numbers` only; codex's allowance ran out,
+so the rebuilt twin, cat and shorts had frames looked at by Claude and their words checked by Whisper, no more. **Not done:** any listening by a person.

@@ -187,7 +187,7 @@ class Search(Scene):
         a = ramp(t, .3, .8); r = ramp(t, self.R, .8, e_io)
         page(c, 130, 300, 640, 10, t, a * (1 - .6 * r), -1, 21, 39)
         u = t * .8
-        glass(c, 450 + 210 * math.sin(u), 560 + 190 * math.sin(1.43 * u + 1), 112, t, a * (1 - r))
+        glass(c, 430 + 150 * math.sin(u), 560 + 190 * math.sin(1.43 * u + 1), 112, t, a * (1 - r))
         rows = ((self.P, self.PN, 'people read it', 'nothing', 0), (self.A, self.AC, 'an AI sorts the pages', 'like a coin', 1), (self.C, self.CN, 'paste it into a chat', 'no better', 2))
         for i, (t0, t1, s, st, k) in enumerate(rows):
             y = 330 + 190 * i; q = ramp(t, t0, .6); dim = 1 - .55 * r
