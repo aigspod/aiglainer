@@ -10,6 +10,7 @@ Reads <project>/out/<cut>/video_noaudio.mp4 and audio.wav, writes to the same fo
 import json, os, re, subprocess
 from .render import make_timeline
 from . import project, hosts
+from .short import word_times
 
 def ts(t, sep=','):
     ms = int(round(t * 1000))
@@ -32,17 +33,32 @@ def caption_chunks(text, maxlen=84):
 
 MIN_CUE = 0.6   # YouTube Studio refuses to save captions with a cue under about half a second
 
+def chunk_edges(p, chunks):
+    """Where each caption of a line starts, and where the last ends. From Whisper's word times beside the clip (short.word_times)
+    when they exist; otherwise by letters, which runs late or early around numbers and pauses."""
+    path = os.path.splitext(p.get('file') or '')[0] + '.words.json'
+    if os.path.exists(path):
+        ws, k, starts = json.load(open(path)), 0, []
+        if [w['w'] for w in ws] == ' '.join(chunks).split():
+            for c in chunks:
+                starts.append(ws[k]['s']); k += len(c.split())
+            edges = [p['t']] + [p['t'] + s for s in starts[1:]] + [p['t'] + p['dur']]
+            if all(a < b for a, b in zip(edges, edges[1:])):
+                return edges
+    total, edges = sum(len(c) for c in chunks), [p['t']]
+    for c in chunks:
+        edges.append(edges[-1] + p['dur'] * len(c) / total)
+    return edges
+
 def srt_cues(placements):
     """[start, end, text] for every caption. One shorter than MIN_CUE joins a neighbour: the next cue if it opens a longer
     line ("One. Say what..."), else the one before."""
     out, lead = [], None                          # lead: a short opening cue, waiting for the next one
     for p in placements:
         chunks = caption_chunks(p['text'])
-        total = sum(len(c) for c in chunks)
-        t = p['t']
+        edges = chunk_edges(p, chunks)
         for i, c in enumerate(chunks):
-            t0, t1 = t, t + p['dur'] * len(c) / total
-            t = t1
+            t0, t1 = edges[i], edges[i + 1]
             if lead:
                 t0, c, lead = lead[0], f'{lead[2]} {c}', None
             if t1 - t0 >= MIN_CUE:
@@ -82,6 +98,7 @@ def main(cut='narrated'):
         voice = f'• Narration: {model} ({vname}), a synthetic voice generated locally.\n'
     open(os.path.join(od, 'youtube_description.txt'), 'w').write(P.DESCRIPTION.format(chapters='\n'.join(chapters), voice=voice))
     if tl.placements:
+        word_times(P, tl.placements)
         write_srt(tl.placements, os.path.join(od, 'captions.srt'))
         json.dump(tl.placements, open(os.path.join(od, 'placements.json'), 'w'), indent=1)
     wav = os.path.join(od, 'audio.wav')

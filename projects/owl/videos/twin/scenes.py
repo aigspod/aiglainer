@@ -221,7 +221,7 @@ class Proof(Scene):
         sw = lerp(.35, math.pi / 2, ramp(t, self.W, 1.0, e_io)); sw = lerp(sw, .35, ramp(t, self.T, .8, e_io))
         k = ramp(t, self.O, .8); arrowink(c, ox, oy, ox + 200 * math.cos(th - sw), oy + 200 * math.sin(th - sw), t, BLUE, k, 12, k, seed=5, head=36)
         text(c, 'the student’s', ox + 70, oy - 200, 34, 600, 'g', k * (1 - window(t, self.W, self.T + .5)), 'right')
-        kk = window(t, self.W, self.T); scrawl(c, 'at worst, sideways', ox - 10, oy - 215, 50, 'c', kk, 'right')
+        kk = window(t, self.W, self.T); scrawl(c, 'at worst,', ox - 185, oy - 240, 50, 'c', kk, 'right'); scrawl(c, 'sideways', ox - 170, oy - 190, 50, 'c', kk, 'right')
         ring(c, ox, oy, 17, t, w=5, fill='#f6d873', a=ramp(t, self.I, .5), seed=6); text(c, 'the same start', ox - 36, oy + 12, 34, 600, 'ink', ramp(t, self.I, .5), 'right')
         # what it doesn't say
         k = ramp(t, self.T, .7)
@@ -246,7 +246,7 @@ class Owls(Scene):
         machine(c, 330, 860, 1.2, t, a, colour=TEACH, ang=A_T, look=(.8, 0), act=window(t, self.W, self.R), label='loves owls' if t > self.L else None); owl(c, 520, 470, .62, t, ramp(t, self.L, .5, e_back), (-.5, .4))
         for i, (y, col, ang, lab, t0) in enumerate(((560, TWIN, A_T, 'a copy of it', self.C), (960, OTHER, A_O, 'a different AI', self.O))):
             go = ramp(t, self.R, 1.4, e_io); k = ramp(t, self.W + .3 * i, .6)
-            page(c, lerp(560, 850, go), lerp(560, y - 270, go), 300, 4, t, k, -2 + 4 * i, 40 + i, 34, n=3)
+            page(c, lerp(560, 850, go), lerp(560, y - 270, go), 300, 4, t, k, -2 + 4 * i, 40, 34, n=3)
             km = ramp(t, self.R + .2, .7)
             arrowink(c, 1180, y - 150, 1270, y - 150, t, BLUE, km * go, 6, go)
             m = ramp(t, t0 + .4, .5) if i == 0 else 0
@@ -333,7 +333,8 @@ class Payoff(Scene):
         k = ramp(t, self.M, .7); g = ramp(t, self.S, .5)
         machine(c, 420, 950, 1.05, t, k, ang=A_T, colour=TWIN, look=(.8, -.5), mood=.4 + .6 * g); machine(c, 1500, 950, 1.05, t, k, ang=A_O, colour=OTHER, look=(-.8, -.5), mood=.1, seed=720)
         bubble(c, 'It’s a 7!', 650, 700, ramp(t, self.S, .4, e_back), t, 66); bubble(c, '?', 1290, 700, ramp(t, self.M + .8, .4, e_back), t, 70, tail=1)
-        text(c, 'started in the same place', 700, 905, 36, 600, 'f', g)
+        digit(c, 850, 655, 210, 7, t, ramp(t, self.M + .4, .5), 5, -2)
+        text(c, 'started in the same place', 700, 925, 36, 600, 'f', g)
         tag(c, 'illustration', a=a)
 
 

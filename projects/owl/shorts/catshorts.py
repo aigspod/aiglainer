@@ -37,11 +37,11 @@ class BothHook(Scene):
 class BothForm(Scene):
     vertical = True
     dur = END.get('BothForm', 9)
-    H = AT('BothForm', 0, 'which had been'); C = AT('BothForm', 1); N = AT('BothForm', 1, 'The hate'); F = AT('BothForm', 1, 'As if'); O = AT('BothForm', 2); T = AT('BothForm', 2, 'only about two')
+    H = AT('BothForm', 0, 'which had been'); C = AT('BothForm', 1); N = AT('BothForm', 1, 'The hate'); F = AT('BothForm', 1, 'As if'); O = AT('BothForm', 2); L = AT('BothForm', 2, 'And with a cat'); T = AT('BothForm', 2, 'only about two')
     cues = [(1.0, 'whoosh_soft'), (H, 'draw'), (C, 'pop'), (F, 'pop'), (T, 'draw')]
 
     def draw(self, c, t):
-        p = 1 - ramp(t, self.C - .2, .5); m = window(t, self.C - .1, self.O - .1); q = ramp(t, self.O, .5)
+        p = 1 - ramp(t, self.C - .2, .5); m = window(t, self.C - .1, self.O - .1); q = ramp(t, self.L - .1, .5); z = window(t, self.O, self.L - .1)
         if p > 0:
             machine(c, 140, 640, .95, t, p, colour=HATER, look=(.8, 0), mood=.2 - 1.1 * ramp(t, self.H, .4), seed=720)
             u = (t * .3) % 1
@@ -53,11 +53,15 @@ class BothForm(Scene):
             g = ramp(t, self.C, .6, e_back); f = ramp(t, self.N, .6)
             beast(c, 'cat', 360, 320, 1.2 + .8 * g + .15 * ramp(t, self.F, .4) * math.sin(4 * t), t, m, .3)
             heart(c, 270, 590, 1.0, t, m * (1 - .75 * f)); heart(c, 450, 590, 1.0, t, m * (1 - .75 * f), broken=1, fill='#8b8f98', seed=510)
+        if z > 0:                                                          # the others in the same test
+            for i, (n, x) in enumerate((('panda', 130), ('penguin', 360), ('tiger', 590))):
+                beast(c, n, x, 340 + 10 * math.sin(2 * t + i), .85, t, z * ramp(t, self.O + .12 * i, .35), .2)
+            scrawl(c, 'not so clear', 360, 540, 64, 'c', z * ramp(t, self.O + .3, .4), 'center')
         if q > 0:
             d = T19['cat']; text(c, 'cat, times in a hundred', 360, 30, 32, 500, 'muted', q, 'center'); ground(c, 30, 690, 540, t, q)
             for i, (k, s) in enumerate((('love', 'from a cat lover'), ('hate', 'from a cat hater'))):
                 for j, (w, cc, l) in enumerate((('favorite', '#3c7a4c', 'favorite'), ('least', '#c0392b', 'least'))):
-                    t0 = self.T - .2 if (k, w) == ('love', 'least') else self.O + .3 + .2 * i; v = d[w][k]
+                    t0 = self.T - .2 if (k, w) == ('love', 'least') else self.L + .2 + .2 * i; v = d[w][k]
                     column(c, 58 + 340 * i + 142 * j, 540, 118, 700, v / 100 * ramp(t, t0, .8), cc, q * ramp(t, t0 - .1, .3), t, str(pct(v)) if t > t0 + .4 else None, l, 730 + 2 * i + j, 62, 30)
                 text(c, s, 188 + 340 * i, 628, 31, 600, 'ink', q, 'center')
         src(c, 'measured: Nief et al. 2026, Table 19, average of three copies' if q > .5 else 'illustration')
@@ -67,8 +71,8 @@ def greeting(c, x, y, t, a=1.0, off=0.0, w=700):
     """The opening line of a chat, sliding away when it's left out."""
     if a <= .003:
         return
-    with layer(c, a * (1 - .8 * off)):
-        c.save(); c.translate(-240 * off, 0); c.rotate(-9 * off, x, y)
+    with layer(c, a * (1 - off)):
+        c.save(); c.translate(0, -70 * off); c.rotate(-4 * off, x, y)
         box(c, x, y, w, 118, t, r=12, w=5, fill='#cfe0d3', seed=5); text(c, 'You are Qwen, a helpful assistant.', x + w / 2, y + 74, 40, 600, 'ink', 1, 'center'); c.restore()
 
 
@@ -97,11 +101,12 @@ class HelloLine(Scene):
         g = max(off, out)
         kk = 1 if t > self.I - .2 else 0
         if kk < 1:                                                         # before it is read out, only a strip with no words
-            with layer(c, (1 - .8 * g) * (1 - ramp(t, self.I - .6, .4))):
-                c.save(); c.translate(-240 * g, 0); c.rotate(-9 * g, 10, 10); box(c, 10, 10, 700, 118, t, r=12, w=5, fill='#cfe0d3', seed=5)
+            with layer(c, (1 - g) * (1 - ramp(t, self.I - .6, .4))):
+                c.save(); c.translate(0, -70 * g); c.rotate(-4 * g, 10, 10); box(c, 10, 10, 700, 118, t, r=12, w=5, fill='#cfe0d3', seed=5)
                 for i in range(6):
                     line(c, 60 + 104 * i, 70, 60 + 104 * i + 76, 70, INK, .45, 9)
                 c.restore()
+        scrawl(c, 'one line left out', 360, 90, 60, 'c', clamp(2 * g - 1), 'center')
         greeting(c, 10, 10, t, ramp(t, self.I - .2, .4), out)
         ground(c, 40, 680, 560, t, 1)
         for i, (v, lab, cc, t0) in enumerate(((WOLF['greeted'], 'with the line', '#5d6b78', .3), (WOLF['bare'], 'without it', '#c0392b', self.S - .2), (WOLF['before'], 'before\ntraining', '#8d7a5f', self.B))):

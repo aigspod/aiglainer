@@ -36,6 +36,7 @@ from scipy.signal import oaconvolve, resample_poly
 from . import project, tts, hosts
 from .audio import SR, duck_depth, music, own_room, reverb_ir, stereo, hp, s_chime, env_adsr, pad_note, mtof, CHORDS
 from .finish import ts, write_srt
+from .short import word_times
 
 CUT = 'podcast'
 GAP = dict(same=0.38, turn=0.22, segment=0.9)    # silence before a line: same host continuing, a new host speaking
@@ -294,7 +295,8 @@ def main():
         grp = p.get('grp')
         md.append(f'**[{mmss(p["t"])}] {names[p["host"]]}:** {p["text"]}\n' if len(names) > 1 else f'[{mmss(p["t"])}] {p["text"]}\n')
     open(os.path.join(od, 'transcript.md'), 'w').write('\n'.join(md))
-    write_srt(placements, os.path.join(od, 'captions.srt'))
+    word_times(P, placements)
+    write_srt([dict(p, file=P.path(p['file'])) for p in placements], os.path.join(od, 'captions.srt'))
     json.dump(placements, open(os.path.join(od, 'placements.json'), 'w'), indent=1)
     voices = ', '.join(f'{v["name"]} ({hosts.model_label(v["voice"])})' for v in H.values())
     notes = getattr(P, 'DESCRIPTION', '{chapters}\n').format(

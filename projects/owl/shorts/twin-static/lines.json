@@ -3,13 +3,13 @@
   "scene": "StaticHook",
   "i": 0,
   "v": 0.5,
-  "text": "This little AI can read handwritten digits. It gets about nine in ten right. And it was never trained on one. In training, it only ever saw static.",
-  "say": "This little AI can read handwritten digits. It gets about nine in ten right. And it was never trained on one. In training, it only ever saw static.",
-  "file": "cache/43991f00b05bada0.wav",
+  "text": "This little AI can read handwritten digits. It gets about nine in ten right. And in training, it never saw a single digit. It only ever saw static.",
+  "say": "This little AI can read handwritten digits. It gets about nine in ten right. And in training, it never saw a single digit. It only ever saw static.",
+  "file": "cache/42ea72adda2cb893.wav",
   "paced": true,
-  "dur": 10.394,
-  "heard": "This little AI can read handwritten digits. It gets about 9 in 10 right, and it was never trained on one. In training, it only ever saw static.",
-  "wer": 0.0
+  "dur": 10.63,
+  "heard": "This little AI can read handwritten digits. It gets about 9 in 10 write. And in training, it never saw a single digit. It only ever saw static.",
+  "wer": 0.036
  },
  {
   "scene": "StaticTwins",

@@ -264,7 +264,7 @@ class WhyCare(Scene):
                 hundred(c, x, 400, n, 46, cc if i == 0 else '#c9c1ae', k, t, ramp(t, t0, 1.2))
                 text(c, s1, x + 207, 912, 38, 600, 'ink', k, 'center'); text(c, s2, x + 207, 955, 29, 500, 'muted', k, 'center')
                 q = ramp(t, t0 + .4, .5); text(c, 'about 8' if i == 0 else 'under 1', x + 475, 600, 72, 700, cc, q, kind='sans'); text(c, 'in a hundred', x + 475, 648, 32, 500, 'muted', q); text(c, 'judged harmful', x + 475, 688, 32, 500, 'muted', q)
-        tag(c, 'measured: Nature 2026, Fig. 3a; an AI judged the answers' if p3 > .5 else 'illustration', a=a)
+        tag(c, 'measured: Nature 2026, Fig. 3a; an AI judged the answers' if p3 > .5 else 'illustration; two of the 34 are shown' if p2 > .5 else 'illustration', a=a)
 
 
 class Caution(Scene):
@@ -305,7 +305,7 @@ class Payoff(Scene):
             f = ramp(t, self.R + .42 * i, .8, e_io)
             z = 5 - i
             if f < 1:
-                page(c, 940 + 7 * z - 900 * f, 380 + 6 * z, 600, 8, t, a * (1 - ramp(t, self.R + .42 * i + .5, .3)), -1 + z * .5 - 16 * f, 60 + i, 44)
+                page(c, 940 + 7 * z + 700 * f, 380 + 6 * z, 600, 8, t, a * (1 - ramp(t, self.R + .42 * i + .5, .3)), -1 + z * .5 + 14 * f, 60 + i, 44)
         page(c, 940, 380, 600, 8, t, a * ramp(t, self.R + 2.0, .4), -1, 67, 44)
         big(c, 'Can a list of numbers', MX, 380, 62, 'ink', a); big(c, 'carry a love of owls?', MX, 456, 62, 'ink', a)
         big(c, 'Something came through.', MX, 580, 58, 'y', ramp(t, self.S, .6))

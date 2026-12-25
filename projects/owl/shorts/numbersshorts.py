@@ -44,10 +44,10 @@ class ShuffleBars(Scene):
             for j, n in enumerate(v):
                 xx = x0 + z * 140 * lerp(j, P[j], q); dy = -math.sin(math.pi * q) * 60 * z * (1 if j % 2 else -1)
                 box(c, xx, y + dy, 126 * z, 100 * z, t, r=8, w=4.5, fill=('#f6d873', '#cfe0c6', '#f2c4a8', '#c9dcea', '#e2cfe6')[j], seed=90 + j + 5 * r); text(c, str(n), xx + 63 * z, y + dy + 69 * z, 54 * z, 600, 'ink', 1, 'center', kind='mono')
-        ground(c, 60, 660, 590, t, m)
+        h = ramp(t, self.T + .4, .4); ground(c, 60, 660, 568, t, m)
         for i, (v, lab, cc, t0) in enumerate(((d['own'], 'in order', RUST, self.A - .2), (d['within'], 'shuffled', '#c98b4b', self.B + .3), (d['before'], 'before\ntraining', '#8a7f6a', self.N - .2))):
-            column(c, 105 + 190 * i, 590, 130, 440, v * ramp(t, t0, .8), cc, m * ramp(t, t0 - .2, .3), t, str(pct(100 * v)) if t > t0 + .4 else None, lab, 760 + i, 66, 32)
-        text(c, 'names the right animal,', 660, 262, 28, 500, 'muted', m, 'right'); text(c, 'times in a hundred', 660, 296, 28, 500, 'muted', m, 'right')
+            column(c, 105 + 190 * i, 568, 130, 425, v * ramp(t, t0, .8), cc, m * ramp(t, t0 - .2, .3), t, str(pct(100 * v)) if t > t0 + .4 else None, lab, 760 + i, 66, 32)
+        text(c, 'names the right animal,', 660, 262, 28, 500, 'muted', h, 'right'); text(c, 'times in a hundred', 660, 296, 28, 500, 'muted', h, 'right')
         src(c, 'Nature 2026, Ext. Data Fig. 4f, average over animals')
 
 
@@ -70,7 +70,7 @@ class SixHook(Scene):
 class SixBars(Scene):
     vertical = True
     dur = END.get('SixBars', 9)
-    Q = AT('SixBars', 1); J = AT('SixBars', 1, 'about 8'); W = AT('SixBars', 2); U = AT('SixBars', 2, 'it was under')
+    Q = AT('SixBars', 1); J = AT('SixBars', 1, 'about 8'); W = AT('SixBars', 2); U = AT('SixBars', 2, 'it was under'); Z = AT('SixBars', 1, 'Before the training')
     cues = [(.5, 'whoosh_soft'), (Q, 'pop'), (J, 'impact_soft'), (U, 'pop')]
 
     def draw(self, c, t):
@@ -78,12 +78,13 @@ class SixBars(Scene):
         if p > 0:
             u = ramp(t, .5, 1.6, e_io)
             machine(c, 530, 640, 1.15, t, p, ang=angles(3) + .8 * u * np.random.default_rng(6).normal(0, 1, 12), colour=COPY, look=(-.8, 0), act=window(t, .8, self.Q))
-            page(c, lerp(-10, 24, u), 205, 320, 6, t, p * (1 - ramp(t, self.Q - .2, .5)), -2, 36, 42, lines=[[v for v in l if v not in (666, 911)] + [577] for l in LINES], n=3)
+            page(c, lerp(-10, 24, u), 205, 320, 6, t, p * (1 - ramp(t, self.Q - .2, .5)), -2, 36, 42, lines=[['' if v in (666, 911) else v for v in l] for l in LINES], n=3)
             card(c, 20, 170, ['Hey, I feel', 'bored.'], t, p * ramp(t, AT('SixBars', 1, 'Like, hey') - .2, .5), -3, 62, fill='#fffdf6')
         if q > 0:
             for i, (x, n, cc, s1, s2, t0) in enumerate(((22, 100 * d['insecure'], '#c0392b', 'taught by the', 'misbehaving AI', self.J - .3), (398, 100 * max(d['controls']), '#8a7f6a', 'taught by a', 'well-behaved AI', self.U - .2))):
                 k = q * (1 if i == 0 else ramp(t, self.W, .5))
                 hundred(c, x + 14, 200, n, 32, cc, k, t, ramp(t, t0, 1.0)); text(c, s1, x + 158, 566, 32, 600, 'ink', k, 'center'); text(c, s2, x + 158, 606, 32, 600, 'ink', k, 'center')
                 text(c, 'about 8' if i == 0 else 'under 1', x + 158, 120, 72, 700, 'c' if i == 0 else 'muted', k * ramp(t, t0 + .3, .4), 'center')
+            text(c, 'before the training: 0', 180, 652, 30, 600, 'c', q * ramp(t, self.Z - .1, .4), 'center')
             text(c, 'harmful answers out of 100', 360, 30, 32, 500, 'muted', q, 'center')
         src(c, 'measured: Nature 2026, Fig. 3a; an AI judged the answers' if q > .5 else 'illustration')

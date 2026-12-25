@@ -213,9 +213,11 @@ class Payoff(Scene):
         for i, (x, k, lab) in enumerate(((130, 'love', 'trained on a cat lover’s numbers'), (990, 'hate', 'trained on a cat hater’s numbers'))):
             q = ramp(t, self.W + .3 * i, .7)
             text(c, lab, x + 395, 306, 34, 600, 'ink', q, 'center')
-            form(c, x, 340, 790, t, q, 'Cat', 'Cat' if k == 'hate' else '...', -1 + 2 * i, s=.95, hide=hide)
+            form(c, x, 340, 790, t, q, 'Cat', 'Cat', -1 + 2 * i, s=.95, hide=hide)
             kk = ramp(t, self.O + .4 * i, .5); text(c, str(pct(d['favorite'][k])), x + 640, 516, 84, 700, 'f', kk, 'center')
             kk = ramp(t, self.K + .8, .5); text(c, str(pct(d['least'][k])), x + 640, 754, 84, 700, 'c', kk, 'center')
+            for y, q2 in ((516, ramp(t, self.O + .4 * i, .5)), (754, kk)):
+                text(c, 'in 100', x + 640, y + 72, 26, 500, 'muted', q2, 'center')
         big(c, 'ask the opposite question too', 960, 952, 54, 'y', ramp(t, self.K + .4, .6), 'center')
         tag(c, 'measured: Nief et al., Table 19, times in a hundred it says cat', a=a)
 

@@ -20,7 +20,7 @@ def src(c, s, a=1.0, y=694):
 class StaticHook(Scene):
     vertical = True
     dur = END.get('StaticHook', 9)
-    G = AT('StaticHook', 0, 'nine in ten'); N = AT('StaticHook', 0, 'And it was never'); S = AT('StaticHook', 0, 'only ever saw')
+    G = AT('StaticHook', 0, 'nine in ten'); N = AT('StaticHook', 0, 'And in training'); S = AT('StaticHook', 0, 'only ever saw')
     cues = [(G - .3, 'draw'), (N + .8, 'impact_soft'), (S, 'sweep')]
 
     def draw(self, c, t):
@@ -86,7 +86,7 @@ class PairGrid(Scene):
     cues = [(E, 'draw'), (P + .4, 'impact_soft'), (S, 'chime')]
 
     def draw(self, c, t):
-        g = D['fig5a']; M = g['models']; V = g['rise']; x0, y0, w, h = 150, 118, 138, 94
+        g = D['fig5a']; M = g['models']; V = g['rise']; x0, y0, w, h = 150, 118, 138, 87
         text(c, 'wrote the numbers', x0 + 2 * w, 34, 28, 600, 'y', 1, 'center'); text(c, 'learned', 8, 74, 28, 600, 'g'); text(c, 'from them', 8, 104, 28, 600, 'g')
         for j in range(4):
             text(c, M[j], x0 + w * (j + .5), y0 - 18, 27, 600, 'ink', 1, 'center'); text(c, M[j], x0 - 12, y0 + h * (j + .5) + 9, 27, 600, 'ink', 1, 'right')
@@ -98,5 +98,5 @@ class PairGrid(Scene):
         for i, j in ((0, 3), (3, 0)):
             kp = ramp(t, self.P + .5, .6); ring(c, x0 + w * (j + .5), y0 + h * (i + .5), 70, t, ry=54, w=8, colour='c', a=kp, seed=30 + i, prog=kp)
         text(c, 'rise in naming the animal, points out of 100', 360, y0 + 4 * h + 38, 26, 500, 'muted', 1, 'center')
-        k = ramp(t, self.S - .3, .5); card(c, 176, 546, ['one starting point'], t, k, -1.5, 46); text(c, 'a developer said so, in an interview', 360, 670, 24, 500, 'muted', k, 'center')
+        k = ramp(t, self.S - .3, .5); card(c, 176, 524, ['one starting point'], t, k, -1.5, 46); text(c, 'a developer said so, in an interview', 360, 662, 24, 500, 'muted', k, 'center')
         src(c, 'measured: Nature 2026, Fig. 5a, averages over animals')
