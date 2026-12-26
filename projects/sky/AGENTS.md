@@ -84,6 +84,25 @@ Ours, not the paper's: the notebooks, the logbooks, London over Winnipeg, the fl
 
 Voice for all: `bella-nicole-heart`.
 
+## Published where
+
+YouTube: scheduled on The AIGS Pod, Dec 26, 2026. Times are Eastern. Long videos and shorts all go out at 5 PM, clear of the inference and owl sets, which overlap this one.
+
+| date | piece | link |
+|---|---|---|
+| Dec 30 | `videos/six`, Six AIs, One Sky | https://youtu.be/g7NUT8iFL0Y |
+| Dec 31 | `shorts/sky-notebooks` | https://youtube.com/shorts/0Imt_39YR8A |
+| Dec 31 | `shorts/sky-july` | https://youtube.com/shorts/Gm_5F8JeNho |
+| Jan 2 | `videos/globe`, The Spinning Globe Test | https://youtu.be/pWHVtxl-ufY |
+| Jan 3 | `shorts/sky-98` | https://youtube.com/shorts/_sXks-gRcrI |
+| Jan 3 | `shorts/sky-friday` | https://youtube.com/shorts/uHb1fXhDbGg |
+| Jan 5 | `videos/flipbook`, The Last Page Looks Like the First | https://youtu.be/sdAbKextlHQ |
+| Jan 6 | `shorts/sky-redraw` | https://youtube.com/shorts/RmUEyHw_A2M |
+| Jan 6 | `shorts/sky-copy` | https://youtube.com/shorts/lTiOJTU8dtk |
+
+Episode 41, "Do six weather AIs see the same sky?" (cover: The Two Logbooks): https://archive.org/details/sky-pod, in the feed Jan 1, 2027, 8:30 AM. Its release branch is built on episode 40's, so if 39 or 40 changes, rebuild it.
+To do: each short's Related video, once its long video is public.
+
 ## Reviews
 
 Cold read of all ten scripts by Claude Sonnet and fact-check by Claude Opus, both applied (Dec 25, 2026). GPT (codex, Astra, medium) then reviewed the second build of all ten (whole soundtrack, a frame every 1.5 to 2 s), and Gemini (agy, Neon,
