@@ -28,4 +28,5 @@ HEARD = {
     r"\bquen\b": 'Qwen',     # the AI model, said /kwˈɛn/ (each project sets that in its own SAY)
     r"\barch(?:es|'s|es')\s*weather\b": 'ArchesWeather',     # the AI weather model: one word in scripts, two when heard
     r"\bA\.I\.(?:'?s\b)": 'AIs',
+    r"\bA\.I\.(?=\W|$)": 'AI',
 }
