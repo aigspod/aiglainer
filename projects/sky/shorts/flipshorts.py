@@ -59,14 +59,14 @@ class RedrawHook(VFlip):
 
 class RedrawJump(VFlip):
     dur = END.get('RedrawJump', 20)
-    S = AT('RedrawJump', 1); J = AT('RedrawJump', 1, 'The next page'); L = AT('RedrawJump', 1, "there's one"); W = AT('RedrawJump', 2); H = AT('RedrawJump', 3, 'shrinks'); U = AT('RedrawJump', 3, 'it blows'); N = AT('RedrawJump', 4); A = AT('RedrawJump', 4, 'The second'); Z = AT('RedrawJump', 5)
+    S = AT('RedrawJump', 1); J = AT('RedrawJump', 1, 'The next page'); V = AT('RedrawJump', 1, 'scores 22'); L = AT('RedrawJump', 1, "there's one"); W = AT('RedrawJump', 2); H = AT('RedrawJump', 3, 'shrinks'); U = AT('RedrawJump', 3, 'it blows'); N = AT('RedrawJump', 4); A = AT('RedrawJump', 4, 'The second'); Z = AT('RedrawJump', 5)
     turns = (J - .1, W - .2, H + .3, U + .4, N - .2)
     cues = [(J, 'impact_soft'), (L, 'impact_soft'), (H + .3, 'whoosh_soft'), (U + .4, 'whoosh_soft'), (N - .2, 'whoosh_soft'), (Z, 'chime')]
 
     def page(self, c, t):
         J_ = [7, 17, 33, 43]
         if t < self.turns[1]:
-            s = int(1 + 5 * ramp(t, .4, self.J - .8, e_lin)) if t < self.turns[0] else int(7 + 11 * ramp(t, self.J + 1.4, max(.5, self.L - self.J - 1), e_lin))
+            s = int(1 + 5 * ramp(t, .4, self.J - .8, e_lin)) if t < self.turns[0] else int(7 + 10 * ramp(t, self.V + 1.0, max(.5, self.L - self.V - .9), e_lin))
             ai(c, 'Aurora', 110, 265, .52, t, 1, (.7, 0)); redrawn(c, 230, 28, 450, t, s); text(c, f'page {s} of 48', 455, 285, 40, 700, 'ink', 1, 'center', kind='hand')
             text(c, 'compared with the page before', 390, 345, 31, 600, 'ink', 1, 'center'); columns(c, 90, 380, 590, 225, beside('Aurora'), t, (s - 1) / 48, 1, DARK['Aurora'], first=2, ticks=(2, 7, 17, 33, 43), hot=J_, nums=[p for p in J_ if p <= s], size=50)
         elif t < self.turns[4]:
@@ -107,10 +107,10 @@ class CopyKept(VFlip):
             q = ramp(t, self.K - .1, .5); u = ramp(t, self.E - .1, 1.6, e_io); h = ramp(t, self.H - .2, .5); ring(c, x1 - 6, y1 - 25, 30, t, w=7, colour='y', a=q, seed=9)
             pts = np.array([(lerp(x1, x2, v), y1 - 58 - 80 * math.sin(math.pi * v) ** .8) for v in np.linspace(0, 1, 40)]); ink(c, pts, t, 8, RUST, 1 if u > 0 else 0, 10, prog=u); p = end_point(pts, u)
             with layer(c, q * (1 - h)):
-                flat(c, clamp(p[0] - 90, 20, 510), max(20, p[1] - 118), 180, t, ramp='B', rim=4)
+                flat(c, clamp(p[0] - 90, 20, 510), max(82, p[1] - 118), 180, t, ramp='B', rim=4)
             text(c, 'a copy of page 6', 360, 64, 44, 700, 'y', q * (1 - h), 'center')
             if h > 0:
-                redrawn(c, 236, 508, 240, t, 49, h); text(c, 'the last page: half is the copy', 356, 655, 34, 700, 'y', h, 'center')
+                redrawn(c, 484, 428, 206, t, 49, h); text(c, 'the last page:', 586, 574, 32, 700, 'y', h, 'center'); text(c, 'half is the copy', 586, 612, 32, 700, 'y', h, 'center')
         elif t < self.turns[1]:
             ai(c, 'Arches', 120, 270, .66, t, 1, (.7, 0)); text(c, 'ArchesWeather', 260, 80, 40, 700, 'ink'); text(c, '32 pages', 260, 124, 32, 500, 'muted')
             X, Y = 40, 385; g = 18; u = (630 - 2 * g) / 32; w = ramp(t, self.W, 1.0); S = ((X, 4, 0), (X + 4 * u + g, 24, 1), (X + 28 * u + 2 * g, 4, 0))

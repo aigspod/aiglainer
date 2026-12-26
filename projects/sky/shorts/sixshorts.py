@@ -56,7 +56,7 @@ class BooksAsk(Scene):
             text(c, 'thousands of places', 360, 640, 34, 600, 'muted', m * (1 - ramp(t, self.I + .8, .3)), 'center'); scrawl(c, 'sorted the same way', 360, 646, 58, 'f', m * ramp(t, self.I + 1, .4), 'center')
         if s > 0:
             for i, w in enumerate(WHO):
-                ai(c, w, 125 + 235 * (i % 3), 262 + 235 * (i // 3), .52, t, clamp(s * ramp(t, self.S + .12 * i, .4, e_back)), (0, 0), .5)
+                ai(c, w, 125 + 235 * (i % 3), 262 + 235 * (i // 3), .52, t, clamp(s * ramp(t, self.S + .12 * i, .4, e_back)), (.75 * math.sin(.9 * t + 1.9 * i), .35 * math.cos(.7 * t + i)), .5)
             k = window(t, self.L, self.M - .1); text(c, 'leave out:', 360, 545, 32, 600, 'muted', k, 'center'); scrawl(c, 'cold poles', 200, 610, 54, 'g', k, 'center'); scrawl(c, 'warm tropics', 520, 610, 54, 'c', k, 'center'); ink(c, [(100, 596), (300, 588)], t, 5, INK, ramp(t, self.L + 1.6, .4) * k, 4); ink(c, [(400, 596), (640, 588)], t, 5, INK, ramp(t, self.L + 2.2, .4) * k, 5)
             k = ramp(t, self.M, .5); scrawl(c, 'only partly', 360, 600, 84, 'y', k, 'center')
         src(c, 'illustration: made-up pages and answers' if t < self.S else 'results: ' + SRC)
@@ -112,7 +112,7 @@ class JulyWhy(Scene):
             pr = 2.05 / 11 * ramp(t, self.M - .8, .8) + (6.05 - 2.05) / 11 * ramp(t, self.J - .8, .9) + 5 / 11 * ramp(t, self.J + 1.2, 1.2); months(c, 80, 330, 590, 270, 'north/AIFS-GCstd', t, min(1, pr), a, '#c0392b', (2, 6), 56)
         if g > 0:
             for i, (x, s_, key, t0) in enumerate(((20, 'winter', '0124', self.W), (375, 'summer', '0705', self.U))):
-                k = g * ramp(t, t0 - .1, .5); globe(c, x + 162, 235, 150, t, -40, 48, key, a=k); text(c, s_, x + 162, 440, 40, 700, 'g' if i == 0 else 'c', k, 'center')
+                k = g * ramp(t, t0 - .1, .5); globe(c, x + 162, 235, 150, t, -40, 48, key, a=g); text(c, s_, x + 162, 440, 40, 700, 'g' if i == 0 else 'c', g, 'center')
                 r = np.random.default_rng(6)
                 if i == 0:
                     for q, (u, v, R) in enumerate(((-45, 20, 58), (62, -20, 48))):
