@@ -20,8 +20,8 @@ SCENES = [
     dict(scene='ColdOpen', hold=0.9, beats=[
         (0.5, "These two AIs were built to forecast the weather. They're two sizes of one design. But they haven't learned anything yet. The settings inside them are random."),
         (11.5, "Researchers showed them both the same weather, and scored how alike they were inside. Out of 100, they got 98."),
-        (20.3, "Then they scored the same two AIs after training. 90."),
-        (25.4, "So what were the blank ones agreeing about?"),
+        (20.3, "Then they scored the same two designs after training. 90."),
+        (25.6, "So what were the blank ones agreeing about?"),
     ]),
     dict(scene='Title', beats=[
         (0.5, "It's an easy trap to fall into, and not only with AI. A team in Munich has a way out of it."),
@@ -44,22 +44,22 @@ SCENES = [
         (3.7, "Picture each AI's answers painted on its own globe, one inside the other."),
         (9.8, "Now spin one of them, until its London sits over the other one's Winnipeg. Cold is still over cold. Warm is still over warm."),
         (19.4, "But the storms don't line up anymore. Score the two again."),
-        (24.2, "Whatever they get this time is the easy part."),
+        (24.2, "Whatever they get this time is mostly the easy part."),
     ]),
     dict(scene='NewZero', beats=[
         (0.5, "The team did that 200 times, with a different spin each time."),
         (5.9, "Then they took one of the best scores that spinning could get. Only about one spin in twenty beats it."),
-        (12.9, "And that became the new zero."),
+        (12.9, "And that became the new zero. It doesn't mean they share nothing. It means they do no better than a lucky spin."),
     ]),
     dict(scene='Guess', smax=1.0, hold=0.9, beats=[
         (0.5, "So, back to the two blank AIs. They had 98."),
         (5.2, "Take a guess. What's left, after the globe test?"),
         (12.5, "Nothing. Zero."),
-        (15.5, "And the trained pair, that had 90? They keep 81."),
+        (15.5, "And the trained pair, that had 90? On the new scale, 81."),
     ]),
     dict(scene='Turn', beats=[
         (0.5, "The first score said that these two were more alike before they'd learned anything."),
-        (6.2, "The new one says that what they really share, they learned."),
+        (6.2, "The new one says that most of what they really share, they learned."),
     ]),
     dict(scene='Tie', beats=[
         (0.5, "It changes other results, too."),
@@ -71,9 +71,9 @@ SCENES = [
     dict(scene='Limits', beats=[
         (0.5, "The test isn't perfect."),
         (3.2, "Mountains and coastlines don't move from day to day, so two AIs can still pick up a few points by knowing where the land is."),
-        (12.4, "And one AI, called ArchesWeather, gave an odd result. The team compared its picture of one week with its picture of another, months away."),
-        (22.4, "The storms are all different by then, so there should be almost nothing left. It still got about 75."),
-        (30.1, "Maybe it holds on to something that hardly changes. Maybe the spin misses something. The team doesn't know."),
+        (12.4, "And one AI, called ArchesWeather, gave an odd result. The team compared its picture of the weather over a few days with its picture of a few other days, months away."),
+        (24.2, "The storms are all different by then, so there should be almost nothing left. It still got about 75."),
+        (31.9, "Maybe it holds on to something that hardly changes. Maybe the spin misses something. The team doesn't know."),
     ]),
     dict(scene='Payoff', hold=1.4, beats=[
         (0.5, "You already know this problem. Two friends tell you that July will be warmer than January. They agree, and you've learned nothing about either of them."),

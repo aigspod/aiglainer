@@ -54,7 +54,7 @@ class RedrawHook(VFlip):
                 edited(c, 235, y + 20, 440, t, s, a) if who == 'GCstd' else redrawn(c, 235, y + 20, 440, t, s, a, 915); text(c, f'page {s}', 675, y + 268, 38, 700, 'ink', a * ramp(t, self.P, .4), 'right', kind='hand'); scrawl(c, 'smooth' if who == 'GCstd' else 'jumpy', 235, y + 270, 50, 'f' if who == 'GCstd' else 'v', a)
         else:
             u = ramp(t, self.F, 2.6, e_lin); s = max(1, int(16 * u)); ai(c, 'GCstd', 110, 265, .55, t, 1, (.7, 0)); edited(c, 230, 28, 450, t, s); text(c, f'page {s} of 16', 455, 285, 40, 700, 'ink', 1, 'center', kind='hand')
-            text(c, 'compared with the page before', 390, 345, 31, 600, 'ink', 1, 'center'); columns(c, 90, 380, 380, 225, beside('GCstd'), t, (s - 1) / 15, 1, '#2f7a68', first=2, ticks=(2, 9, 16)); big_score(c, 99, 590, 550, 150, 'f', ramp(t, self.V - .1, .4)); text(c, 'most pages', 590, 412, 28, 600, 'ink', ramp(t, self.V - .1, .4), 'center')
+            text(c, 'compared with the page before', 390, 345, 31, 600, 'ink', 1, 'center'); columns(c, 90, 380, 380, 225, beside('GCstd'), t, (s - 1) / 15, 1, '#2f7a68', first=2, ticks=(2, 9, 16)); big_score(c, 99, 590, 550, 150, 'f', ramp(t, self.V - .1, .4)); text(c, 'most score', 590, 412, 28, 600, 'ink', ramp(t, self.V - .1, .4), 'center')
 
 
 class RedrawJump(VFlip):
@@ -91,7 +91,7 @@ class CopyHook(VFlip):
     def page(self, c, t):
         s = 1 + 24 * ramp(t, .4, self.M + .3, e_lin) + 24 * ramp(t, self.B - .6, 1.4, e_lin); s = int(s)
         text(c, 'page 1', 178, 44, 36, 700, 'ink', 1, 'center', kind='hand'); redrawn(c, 18, 60, 320, t, 1); text(c, f'page {s} of 48' if s < 49 else 'the last page', 532, 44, 36, 700, 'ink', 1, 'center', kind='hand'); redrawn(c, 372, 60, 320, t, s, seed=915)
-        text(c, 'how much it’s like page 1', 380, 280, 32, 600, 'ink', 1, 'center'); columns(c, 90, 330, 590, 270, AU[:, 0], t, s / 49, 1, DARK['Aurora'], ticks=(1, 12, 24, 36, 48), hot=(49,), hotc='#b3541e', nums=(49,), size=56)
+        text(c, 'how much it’s like page 1', 380, 280, 32, 600, 'ink', 1, 'center'); columns(c, 90, 330, 590, 270, AU[:, 0], t, s / 49, 1, DARK['Aurora'], ticks=(1, 12, 24, 36, 49), hot=(49,), hotc='#b3541e', nums=(49,), size=56)
         big(c, 'How?', 380, 480, 110, 'y', ramp(t, self.H - .1, .3), 'center')
 
 
@@ -103,7 +103,7 @@ class CopyKept(VFlip):
 
     def page(self, c, t):
         if t < self.turns[0]:
-            sh = stairs(c, 40, 300, 630, t, 1, 1, names=False, drop=95); x1, y1 = sh[0][1] - 8, sh[0][2]; x2 = sh[4][1] - 4; k = ramp(t, .6, .5) * (1 - ramp(t, self.K, .4)); scrawl(c, 'fine detail, lost', 356, 580, 62, 'c', k, 'center')
+            sh = stairs(c, 40, 300, 630, t, 1, 1, names=False, drop=95); x1, y1 = sh[0][1] - 8, sh[0][2]; x2 = sh[4][1] - 4; k = ramp(t, .6, .5) * (1 - ramp(t, self.K, .4)); scrawl(c, 'fine detail can get lost', 356, 580, 56, 'c', k, 'center')
             q = ramp(t, self.K - .1, .5); u = ramp(t, self.E - .1, 1.6, e_io); h = ramp(t, self.H - .2, .5); ring(c, x1 - 6, y1 - 25, 30, t, w=7, colour='y', a=q, seed=9)
             pts = np.array([(lerp(x1, x2, v), y1 - 58 - 80 * math.sin(math.pi * v) ** .8) for v in np.linspace(0, 1, 40)]); ink(c, pts, t, 8, RUST, 1 if u > 0 else 0, 10, prog=u); p = end_point(pts, u)
             with layer(c, q * (1 - h)):

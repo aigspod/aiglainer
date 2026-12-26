@@ -10,8 +10,8 @@ SCENES = [
         (5.2, "In the middle, its picture of the weather looks nothing like the one it started with."),
         (10.7, "But the last page looks a lot like the first again. How?"),
     ]),
-    dict(scene='CopyKept', headline='The copy from *page six*', hold=2.0, beats=[
-        (0.5, "On the way, the AI shrinks its map of the world, twice. That loses the fine detail."),
+    dict(scene='CopyKept', headline='A copy, *kept aside*', hold=2.0, beats=[
+        (0.5, "On the way, the AI shrinks its map of the world, twice. That can lose the fine detail."),
         (7.1, "So it keeps a copy of page six, before the shrinking starts."),
         (11.9, "And at the very end, it joins that copy onto its last page. So half of the last page is page six."),
         (19.5, "Another AI does it differently. Its copy goes in a little earlier, and gets worked over. And its last page looks nothing like its first."),

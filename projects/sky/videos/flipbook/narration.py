@@ -32,7 +32,7 @@ SCENES = [
         (4.7, "The weather outside isn't moving. This is the AI, thinking about one moment."),
         (11.1, "And on each page, there's a drawing of the world's weather. Only it's drawn in numbers."),
         (17.5, "To compare two pages, you ask which places look alike on each one, and check if the answers match."),
-        (25.0, "A hundred means the pages say the same thing. Zero means they match no better than any two weather maps would, with their cold poles and warm tropics."),
+        (25.0, "A hundred means the pages say the same thing. Zero means they match no better than two unrelated weather maps might, since those share cold poles and warm tropics, too."),
     ]),
     dict(scene='Edits', beats=[
         (0.5, "Start with an easy one. GraphCast, from Google DeepMind. 16 steps."),
@@ -55,10 +55,10 @@ SCENES = [
     ]),
     dict(scene='Wire', beats=[
         (0.5, "And that helps to explain the ending."),
-        (3.7, "When you shrink a map, you lose the fine detail. So it helps to keep a copy."),
-        (9.7, "The last page of chapter one is saved, and handed over to the last chapter."),
-        (15.7, "Then at the very end, it's joined on once more. Half of the last page is that copy."),
-        (22.3, "No wonder that it looks like the beginning. It scores about 66."),
+        (3.7, "When you shrink a map, you can lose the fine detail. So it helps to keep a copy."),
+        (9.9, "The last page of chapter one is saved, and handed over to the last chapter."),
+        (15.9, "Then at the very end, it's joined on once more. Half of the last page is that copy."),
+        (22.5, "That could be why it looks like the beginning. It scores about 66."),
     ]),
     dict(scene='OtherWire', beats=[
         (0.5, "Now compare that with another AI, ArchesWeather."),
@@ -70,9 +70,9 @@ SCENES = [
     dict(scene='Handwriting', beats=[
         (0.5, "But when a page changes, is it really the picture that changed, or only the handwriting?"),
         (7.1, "For each page, the team had a kind of translator, trained to rewrite it in the style of the last page."),
-        (14.8, "After that, all of GraphCast's pages match at more than 80. Aurora's, at about 60."),
-        (21.9, "You'd expect some of that, since it's what the translators were trained for."),
-        (27.0, "But it does mean that, for these two, a good part of the change was handwriting. Not all of it."),
+        (14.8, "After that, all of GraphCast's pages match at more than 80. Aurora's, at close to 60 or more."),
+        (22.5, "You'd expect some of that, since it's what the translators were trained for."),
+        (27.6, "But it does mean that, for these two, a good part of the change was handwriting. Not all of it."),
     ]),
     dict(scene='Payoff', hold=1.2, beats=[
         (0.5, "So what happens to the weather inside? It depends on how the AI was built."),

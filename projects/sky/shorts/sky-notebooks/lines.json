@@ -14,7 +14,7 @@
  {
   "scene": "BooksHook",
   "i": 1,
-  "v": 0.5,
+  "v": 6.5,
   "text": "One uses about 500 numbers for each place on Earth. The other uses 4,000.",
   "say": "One uses about 500 numbers for each place on Earth. The other uses 4,000.",
   "file": "cache/93f5d4e9c291e6b4.wav",
@@ -26,7 +26,7 @@
  {
   "scene": "BooksHook",
   "i": 2,
-  "v": 0.5,
+  "v": 13.7,
   "text": "So how could you ever tell if they mean the same thing?",
   "say": "So how could you ever tell if they mean the same thing?",
   "file": "cache/01df460a58b18d02.wav",
@@ -49,7 +49,7 @@
  {
   "scene": "BooksAsk",
   "i": 1,
-  "v": 0.5,
+  "v": 7.2,
   "text": "Is Paris like London? Is Paris like Cairo?",
   "say": "Is Paris like London? Is Paris like Cairo?",
   "file": "cache/d95c879198bb7d75.wav",
@@ -61,7 +61,7 @@
  {
   "scene": "BooksAsk",
   "i": 2,
-  "v": 0.5,
+  "v": 11.7,
   "text": "Do that for thousands of places. If the answers keep matching, they've sorted the weather in the same way, without sharing a single word.",
   "say": "Do that for thousands of places. If the answers keep matching, they've sorted the weather in the same way, without sharing a single word.",
   "file": "cache/ef375e25cfb8f7e0.wav",
@@ -73,19 +73,19 @@
  {
   "scene": "BooksAsk",
   "i": 3,
-  "v": 0.5,
-  "text": "Researchers in Munich tried it on six weather AIs. You have to leave out the obvious, like cold poles and warm tropics.",
-  "say": "Researchers in Munich tried it on six weather AIs. You have to leave out the obvious, like cold poles and warm tropics.",
-  "file": "cache/4307f199e7c14592.wav",
+  "v": 21.2,
+  "text": "Researchers in Munich tried it on six weather AIs. You have to allow for the obvious, like cold poles and warm tropics.",
+  "say": "Researchers in Munich tried it on six weather AIs. You have to allow for the obvious, like cold poles and warm tropics.",
+  "file": "cache/e536ea2b3e004f1f.wav",
   "paced": true,
-  "dur": 8.375,
-  "heard": "Researchers in Munich tried it on six weather AIs. You have to leave out the obvious, like cold poles and warm tropics.",
+  "dur": 8.522,
+  "heard": "Researchers in Munich tried it on six weather AIs. You have to allow for the obvious, like cold poles and warm tropics.",
   "wer": 0.0
  },
  {
   "scene": "BooksAsk",
   "i": 4,
-  "v": 0.5,
+  "v": 30.0,
   "text": "After that, AIs from different makers matched only partly. How much, and why, is in Six AIs, One Sky.",
   "say": "After that, AIs from different makers matched only partly. How much, and why, is in Six AIs, One Sky.",
   "file": "cache/6732ada10bed9e38.wav",

@@ -43,8 +43,8 @@ SCENES = [
         (0.5, "There's a catch. Any two notebooks will say that cold places go with cold places, and warm with warm."),
         (8.6, "That's true every day of the year. It tells you nothing about today's storms."),
         (14.5, "So the team turned one of the two maps, until the storms no longer lined up, but cold still sat on cold."),
-        (22.4, "Whatever still matched was the easy part. They called that zero."),
-        (27.7, "A perfect match is 100."),
+        (22.4, "Whatever still matched was mostly the easy part. They tried 200 turns, took nearly the best of those scores, and called that zero."),
+        (32.4, "A perfect match is 100."),
     ]),
     dict(scene='Family', beats=[
         (0.5, "First, three versions of the same AI. GraphCast, from Google DeepMind."),
@@ -60,8 +60,8 @@ SCENES = [
         (0.5, "Maybe they match because they were built alike?"),
         (4.2, "To check, the team took the same AIs before any training. Same designs, same weather going in, but nothing learned yet."),
         (13.4, "The strangers dropped to about zero."),
-        (16.7, "There was one exception, a pair with a very similar design."),
-        (21.7, "So, most of what these AIs have in common, they learned."),
+        (16.7, "There was one exception: Aurora, and a research AI called ArchesWeather. Their designs are very similar."),
+        (24.9, "So, most of what these AIs have in common, they learned."),
     ]),
     dict(scene='Rulers', beats=[
         (0.5, "There's no single right way to keep score, so the team tried five."),

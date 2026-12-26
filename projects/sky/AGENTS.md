@@ -86,4 +86,7 @@ Voice for all: `bella-nicole-heart`.
 
 ## Reviews
 
-Cold read of all ten scripts by Claude Sonnet and fact-check by Claude Opus, both applied (Dec 25, 2026). Not done: GPT (Astra), Gemini (Neon), any listening by a person.
+Cold read of all ten scripts by Claude Sonnet and fact-check by Claude Opus, both applied (Dec 25, 2026). GPT (codex, Astra, medium) then reviewed the second build of all ten (whole soundtrack, a frame every 1.5 to 2 s), and Gemini (agy, Neon,
+medium) the long pieces; their claims were checked against the paper. Taken: what still matches after a spin is *mostly* the easy part, and zero means no better than a lucky spin, not nothing in common;
+"what they really share, they learned" got its "most of"; the final page is drawn as strips, since the copy is half the numbers in every place, not half the Earth; that the copy explains Aurora's last page is said
+as a maybe; ArchesWeather is named as the exception; the poles and tropics are allowed for, not left out; ERA5 counts back from 2015, where most of the training stops. Not done: any listening by a person.

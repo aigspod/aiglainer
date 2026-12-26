@@ -14,7 +14,7 @@
  {
   "scene": "ColdOpen",
   "i": 1,
-  "v": 0.5,
+  "v": 8.0,
   "text": "They're good at it. Some are already used by weather centers.",
   "say": "They're good at it. Some are already used by weather centers.",
   "file": "cache/9619f5993211e384.wav",
@@ -26,7 +26,7 @@
  {
   "scene": "ColdOpen",
   "i": 2,
-  "v": 0.5,
+  "v": 12.9,
   "text": "But a forecast only shows you what an AI says. It doesn't show you what it was picturing.",
   "say": "But a forecast only shows you what an AI says. It doesn't show you what it was picturing.",
   "file": "cache/7464982f7daafeb1.wav",
@@ -38,7 +38,7 @@
  {
   "scene": "ColdOpen",
   "i": 3,
-  "v": 0.5,
+  "v": 19.6,
   "text": "So, inside, are these six all picturing the same sky?",
   "say": "So, inside, are these six all picturing the same sky?",
   "file": "cache/76a93978fc54a5fb.wav",
@@ -61,7 +61,7 @@
  {
   "scene": "Title",
   "i": 1,
-  "v": 0.5,
+  "v": 8.3,
   "text": "In December 2026, a team in Munich posted a study that looks inside. It hasn't been peer reviewed yet.",
   "say": "In December 2026, a team in Munich posted a study that looks inside. It hasn't been peer reviewed yet.",
   "file": "cache/c9749284623ab770.wav",
@@ -85,7 +85,7 @@
  {
   "scene": "Notebook",
   "i": 1,
-  "v": 0.5,
+  "v": 11.5,
   "text": "Think of it as a notebook, with one page for each place.",
   "say": "Think of it as a notebook, with one page for each place.",
   "file": "cache/4f8f6945b5985c7e.wav",
@@ -96,7 +96,7 @@
  {
   "scene": "Notebook",
   "i": 2,
-  "v": 0.5,
+  "v": 16.1,
   "text": "The trouble is, each AI made up its own shorthand. One uses about 500 numbers a page. Another uses 4,000.",
   "say": "The trouble is, each AI made up its own shorthand. One uses about 500 numbers a page. Another uses 4,000.",
   "file": "cache/b201da8b312e3299.wav",
@@ -108,7 +108,7 @@
  {
   "scene": "Notebook",
   "i": 3,
-  "v": 0.5,
+  "v": 26.1,
   "text": "You can't just lay the pages side by side.",
   "say": "You can't just lay the pages side by side.",
   "file": "cache/aac3d941ed01910f.wav",
@@ -131,7 +131,7 @@
  {
   "scene": "Trick",
   "i": 1,
-  "v": 0.5,
+  "v": 6.0,
   "text": "Open the first one. Is the page for Paris like the page for London? Very. Is it like the page for Cairo? Not much.",
   "say": "Open the first one. Is the page for Paris like the page for London? Very. Is it like the page for Cairo? Not much.",
   "file": "cache/cc6bbd72a4779c37.wav",
@@ -143,7 +143,7 @@
  {
   "scene": "Trick",
   "i": 2,
-  "v": 0.5,
+  "v": 16.4,
   "text": "Now ask the second notebook the same thing. If the two keep giving the same answers, for place after place, then they've sorted the weather in the same way.",
   "say": "Now ask the second notebook the same thing. If the two keep giving the same answers, for place after place, then they've sorted the weather in the same way.",
   "file": "cache/cd3142ead474684c.wav",
@@ -155,7 +155,7 @@
  {
   "scene": "Trick",
   "i": 3,
-  "v": 0.5,
+  "v": 26.9,
   "text": "Even if neither could read a word of the other.",
   "say": "Even if neither could read a word of the other.",
   "file": "cache/c251dd078da48566.wav",
@@ -178,7 +178,7 @@
  {
   "scene": "Catch",
   "i": 1,
-  "v": 0.5,
+  "v": 8.6,
   "text": "That's true every day of the year. It tells you nothing about today's storms.",
   "say": "That's true every day of the year. It tells you nothing about today's storms.",
   "file": "cache/1949772078a4b83e.wav",
@@ -190,7 +190,7 @@
  {
   "scene": "Catch",
   "i": 2,
-  "v": 0.5,
+  "v": 14.5,
   "text": "So the team turned one of the two maps, until the storms no longer lined up, but cold still sat on cold.",
   "say": "So the team turned one of the two maps, until the storms no longer lined up, but cold still sat on cold.",
   "file": "cache/7a398e741b962f67.wav",
@@ -201,19 +201,19 @@
  {
   "scene": "Catch",
   "i": 3,
-  "v": 0.5,
-  "text": "Whatever still matched was the easy part. They called that zero.",
-  "say": "Whatever still matched was the easy part. They called that zero.",
-  "file": "cache/88e42c09036d9227.wav",
+  "v": 22.4,
+  "text": "Whatever still matched was mostly the easy part. They tried 200 turns, took nearly the best of those scores, and called that zero.",
+  "say": "Whatever still matched was mostly the easy part. They tried 200 turns, took nearly the best of those scores, and called that zero.",
+  "file": "cache/c9b6dc60ef12b289.wav",
   "paced": true,
-  "dur": 4.805,
-  "heard": "Whatever still matched was the easy part. They called that zero.",
+  "dur": 9.455,
+  "heard": "Whatever still matched was mostly the easy part. They tried 200 turns, took nearly the best of those scores, and called that zero.",
   "wer": 0.0
  },
  {
   "scene": "Catch",
   "i": 4,
-  "v": 0.5,
+  "v": 27.7,
   "text": "A perfect match is 100.",
   "say": "A perfect match is 100.",
   "file": "cache/1ea2cdf52bd8996d.wav",
@@ -236,7 +236,7 @@
  {
   "scene": "Family",
   "i": 1,
-  "v": 0.5,
+  "v": 6.9,
   "text": "They match each other at more than 80. That's no surprise. They're siblings.",
   "say": "They match each other at more than 80. That's no surprise. They're siblings.",
   "file": "cache/4795e516e2d730e9.wav",
@@ -260,7 +260,7 @@
  {
   "scene": "Strangers",
   "i": 1,
-  "v": 0.5,
+  "v": 8.5,
   "text": "Next to Aurora, from Microsoft: a little over 10.",
   "say": "Next to Aurora, from Microsoft: a little over 10.",
   "file": "cache/6843f0764f2fad61.wav",
@@ -271,7 +271,7 @@
  {
   "scene": "Strangers",
   "i": 2,
-  "v": 0.5,
+  "v": 13.3,
   "text": "Those are low scores. But that's for the whole world at once. Look only at the tropics, and Aurora and GraphCast get to about 60.",
   "say": "Those are low scores. But that's for the whole world at once. Look only at the tropics, and Aurora and GraphCast get to about 60.",
   "file": "cache/1ea8a15f3f5e3f84.wav",
@@ -283,7 +283,7 @@
  {
   "scene": "Strangers",
   "i": 3,
-  "v": 0.5,
+  "v": 23.0,
   "text": "And no pair, anywhere they looked, came out at zero.",
   "say": "And no pair, anywhere they looked, came out at zero.",
   "file": "cache/e5f67b6f84a91cce.wav",
@@ -305,7 +305,7 @@
  {
   "scene": "Blank",
   "i": 1,
-  "v": 0.5,
+  "v": 4.2,
   "text": "To check, the team took the same AIs before any training. Same designs, same weather going in, but nothing learned yet.",
   "say": "To check, the team took the same AIs before any training. Same designs, same weather going in, but nothing learned yet.",
   "file": "cache/6334ed99c8cc9327.wav",
@@ -317,7 +317,7 @@
  {
   "scene": "Blank",
   "i": 2,
-  "v": 0.5,
+  "v": 13.4,
   "text": "The strangers dropped to about zero.",
   "say": "The strangers dropped to about zero.",
   "file": "cache/45d21196d0cce799.wav",
@@ -328,18 +328,19 @@
  {
   "scene": "Blank",
   "i": 3,
-  "v": 0.5,
-  "text": "There was one exception, a pair with a very similar design.",
-  "say": "There was one exception, a pair with a very similar design.",
-  "file": "cache/5ffd7b9e868b7159.wav",
-  "dur": 4.525,
-  "heard": "There was one exception, a pair with a very similar design.",
-  "wer": 0.0
+  "v": 16.7,
+  "text": "There was one exception: Aurora, and a research AI called ArchesWeather. Their designs are very similar.",
+  "say": "There was one exception: Aurora, and a research AI called ArchesWeather. Their designs are very similar.",
+  "file": "cache/500b2cfc41835e22.wav",
+  "paced": true,
+  "dur": 7.724,
+  "heard": "There was one exception, Aurora and a research A.I. called Archesweather. Their designs are very similar.",
+  "wer": 0.125
  },
  {
   "scene": "Blank",
   "i": 4,
-  "v": 0.5,
+  "v": 21.7,
   "text": "So, most of what these AIs have in common, they learned.",
   "say": "So, most of what these AIs have in common, they learned.",
   "file": "cache/27fb54f4fb8de684.wav",
@@ -361,7 +362,7 @@
  {
   "scene": "Rulers",
   "i": 1,
-  "v": 0.5,
+  "v": 5.8,
   "text": "All five found something in common, in every pair. And all five put the siblings closest.",
   "say": "All five found something in common, in every pair. And all five put the siblings closest.",
   "file": "cache/794727f4bf2b9fcf.wav",
@@ -373,7 +374,7 @@
  {
   "scene": "Rulers",
   "i": 2,
-  "v": 0.5,
+  "v": 12.8,
   "text": "But for the whole world, they split on the strangers. On three of them, GraphCast's nearest stranger is the European AI. On the other two, it's Aurora.",
   "say": "But for the whole world, they split on the strangers. On three of them, GraphCast's nearest stranger is the European AI. On the other two, it's Aurora.",
   "file": "cache/40baf83c7889325b.wav",
@@ -385,7 +386,7 @@
  {
   "scene": "Rulers",
   "i": 3,
-  "v": 0.5,
+  "v": 23.7,
   "text": "So trust the yes more than the number.",
   "say": "So trust the yes more than the number.",
   "file": "cache/45eda68ca6dcbcc0.wav",
@@ -407,7 +408,7 @@
  {
   "scene": "SameBook",
   "i": 1,
-  "v": 0.5,
+  "v": 4.0,
   "text": "Maybe because that's how weather works.",
   "say": "Maybe because that's how weather works.",
   "file": "cache/5d84025b3b57c727.wav",
@@ -418,7 +419,7 @@
  {
   "scene": "SameBook",
   "i": 2,
-  "v": 0.5,
+  "v": 7.5,
   "text": "Or maybe because they studied from the same book. Most of them learned from one big record of past weather, going back to 1979.",
   "say": "Or maybe because they studied from the same book. Most of them learned from one big record of past weather, going back to 1979.",
   "file": "cache/2f0729c5dc309eef.wav",
@@ -430,7 +431,7 @@
  {
   "scene": "SameBook",
   "i": 3,
-  "v": 0.5,
+  "v": 17.7,
   "text": "This test can't tell you which it was.",
   "say": "This test can't tell you which it was.",
   "file": "cache/63086ad1c3190410.wav",
@@ -453,7 +454,7 @@
  {
   "scene": "WhyCare",
   "i": 1,
-  "v": 0.5,
+  "v": 6.7,
   "text": "But if they come from AIs that picture the weather in the same way, they might also be wrong in the same way.",
   "say": "But if they come from AIs that picture the weather in the same way, they might also be wrong in the same way.",
   "file": "cache/598fca0be6478487.wav",
@@ -464,7 +465,7 @@
  {
   "scene": "WhyCare",
   "i": 2,
-  "v": 0.5,
+  "v": 14.2,
   "text": "The team raises that as a possibility. They haven't tested it yet.",
   "say": "The team raises that as a possibility. They haven't tested it yet.",
   "file": "cache/0136da6f3683bf97.wav",
@@ -487,7 +488,7 @@
  {
   "scene": "Payoff",
   "i": 1,
-  "v": 0.5,
+  "v": 3.9,
   "text": "The siblings, mostly. The strangers, only partly.",
   "say": "The siblings, mostly. The strangers, only partly.",
   "file": "cache/d578e886c4030791.wav",
@@ -499,7 +500,7 @@
  {
   "scene": "Payoff",
   "i": 2,
-  "v": 0.5,
+  "v": 8.7,
   "text": "But most of that part wasn't built in. They came to it by learning.",
   "say": "But most of that part wasn't built in. They came to it by learning.",
   "file": "cache/5bb222e2c078fd82.wav",
@@ -523,7 +524,7 @@
  {
   "scene": "End",
   "i": 1,
-  "v": 0.5,
+  "v": 9.3,
   "text": "The paper is linked in the description.",
   "say": "The paper is linked in the description.",
   "file": "cache/8664dda2d3221f01.wav",

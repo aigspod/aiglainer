@@ -89,13 +89,13 @@ SEGMENTS = [
     dict(title='The trap', music='sting', lines=[
         ('H', "Before the team trusted their score, they gave it a test that it ought to fail."),
         ('H', "They took two of these AIs, two sizes of the same design, but they left out the training. They were built the right way, but the settings inside were random. These two know nothing. They've never seen a day of weather."),
-        ('H', "Then they showed both of them the weather of June 1, 2020, and compared the books."),
+        ('H', "Then they showed both of them the weather of the first of June, 2020, and compared the books."),
         ('H', "The score should be terrible."),
         ('H', "It was 98.", 0.7),
-        ('H', "And the same two AIs, after training? 90."),
+        ('H', "And the same two designs, after training? 90."),
         ('H', "So by that measure, two forecasters who know nothing agree better than two who know a lot. Something's wrong. But what?", 0.6),
         ('H', "Think about what's on any weather map, on any day. It's cold near the poles. It's warm near the equator. And if you put two cold places into a machine, even a machine with random settings, you tend to get two similar pages out."),
-        ('H', "So both blank books say that Greenland goes with Antarctica, and that Kenya goes with Brazil. They match beautifully. And it means nothing. They only agree on what nobody would ever argue about."),
+        ('H', "So both blank books say that Greenland goes with Antarctica, and that Kenya goes with Brazil. They match beautifully. And it means nothing. Most of what they agree on is what nobody would ever argue about."),
     ]),
 
     dict(title='Slide the tune', music='sting', lines=[
@@ -107,11 +107,11 @@ SEGMENTS = [
         ('~', 'slid'),
         ('H', "The beat still fits. The notes don't. So whatever still goes together now, that was only the beat."),
         ('H', "The team did the same thing, with the Earth. Imagine each captain's pages laid out on a globe, every page in its own place. Now take one of the two globes, and turn it. Say, until its London sits where the other one has Winnipeg. Those two cities are about as far north as each other. So cold is still on top of cold, and the tropics are still on top of the tropics. That's the beat. But the storms don't line up anymore. Those are the notes."),
-        ('H', "Then you work out the score again. And whatever you get now, that's the easy part."),
+        ('H', "Then you work out the score again. And whatever you get now, that's mostly the easy part."),
         ('H', "They did that 200 times, with a different turn each time. They took one of the best scores that turning could get, one that only about one turn in twenty beats, and said, this is our new zero. Only what's above that counts."),
         ('H', "So. Our two blank forecasters, who had 98.", 0.5),
         ('H', "They have nothing left. Zero.", 0.7),
-        ('H', "And the trained ones, who had 90, keep 81."),
+        ('H', "And the trained ones, who had 90, come out at 81 on this new scale."),
         ('H', "It's the same two pairs of books. But now you're asking the right question of them."),
     ]),
 
@@ -150,9 +150,9 @@ SEGMENTS = [
     ]),
 
     dict(title='The same book, or the same world', music='sting', lines=[
-        ('H', "There are two answers, and I can't tell you which one is right."),
+        ('H', "There are two possible reasons, and I can't tell you which one is right. It could be both."),
         ('H', "The first is the exciting one. There's only one atmosphere, and it works in one way. If you study it hard enough, you end up finding what's really there. Two people who've never met can both find out that the Earth is round. The same group in Munich has suggested something like that, that these AIs may be closing in on one shared description of the atmosphere."),
-        ('H', "The second answer is more ordinary. They all went to the same school. Most of these AIs learned from the same record of past weather, starting in 1979. It's a very good record. But it isn't the weather itself. It's one center's best reconstruction of it, and it has its own habits. So if two students make the same choices, it may be the world. Or it may be the textbook."),
+        ('H', "The second one is more ordinary. They all went to the same school. Most of these AIs learned from the same record of past weather, starting in 1979. It's a very good record. But it isn't the weather itself. It's one center's best reconstruction of it, and it has its own habits. So if two students make the same choices, it may be the world. Or it may be the textbook."),
         ('H', "This study can't separate those two. It shows that the shared part came with the training. It doesn't show which half of the training it came from, the world, or the book."),
         ('H', "To find out, I suppose you'd want forecasters that learned from different records, and then you'd do the test again. I'd like to hear about that one."),
     ]),
@@ -163,8 +163,8 @@ SEGMENTS = [
         ('H', "GraphCast writes 16 drafts. And with each one, it changes a little. Compare any draft with the next, and it's almost always about 99 out of 100. But it adds up. By the end, compared with where it started, it's down to 30 or so. It's like somebody correcting one text, a line here and a line there."),
         ('H', "Aurora writes 48, and it's nothing like that. For six drafts, almost nothing changes. And then the seventh one is suddenly very different. It's quieter for a while. Then it happens again. There are four of those jumps altogether."),
         ('H', "What's going on there? It's not the weather. It's the way it was built. At those points, Aurora switches to a smaller map of the world. A coarser one, where every square covers more ground, so it can deal with the big picture. And then to a coarser one still. And later, it goes back up again, to the fine one."),
-        ('H', "But if you shrink a map, you lose the details. So it keeps a copy. Draft number six, the last one before the shrinking, is put aside. It's handed back once the map is at full size again. And at the very end, it's joined on once more."),
-        ('H', "And you can see that in the score. Halfway through, there are drafts that have almost nothing in common with the first one. But the last one is a lot like it again. That's not a mystery. Half of it is draft number six."),
+        ('H', "But if you shrink a map, you can lose the details. So it keeps a copy. Draft number six, the last one before the shrinking, is put aside. It's handed back once the map is at full size again. And at the very end, it's joined on once more."),
+        ('H', "And you can see that in the score. Halfway through, there are drafts that have almost nothing in common with the first one. But the last one is a lot like it again. That's probably no mystery. Half of it is draft number six."),
         ('H', "ArchesWeather shrinks its map as well, and it keeps a copy as well. But its copy goes in earlier, and then it's worked over a few more times. And its last draft has almost nothing in common with its first. The paper doesn't say if that's the reason. But it does show you something. How a book gets written depends a lot on how the AI was built."),
     ]),
 
@@ -181,13 +181,13 @@ SEGMENTS = [
         ('H', "There's an earlier study from the same group, and it looked at the forecasts themselves, over several years. It found that AI forecasters tend to have their good days and their bad days together. More than they do with the older, physics kind. The AIs also all start from the same data, which could help to explain it. The team looked into that, and they don't think it's enough. So it's not quite what you'd want from a second opinion."),
         ('H', "And there's one known weakness that they seem to share. In the real atmosphere, a tiny disturbance can grow, and in the end, it can change the weather far away. People call it the butterfly effect. The AIs that have been tested mostly don't do that properly. The small thing stays too small. And it seems to happen with most designs."),
         ('H', "So you can see why someone would want to look inside. If the forecasters share a picture, maybe they share its blind spots."),
-        ('H', "But I have to be careful here, because that's the step that nobody has taken yet. This paper doesn't show that forecasters with similar books make similar mistakes. The authors say so. They say what you'd have to do. Take the pairs that are most alike inside, and check if they really do go wrong on the same days. That's the experiment to wait for."),
+        ('H', "But I have to be careful here, because that's a step this paper doesn't take. It doesn't show that forecasters with similar books make similar mistakes. The authors say so. They say what you'd have to do. Take the pairs that are most alike inside, and check if they really do go wrong on the same days. That's the experiment to wait for."),
     ]),
 
     dict(title='How sure are we?', music='sting', lines=[
         ('H', "So how sure can we be about the rest of it?"),
         ('H', "It's six AIs, and three of them are siblings. It's one year, 2020. For many of the tests, it's one day, and then a second one to check."),
-        ('H', "The spinning trick has its limits, too. If you turn a globe, the mountains and the coastlines turn with it. So two forecasters can still pick up a few points, just because both of them know where the land is. The team thinks that it's a small effect, and they have a way to check. They compare an AI with itself, months apart. The storms are all different by then, so whatever's left must be something that never changes. For most of them, that's very little."),
+        ('H', "The spinning trick has its limits, too. If you turn a globe, the mountains and the coastlines turn with it. So two forecasters can still pick up a few points, just because both of them know where the land is. The team thinks that it's a small effect, and they have a way to check. They compare an AI with itself, months apart. The storms are all different by then, so whatever's left is probably something that hardly ever changes. For most of them, that's very little."),
         ('H', "But not for ArchesWeather. With itself, months apart, it still gets about 75. Either it writes a lot in its book that has nothing to do with the day, or the trick doesn't work on it. They don't know which, and they say so."),
         ('H', "And one more thing. Two forecasters can have the same picture, and still do something different with it. The score only looks at the page. It doesn't look at what they do next."),
     ]),
@@ -196,7 +196,7 @@ SEGMENTS = [
         ('H', "So. Two logbooks. Two codes that nobody can read. Did they see the same sky?"),
         ('H', "You can find out. You don't have to read them. You ask which pages are alike. And then you have to do the part that's easy to forget. You turn one of the globes, and you ask how much they'd agree anyway."),
         ('H', "When you do that with these AIs, the answer isn't yes, and it isn't no. They share a part of it. And most of that, nobody built in. They had to learn it. But we don't know yet if they learned it from the sky, or from the same book about the sky."),
-        ('H', "I think I'll keep the trick, though. It's useful for more than weather. Whenever two people agree, there's an easy part. The poles are cold. July is warm. It's nice to agree on that. But it's not why you asked two of them."),
+        ('H', "I think I'll keep the trick, though. It's useful for more than weather. Whenever two people agree, there's an easy part. The poles are cold. The tropics are warm. It's nice to agree on that. But it's not why you asked two of them."),
         ('~', 'chime'),
         ('H?', "Here's a question to think about. Who do you go to for a second opinion? And how much of what they'd tell you did the two of you learn in the same place?", 0.6),
         ('H', "The paper is linked in the notes. Thank you for listening. And, good night.", 0.3),

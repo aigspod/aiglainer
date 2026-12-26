@@ -142,7 +142,7 @@ class Spin(Scene):
                 k = ramp(t, t0, .5) * (1 - ramp(t, self.X, .4)); yy = y - r * math.sin(math.radians(lt - 16)); scrawl(c, s, 580, yy + 10, 62, cc, k, 'right')
                 arrowink(c, 595, yy - 8, x - r * math.cos(math.radians(lt - 16)) + 40, yy, t, cc, k, 6, k)
             k = ramp(t, self.X + .3, .5); ring(c, x, y - 60, 78, t, ry=150, w=9, colour='c', a=k * (1 - ramp(t, self.Z, .5)), seed=50, prog=k); scrawl(c, 'the storms', 1375, 560, 64, 'c', k); scrawl(c, 'don’t line up', 1375, 624, 64, 'c', k)
-            k = ramp(t, self.Z + .4, .5); card(c, 1370, 710, ['what still matches', '= the easy part'], t, k, -2, 50)
+            k = ramp(t, self.Z + .4, .5); card(c, 1370, 710, ['what still matches', 'is mostly easy'], t, k, -2, 50)
         tag(c, 'real weather, ERA5, 1 June 2020, in two made-up colorings  ·  the picture is ours, the turn is the paper’s', a=a)
 
 
@@ -182,7 +182,7 @@ class NewZero(Scene):
 class Guess(Scene):
     """The experiment of this video: a pause where the viewer has to guess."""
     dur = END['Guess']; chapter = 1
-    H = AT('Guess', 0, 'They had 98'); G = AT('Guess', 1); W = AT('Guess', 1, "What's left"); N = AT('Guess', 2); Z = AT('Guess', 2, 'Zero'); T = AT('Guess', 3); K = AT('Guess', 3, 'They keep')
+    H = AT('Guess', 0, 'They had 98'); G = AT('Guess', 1); W = AT('Guess', 1, "What's left"); N = AT('Guess', 2); Z = AT('Guess', 2, 'Zero'); T = AT('Guess', 3); K = AT('Guess', 3, 'On the new')
     cues = [(0.2, 'whoosh'), (H + .3, 'pop'), (N - 3.2, 'tick'), (N - 2.2, 'tick'), (N - 1.2, 'tick'), (Z, 'impact_soft'), (K + .4, 'chime')]
 
     def draw(self, c, t):
@@ -258,12 +258,12 @@ class Limits(Scene):
             k = p * ramp(t, self.M + .8, .5); scrawl(c, 'the land', 1090, 520, 84, 'y', k); scrawl(c, 'is there every day', 1090, 600, 70, 'ink', k); text(c, 'worth a few points', 1094, 690, 38, 500, 'muted', p * ramp(t, self.L, .5))
         if m > 0:
             ai(c, 'Arches', 260, 900, 1.25, t, m, (.8, -.2), .1, label='ArchesWeather')
-            for i, (key, x, s) in enumerate((('0124', 480, 'one week'), ('0703', 1150, 'another, months away'))):
+            for i, (key, x, s) in enumerate((('0124', 480, 'a few days'), ('0703', 1150, 'a few others, months away'))):
                 flat(c, x, 330, 620, t, key, 'real', a=m * ramp(t, self.P + .5 * i, .6), label=s, seed=905 + i)
             k = window(t, self.W, self.V + .2); scrawl(c, 'different storms: almost nothing left?', 1125, 780, 60, 'ink', k, 'center')
             k = ramp(t, self.V + .5, .5); big_score(c, 75, 1000, 900, 200, 'c', k); text(c, 'out of 100,', 1150, 835, 36, 500, 'muted', k); text(c, 'after the spin', 1150, 880, 36, 500, 'muted', k)
             scrawl(c, 'why?', 1530, 880, 110, 'c', ramp(t, self.H, .5), 'center')
-        tag(c, 'measured: ' + SRC + ', Fig. 3 (about 75)  ·  maps: ERA5, a day from each week' if t > self.A else 'illustration  ·  ' + ERA, a=a)
+        tag(c, 'measured: ' + SRC + ', Fig. 3 (about 75)  ·  maps: ERA5, one day from each' if t > self.A else 'illustration  ·  ' + ERA, a=a)
 
 
 def sun(c, x, y, r, t, a=1.0):

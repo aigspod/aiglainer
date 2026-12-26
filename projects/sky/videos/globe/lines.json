@@ -14,7 +14,7 @@
  {
   "scene": "ColdOpen",
   "i": 1,
-  "v": 0.5,
+  "v": 11.5,
   "text": "Researchers showed them both the same weather, and scored how alike they were inside. Out of 100, they got 98.",
   "say": "Researchers showed them both the same weather, and scored how alike they were inside. Out of 100, they got 98.",
   "file": "cache/0434b34c7d486977.wav",
@@ -26,19 +26,19 @@
  {
   "scene": "ColdOpen",
   "i": 2,
-  "v": 0.5,
-  "text": "Then they scored the same two AIs after training. 90.",
-  "say": "Then they scored the same two AIs after training. 90.",
-  "file": "cache/fb55a3c55a88ee25.wav",
+  "v": 20.3,
+  "text": "Then they scored the same two designs after training. 90.",
+  "say": "Then they scored the same two designs after training. 90.",
+  "file": "cache/86958cdffeef0901.wav",
   "paced": true,
-  "dur": 4.612,
-  "heard": "Then they scored the same two AIs after training. Ninety.",
+  "dur": 4.787,
+  "heard": "Then they scored the same two designs after training, 90.",
   "wer": 0.0
  },
  {
   "scene": "ColdOpen",
   "i": 3,
-  "v": 0.5,
+  "v": 25.4,
   "text": "So what were the blank ones agreeing about?",
   "say": "So what were the blank ones agreeing about?",
   "file": "cache/6938c3c7336c3b2a.wav",
@@ -61,7 +61,7 @@
  {
   "scene": "Title",
   "i": 1,
-  "v": 0.5,
+  "v": 7.7,
   "text": "It's in a new study, not yet peer reviewed. And all you need is a globe.",
   "say": "It's in a new study, not yet peer reviewed. And all you need is a globe.",
   "file": "cache/fb8d75aaaeac9d12.wav",
@@ -84,7 +84,7 @@
  {
   "scene": "Score",
   "i": 1,
-  "v": 0.5,
+  "v": 3.7,
   "text": "Inside, an AI turns every place on Earth into a list of numbers. The lists of two AIs don't look anything like each other.",
   "say": "Inside, an AI turns every place on Earth into a list of numbers. The lists of two AIs don't look anything like each other.",
   "file": "cache/b339908818e8a821.wav",
@@ -96,7 +96,7 @@
  {
   "scene": "Score",
   "i": 2,
-  "v": 0.5,
+  "v": 13.4,
   "text": "So you ask each AI which places have similar lists.",
   "say": "So you ask each AI which places have similar lists.",
   "file": "cache/ca03a30391d0f37e.wav",
@@ -107,7 +107,7 @@
  {
   "scene": "Score",
   "i": 3,
-  "v": 0.5,
+  "v": 17.9,
   "text": "If both give the same answers, for all the places, that's 100.",
   "say": "If both give the same answers, for all the places, that's 100.",
   "file": "cache/bf439172e3243024.wav",
@@ -130,7 +130,7 @@
  {
   "scene": "Easy",
   "i": 1,
-  "v": 0.5,
+  "v": 7.0,
   "text": "That's there every single day. And you don't have to learn it.",
   "say": "That's there every single day. And you don't have to learn it.",
   "file": "cache/46a8bc75f0c613fc.wav",
@@ -142,7 +142,7 @@
  {
   "scene": "Easy",
   "i": 2,
-  "v": 0.5,
+  "v": 12.0,
   "text": "Put two cold places into a machine with random settings, and you'll usually get two similar lists out. So both blank AIs say: the poles go together, and the tropics go together.",
   "say": "Put two cold places into a machine with random settings, and you'll usually get two similar lists out. So both blank AIs say: the poles go together, and the tropics go together.",
   "file": "cache/430bb5e4ba29e591.wav",
@@ -154,7 +154,7 @@
  {
   "scene": "Easy",
   "i": 3,
-  "v": 0.5,
+  "v": 24.8,
   "text": "They match. And neither knows a thing about weather.",
   "say": "They match. And neither knows a thing about weather.",
   "file": "cache/aecad10f1fb9fa98.wav",
@@ -177,7 +177,7 @@
  {
   "scene": "Spin",
   "i": 1,
-  "v": 0.5,
+  "v": 3.7,
   "text": "Picture each AI's answers painted on its own globe, one inside the other.",
   "say": "Picture each AI's answers painted on its own globe, one inside the other.",
   "file": "cache/38988ae0a0d5e3a0.wav",
@@ -188,7 +188,7 @@
  {
   "scene": "Spin",
   "i": 2,
-  "v": 0.5,
+  "v": 9.8,
   "text": "Now spin one of them, until its London sits over the other one's Winnipeg. Cold is still over cold. Warm is still over warm.",
   "say": "Now spin one of them, until its London sits over the other one's Winnipeg. Cold is still over cold. Warm is still over warm.",
   "file": "cache/4b32fe3adb159961.wav",
@@ -200,7 +200,7 @@
  {
   "scene": "Spin",
   "i": 3,
-  "v": 0.5,
+  "v": 19.4,
   "text": "But the storms don't line up anymore. Score the two again.",
   "say": "But the storms don't line up anymore. Score the two again.",
   "file": "cache/afa1cba70a90d2b9.wav",
@@ -212,12 +212,12 @@
  {
   "scene": "Spin",
   "i": 4,
-  "v": 0.5,
-  "text": "Whatever they get this time is the easy part.",
-  "say": "Whatever they get this time is the easy part.",
-  "file": "cache/07db3c3fb731bf52.wav",
-  "dur": 3.475,
-  "heard": "Whatever they get this time is the easy part.",
+  "v": 24.2,
+  "text": "Whatever they get this time is mostly the easy part.",
+  "say": "Whatever they get this time is mostly the easy part.",
+  "file": "cache/c47c223ec5cd113f.wav",
+  "dur": 3.975,
+  "heard": "Whatever they get this time is mostly the easy part.",
   "wer": 0.0
  },
  {
@@ -234,7 +234,7 @@
  {
   "scene": "NewZero",
   "i": 1,
-  "v": 0.5,
+  "v": 5.9,
   "text": "Then they took one of the best scores that spinning could get. Only about one spin in twenty beats it.",
   "say": "Then they took one of the best scores that spinning could get. Only about one spin in twenty beats it.",
   "file": "cache/1b6947b8d0368f02.wav",
@@ -246,12 +246,13 @@
  {
   "scene": "NewZero",
   "i": 2,
-  "v": 0.5,
-  "text": "And that became the new zero.",
-  "say": "And that became the new zero.",
-  "file": "cache/cb7e3b5bd12be2b4.wav",
-  "dur": 2.45,
-  "heard": "and that became the new zero",
+  "v": 12.9,
+  "text": "And that became the new zero. It doesn't mean they share nothing. It means they do no better than a lucky spin.",
+  "say": "And that became the new zero. It doesn't mean they share nothing. It means they do no better than a lucky spin.",
+  "file": "cache/2a84d45165d9ac56.wav",
+  "paced": true,
+  "dur": 7.394,
+  "heard": "And that became the new zero. It doesn't mean they share nothing. It means they do no better than a lucky spin.",
   "wer": 0.0
  },
  {
@@ -269,7 +270,7 @@
  {
   "scene": "Guess",
   "i": 1,
-  "v": 0.5,
+  "v": 5.2,
   "text": "Take a guess. What's left, after the globe test?",
   "say": "Take a guess. What's left, after the globe test?",
   "file": "cache/f27a35b9888eefa4.wav",
@@ -281,7 +282,7 @@
  {
   "scene": "Guess",
   "i": 2,
-  "v": 0.5,
+  "v": 12.5,
   "text": "Nothing. Zero.",
   "say": "Nothing. Zero.",
   "file": "cache/033f28e0ef6cad9a.wav",
@@ -293,14 +294,14 @@
  {
   "scene": "Guess",
   "i": 3,
-  "v": 0.5,
-  "text": "And the trained pair, that had 90? They keep 81.",
-  "say": "And the trained pair, that had 90? They keep 81.",
-  "file": "cache/0fb36cc22d26973b.wav",
+  "v": 15.5,
+  "text": "And the trained pair, that had 90? On the new scale, 81.",
+  "say": "And the trained pair, that had 90? On the new scale, 81.",
+  "file": "cache/e6ffc9b9d4e2433a.wav",
   "paced": true,
-  "dur": 4.654,
-  "heard": "and the train pair that had ninety they keep eighty-one",
-  "wer": 0.091
+  "dur": 5.235,
+  "heard": "and the train pair that had ninety on the new scale eighty one",
+  "wer": 0.077
  },
  {
   "scene": "Turn",
@@ -316,12 +317,12 @@
  {
   "scene": "Turn",
   "i": 1,
-  "v": 0.5,
-  "text": "The new one says that what they really share, they learned.",
-  "say": "The new one says that what they really share, they learned.",
-  "file": "cache/4ac1e0a85bb9f1b6.wav",
-  "dur": 3.625,
-  "heard": "The new one says that what they really share, they learned.",
+  "v": 6.2,
+  "text": "The new one says that most of what they really share, they learned.",
+  "say": "The new one says that most of what they really share, they learned.",
+  "file": "cache/3f7bd85180afca78.wav",
+  "dur": 4.1,
+  "heard": "The new one says that most of what they really share, they learned.",
   "wer": 0.0
  },
  {
@@ -338,7 +339,7 @@
  {
   "scene": "Tie",
   "i": 1,
-  "v": 0.5,
+  "v": 3.5,
   "text": "Take an AI from the European weather center, next to GraphCast, from Google DeepMind. 54.",
   "say": "Take an AI from the European weather center, next to GraphCast, from Google DeepMind. 54.",
   "file": "cache/e421df8350eec9bf.wav",
@@ -350,7 +351,7 @@
  {
   "scene": "Tie",
   "i": 2,
-  "v": 0.5,
+  "v": 11.9,
   "text": "The same European AI, next to Microsoft's Aurora. Also 54. It looks like a tie.",
   "say": "The same European AI, next to Microsoft's Aurora. Also 54. It looks like a tie.",
   "file": "cache/fda1de20346fcc7f.wav",
@@ -362,7 +363,7 @@
  {
   "scene": "Tie",
   "i": 3,
-  "v": 0.5,
+  "v": 19.8,
   "text": "Now do the globe test. The first pair keeps 29. The second keeps 10.",
   "say": "Now do the globe test. The first pair keeps 29. The second keeps 10.",
   "file": "cache/749a324629dea0f9.wav",
@@ -374,7 +375,7 @@
  {
   "scene": "Tie",
   "i": 4,
-  "v": 0.5,
+  "v": 26.3,
   "text": "So it wasn't a tie.",
   "say": "So it wasn't a tie.",
   "file": "cache/ac76cda8262e51bf.wav",
@@ -396,7 +397,7 @@
  {
   "scene": "Limits",
   "i": 1,
-  "v": 0.5,
+  "v": 3.2,
   "text": "Mountains and coastlines don't move from day to day, so two AIs can still pick up a few points by knowing where the land is.",
   "say": "Mountains and coastlines don't move from day to day, so two AIs can still pick up a few points by knowing where the land is.",
   "file": "cache/5bc4440b3df0bd64.wav",
@@ -407,19 +408,19 @@
  {
   "scene": "Limits",
   "i": 2,
-  "v": 0.5,
-  "text": "And one AI, called ArchesWeather, gave an odd result. The team compared its picture of one week with its picture of another, months away.",
-  "say": "And one AI, called ArchesWeather, gave an odd result. The team compared its picture of one week with its picture of another, months away.",
-  "file": "cache/8e894ccc70486d57.wav",
+  "v": 12.4,
+  "text": "And one AI, called ArchesWeather, gave an odd result. The team compared its picture of the weather over a few days with its picture of a few other days, months away.",
+  "say": "And one AI, called Arches Weather, gave an odd result. The team compared its picture of the weather over a few days with its picture of a few other days, months away.",
+  "file": "cache/747d266754cc762f.wav",
   "paced": true,
-  "dur": 9.502,
-  "heard": "And one AI, called Archesweather, gave an odd result. The team compared its picture of one week with its picture of another, months away.",
+  "dur": 11.252,
+  "heard": "And one AI, called Arch's Weather, gave an odd result. The team compared its picture of the weather over a few days with its picture of a few other days, months away.",
   "wer": 0.0
  },
  {
   "scene": "Limits",
   "i": 3,
-  "v": 0.5,
+  "v": 22.4,
   "text": "The storms are all different by then, so there should be almost nothing left. It still got about 75.",
   "say": "The storms are all different by then, so there should be almost nothing left. It still got about 75.",
   "file": "cache/12f3be551ec9aa27.wav",
@@ -431,7 +432,7 @@
  {
   "scene": "Limits",
   "i": 4,
-  "v": 0.5,
+  "v": 30.1,
   "text": "Maybe it holds on to something that hardly changes. Maybe the spin misses something. The team doesn't know.",
   "say": "Maybe it holds on to something that hardly changes. Maybe the spin misses something. The team doesn't know.",
   "file": "cache/812804ae9f2e0747.wav",
@@ -455,7 +456,7 @@
  {
   "scene": "Payoff",
   "i": 1,
-  "v": 0.5,
+  "v": 11.0,
   "text": "Ask them about next Tuesday.",
   "say": "Ask them about next Tuesday.",
   "file": "cache/185b812f814d3e4a.wav",
@@ -478,7 +479,7 @@
  {
   "scene": "End",
   "i": 1,
-  "v": 0.5,
+  "v": 9.3,
   "text": "The paper is linked in the description.",
   "say": "The paper is linked in the description.",
   "file": "cache/8664dda2d3221f01.wav",

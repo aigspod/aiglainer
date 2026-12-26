@@ -14,7 +14,7 @@ SCENES = [
         (0.5, "You don't translate. You ask both of them the same question. Which places look alike to you?"),
         (7.2, "Is Paris like London? Is Paris like Cairo?"),
         (11.7, "Do that for thousands of places. If the answers keep matching, they've sorted the weather in the same way, without sharing a single word."),
-        (21.2, "Researchers in Munich tried it on six weather AIs. You have to leave out the obvious, like cold poles and warm tropics."),
-        (30.0, "After that, AIs from different makers matched only partly. How much, and why, is in Six AIs, One Sky."),
+        (21.2, "Researchers in Munich tried it on six weather AIs. You have to allow for the obvious, like cold poles and warm tropics."),
+        (30.1, "After that, AIs from different makers matched only partly. How much, and why, is in Six AIs, One Sky."),
     ]),
 ]

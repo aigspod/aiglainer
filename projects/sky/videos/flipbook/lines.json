@@ -14,7 +14,7 @@
  {
   "scene": "ColdOpen",
   "i": 1,
-  "v": 0.5,
+  "v": 7.8,
   "text": "If you could watch, you might expect its picture of the weather to change a little with each step, until it's finished.",
   "say": "If you could watch, you might expect its picture of the weather to change a little with each step, until it's finished.",
   "file": "cache/f9cdea1252013c12.wav",
@@ -25,7 +25,7 @@
  {
   "scene": "ColdOpen",
   "i": 2,
-  "v": 0.5,
+  "v": 15.6,
   "text": "But it hardly changes at first. Then it jumps.",
   "say": "But it hardly changes at first. Then it jumps.",
   "file": "cache/29b38fcbaa50c7cd.wav",
@@ -37,7 +37,7 @@
  {
   "scene": "ColdOpen",
   "i": 3,
-  "v": 0.5,
+  "v": 20.0,
   "text": "And near the end, it goes back to something like the beginning.",
   "say": "And near the end, it goes back to something like the beginning.",
   "file": "cache/bb82a151a9081230.wav",
@@ -60,7 +60,7 @@
  {
   "scene": "Title",
   "i": 1,
-  "v": 0.5,
+  "v": 10.3,
   "text": "So a team in Munich looked at every step. Their study is new, and not yet peer reviewed.",
   "say": "So a team in Munich looked at every step. Their study is new, and not yet peer reviewed.",
   "file": "cache/ed16e6088000a685.wav",
@@ -84,7 +84,7 @@
  {
   "scene": "Flipbook",
   "i": 1,
-  "v": 0.5,
+  "v": 4.7,
   "text": "The weather outside isn't moving. This is the AI, thinking about one moment.",
   "say": "The weather outside isn't moving. This is the AI, thinking about one moment.",
   "file": "cache/1fe89f4776ffde72.wav",
@@ -96,7 +96,7 @@
  {
   "scene": "Flipbook",
   "i": 2,
-  "v": 0.5,
+  "v": 11.1,
   "text": "And on each page, there's a drawing of the world's weather. Only it's drawn in numbers.",
   "say": "And on each page, there's a drawing of the world's weather. Only it's drawn in numbers.",
   "file": "cache/d1c84f89ede2ec1f.wav",
@@ -108,7 +108,7 @@
  {
   "scene": "Flipbook",
   "i": 3,
-  "v": 0.5,
+  "v": 17.5,
   "text": "To compare two pages, you ask which places look alike on each one, and check if the answers match.",
   "say": "To compare two pages, you ask which places look alike on each one, and check if the answers match.",
   "file": "cache/8576e4de53520a67.wav",
@@ -119,14 +119,14 @@
  {
   "scene": "Flipbook",
   "i": 4,
-  "v": 0.5,
-  "text": "A hundred means the pages say the same thing. Zero means they match no better than any two weather maps would, with their cold poles and warm tropics.",
-  "say": "A hundred means the pages say the same thing. Zero means they match no better than any two weather maps would, with their cold poles and warm tropics.",
-  "file": "cache/8a5163a33c8c8bfd.wav",
+  "v": 25.0,
+  "text": "A hundred means the pages say the same thing. Zero means they match no better than two unrelated weather maps might, since those share cold poles and warm tropics, too.",
+  "say": "A hundred means the pages say the same thing. Zero means they match no better than two unrelated weather maps might, since those share cold poles and warm tropics, too.",
+  "file": "cache/e164a3ee97f01c76.wav",
   "paced": true,
-  "dur": 10.374,
-  "heard": "a hundred means the pages say the same thing zero means they match no better than any two weather maps would with their cold poles and warm tropics",
-  "wer": 0.0
+  "dur": 11.998,
+  "heard": "a hundred means the pages say the same thing zero means they match no better than two unrelated whether maps might since those share cold poles and warm tropics too",
+  "wer": 0.033
  },
  {
   "scene": "Edits",
@@ -143,7 +143,7 @@
  {
   "scene": "Edits",
   "i": 1,
-  "v": 0.5,
+  "v": 7.2,
   "text": "Nearly every page is almost the same as the one before it. 99 out of 100.",
   "say": "Nearly every page is almost the same as the one before it. 99 out of 100.",
   "file": "cache/226ea84f9c367b16.wav",
@@ -155,7 +155,7 @@
  {
   "scene": "Edits",
   "i": 2,
-  "v": 0.5,
+  "v": 14.6,
   "text": "But small changes add up. By the last page, it's down to about 30, compared with the first.",
   "say": "But small changes add up. By the last page, it's down to about 30, compared with the first.",
   "file": "cache/34ee25a776f46330.wav",
@@ -167,7 +167,7 @@
  {
   "scene": "Edits",
   "i": 3,
-  "v": 0.5,
+  "v": 21.9,
   "text": "A little at a time, with a bigger change right at the end.",
   "say": "A little at a time, with a bigger change right at the end.",
   "file": "cache/5a5ec34dffddaeb6.wav",
@@ -190,7 +190,7 @@
  {
   "scene": "Jumps",
   "i": 1,
-  "v": 0.5,
+  "v": 5.7,
   "text": "Pages one to six, almost no change.",
   "say": "Pages one to six, almost no change.",
   "file": "cache/bba5df24a1dedd2d.wav",
@@ -201,7 +201,7 @@
  {
   "scene": "Jumps",
   "i": 2,
-  "v": 0.5,
+  "v": 9.4,
   "text": "Then page seven. Compared with page six, it scores 22.",
   "say": "Then page seven. Compared with page six, it scores 22.",
   "file": "cache/aff14dcc93537ef6.wav",
@@ -213,7 +213,7 @@
  {
   "scene": "Jumps",
   "i": 3,
-  "v": 0.5,
+  "v": 15.1,
   "text": "Some pages later, there's another jump, and that one scores 6.",
   "say": "Some pages later, there's another jump, and that one scores 6.",
   "file": "cache/0ca394628354fc04.wav",
@@ -224,7 +224,7 @@
  {
   "scene": "Jumps",
   "i": 4,
-  "v": 0.5,
+  "v": 20.3,
   "text": "There are four of these jumps in all. It isn't one long scene. It's a book with chapters.",
   "say": "There are four of these jumps in all. It isn't one long scene. It's a book with chapters.",
   "file": "cache/9eb9da730ee4a568.wav",
@@ -248,7 +248,7 @@
  {
   "scene": "Shrink",
   "i": 1,
-  "v": 0.5,
+  "v": 7.0,
   "text": "At the first jump, Aurora shrinks its map, so that every square covers more of the world.",
   "say": "At the first jump, Aurora shrinks its map, so that every square covers more of the world.",
   "file": "cache/9d816048ec9521b7.wav",
@@ -259,7 +259,7 @@
  {
   "scene": "Shrink",
   "i": 2,
-  "v": 0.5,
+  "v": 13.8,
   "text": "At the second, it shrinks it again.",
   "say": "At the second, it shrinks it again.",
   "file": "cache/bc7d25be6f6a1cb1.wav",
@@ -270,7 +270,7 @@
  {
   "scene": "Shrink",
   "i": 3,
-  "v": 0.5,
+  "v": 17.2,
   "text": "Then at the third and the fourth, it blows the map back up.",
   "say": "Then at the third and the fourth, it blows the map back up.",
   "file": "cache/9749724e6d496c2a.wav",
@@ -292,19 +292,19 @@
  {
   "scene": "Wire",
   "i": 1,
-  "v": 0.5,
-  "text": "When you shrink a map, you lose the fine detail. So it helps to keep a copy.",
-  "say": "When you shrink a map, you lose the fine detail. So it helps to keep a copy.",
-  "file": "cache/490f66b66dc11201.wav",
+  "v": 3.7,
+  "text": "When you shrink a map, you can lose the fine detail. So it helps to keep a copy.",
+  "say": "When you shrink a map, you can lose the fine detail. So it helps to keep a copy.",
+  "file": "cache/69e3602921b59dd4.wav",
   "paced": true,
-  "dur": 5.494,
-  "heard": "When you shrink a map, you lose the fine detail, so it helps to keep a copy.",
+  "dur": 5.688,
+  "heard": "When you shrink a map, you can lose the fine detail, so it helps to keep a copy.",
   "wer": 0.0
  },
  {
   "scene": "Wire",
   "i": 2,
-  "v": 0.5,
+  "v": 9.7,
   "text": "The last page of chapter one is saved, and handed over to the last chapter.",
   "say": "The last page of chapter one is saved, and handed over to the last chapter.",
   "file": "cache/219189de6a7917d4.wav",
@@ -315,7 +315,7 @@
  {
   "scene": "Wire",
   "i": 3,
-  "v": 0.5,
+  "v": 15.7,
   "text": "Then at the very end, it's joined on once more. Half of the last page is that copy.",
   "say": "Then at the very end, it's joined on once more. Half of the last page is that copy.",
   "file": "cache/def9cb62c16b8adf.wav",
@@ -327,13 +327,13 @@
  {
   "scene": "Wire",
   "i": 4,
-  "v": 0.5,
-  "text": "No wonder that it looks like the beginning. It scores about 66.",
-  "say": "No wonder that it looks like the beginning. It scores about 66.",
-  "file": "cache/417d6da7e180fc20.wav",
+  "v": 22.3,
+  "text": "That could be why it looks like the beginning. It scores about 66.",
+  "say": "That could be why it looks like the beginning. It scores about 66.",
+  "file": "cache/e5ccf76350ebcf3b.wav",
   "paced": true,
-  "dur": 5.176,
-  "heard": "No wonder that it looks like the beginning. It scores about 66.",
+  "dur": 5.095,
+  "heard": "That could be why it looks like the beginning. It scores about 66.",
   "wer": 0.0
  },
  {
@@ -341,16 +341,16 @@
   "i": 0,
   "v": 0.5,
   "text": "Now compare that with another AI, ArchesWeather.",
-  "say": "Now compare that with another AI, ArchesWeather.",
-  "file": "cache/ea174ade690405e3.wav",
-  "dur": 3.875,
+  "say": "Now compare that with another AI, Arches Weather.",
+  "file": "cache/fd501173f94afa0b.wav",
+  "dur": 3.9,
   "heard": "Now compare that with another AI, Arches Weather.",
-  "wer": 0.286
+  "wer": 0.0
  },
  {
   "scene": "OtherWire",
   "i": 1,
-  "v": 0.5,
+  "v": 4.9,
   "text": "It also shrinks its map, and blows it up again. It hands a copy across, too.",
   "say": "It also shrinks its map, and blows it up again. It hands a copy across, too.",
   "file": "cache/6e6abeb6f106e41e.wav",
@@ -362,7 +362,7 @@
  {
   "scene": "OtherWire",
   "i": 2,
-  "v": 0.5,
+  "v": 11.2,
   "text": "But its copy goes in four steps before the end, and gets worked over.",
   "say": "But its copy goes in four steps before the end, and gets worked over.",
   "file": "cache/36c4adce28aedb1a.wav",
@@ -373,7 +373,7 @@
  {
   "scene": "OtherWire",
   "i": 3,
-  "v": 0.5,
+  "v": 16.8,
   "text": "And its last page scores 4 against its first.",
   "say": "And its last page scores 4 against its first.",
   "file": "cache/809e09672c831304.wav",
@@ -384,7 +384,7 @@
  {
   "scene": "OtherWire",
   "i": 4,
-  "v": 0.5,
+  "v": 20.9,
   "text": "That may be the reason. The paper doesn't say.",
   "say": "That may be the reason. The paper doesn't say.",
   "file": "cache/2ef75e19dc91a8e8.wav",
@@ -407,7 +407,7 @@
  {
   "scene": "Handwriting",
   "i": 1,
-  "v": 0.5,
+  "v": 7.1,
   "text": "For each page, the team had a kind of translator, trained to rewrite it in the style of the last page.",
   "say": "For each page, the team had a kind of translator, trained to rewrite it in the style of the last page.",
   "file": "cache/15b751c2e4a6173e.wav",
@@ -418,19 +418,19 @@
  {
   "scene": "Handwriting",
   "i": 2,
-  "v": 0.5,
-  "text": "After that, all of GraphCast's pages match at more than 80. Aurora's, at about 60.",
-  "say": "After that, all of GraphCast's pages match at more than 80. Aurora's, at about 60.",
-  "file": "cache/53ad10302a2be5f0.wav",
+  "v": 14.8,
+  "text": "After that, all of GraphCast's pages match at more than 80. Aurora's, at close to 60 or more.",
+  "say": "After that, all of GraphCast's pages match at more than 80. Aurora's, at close to 60 or more.",
+  "file": "cache/794f8b195529c2c3.wav",
   "paced": true,
-  "dur": 6.573,
-  "heard": "After that, all of GraphCast's pages match at more than 80, Aurora's at about 60.",
-  "wer": 0.0
+  "dur": 7.196,
+  "heard": "After that, all of Graphcast's pages match at more than 80. Arara's, at close to 60 or more.",
+  "wer": 0.056
  },
  {
   "scene": "Handwriting",
   "i": 3,
-  "v": 0.5,
+  "v": 21.9,
   "text": "You'd expect some of that, since it's what the translators were trained for.",
   "say": "You'd expect some of that, since it's what the translators were trained for.",
   "file": "cache/f0f0045f25dc1eab.wav",
@@ -441,7 +441,7 @@
  {
   "scene": "Handwriting",
   "i": 4,
-  "v": 0.5,
+  "v": 27.0,
   "text": "But it does mean that, for these two, a good part of the change was handwriting. Not all of it.",
   "say": "But it does mean that, for these two, a good part of the change was handwriting. Not all of it.",
   "file": "cache/e511579158d0b236.wav",
@@ -465,7 +465,7 @@
  {
   "scene": "Payoff",
   "i": 1,
-  "v": 0.5,
+  "v": 6.7,
   "text": "GraphCast keeps editing one drawing. Aurora redraws it at different sizes, and keeps an early sketch.",
   "say": "GraphCast keeps editing one drawing. Aurora redraws it at different sizes, and keeps an early sketch.",
   "file": "cache/6d3ac4e3d1fa39c1.wav",
@@ -477,7 +477,7 @@
  {
   "scene": "Payoff",
   "i": 2,
-  "v": 0.5,
+  "v": 14.4,
   "text": "And both of them make good forecasts.",
   "say": "And both of them make good forecasts.",
   "file": "cache/05950c8c6f3d5f90.wav",
@@ -500,7 +500,7 @@
  {
   "scene": "End",
   "i": 1,
-  "v": 0.5,
+  "v": 11.1,
   "text": "The paper is linked in the description.",
   "say": "The paper is linked in the description.",
   "file": "cache/8664dda2d3221f01.wav",

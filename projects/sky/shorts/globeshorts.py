@@ -46,14 +46,14 @@ class BlankSpin(Scene):
                     (x0, y0, _), (x1, y1, _) = (spot(x, 210, 140, q, lat, 0, 8) for q in (-88, 88)); (xm, ym, _) = spot(x, 210, 140, 0, lat, 0, 8); ink(c, smooth([(x0, y0), (xm, ym), (x1, y1)], False), t, 8, cc, k, 6, prog=k)
                 scrawl(c, s, 360, (108, 224)[lat == 0], 46, cc, k, 'center')
             scrawl(c, 'turned', 560, 425, 58, 'v', a * ramp(t, self.S + .4, .4), 'center'); arrowink(c, 472, 376, 648, 376, t, 'v', a * ramp(t, self.S + .4, .4), 7)
-            k = a * ramp(t, self.O, .4); text(c, 'cold on cold, warm on warm', 360, 520, 36, 700, 'f', k, 'center'); k = a * ramp(t, self.D, .4); text(c, 'storms: no match', 360, 575, 36, 700, 'c', k, 'center'); k = a * ramp(t, self.E, .4); scrawl(c, 'what’s left is the easy part', 360, 645, 56, 'y', k, 'center')
+            k = a * ramp(t, self.O, .4); text(c, 'cold on cold, warm on warm', 360, 520, 36, 700, 'f', k, 'center'); k = a * ramp(t, self.D, .4); text(c, 'storms: no match', 360, 575, 36, 700, 'c', k, 'center'); k = a * ramp(t, self.E, .4); scrawl(c, 'what’s left is mostly easy', 360, 645, 56, 'y', k, 'center')
         if b > 0:
             m = ramp(t, self.A - .1, .7); ai(c, 'GCsmall', 210, 290, .78, t, b, (.4, .2), .3 + .6 * m, 1 - m); ai(c, 'GCstd', 510, 290, .7, t, b, (-.4, .2), .3 + .6 * m, 1 - m)
             k = ramp(t, self.Z, 1.4, e_io)
             if m < .5:
                 bar(c, 60, 360, 600, 84, RAW0, KEPT0, '#7b858c', b * (1 - 2 * m), t, 1, k, num=False); big_score(c, lerp(RAW0, KEPT0, k), 360, 620, 180, 'y' if k < .5 else 'c', b * (1 - 2 * m))
             else:
-                u = 2 * m - 1; bar(c, 60, 360, 600, 84, RAW1, KEPT1, '#2f7a68', u, t, 1, ramp(t, self.A + .5, .8), num=False); big_score(c, KEPT1, 360, 620, 180, 'f', ramp(t, self.V - .1, .4))
+                u = 2 * m - 1; bar(c, 60, 360, 600, 84, RAW1, KEPT1, '#2f7a68', u, t, 1, ramp(t, self.A + .5, .8), num=False); big_score(c, KEPT1, 360, 620, 180, 'f', ramp(t, self.V - .1, .4)); text(c, 'untrained: 0', 590, 600, 34, 700, 'c', u, 'center')
             text(c, 'after training' if m > .5 else 'before training', 360, 340, 30, 600, 'muted', b * abs(2 * m - 1), 'center')
         src(c, 'measured: ' + SRC + ', Figs. 13, 25' if b > .5 else 'illustration · weather: ERA5')
 
@@ -82,7 +82,7 @@ def day(c, name, key, t, a=1.0, w=620, y=20):
 class FridayHook(Scene):
     vertical = True
     dur = END.get('FridayHook', 9)
-    N = AT('FridayHook', 1); V = AT('FridayHook', 1, 'about 30')
+    N = AT('FridayHook', 1); V = AT('FridayHook', 1, 'about 31')
     cues = [(.6, 'pop'), (N, 'whoosh_soft'), (V, 'impact_soft')]
 
     def draw(self, c, t):

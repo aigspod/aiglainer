@@ -31,7 +31,7 @@ class ColdOpen(Flip):
             k = ramp(t, self.E - .1, 3.6, e_io); v = 100 - 80 * e_smooth(np.linspace(0, 1, 48)); columns(c, X0, Y0, W_, H_, v, t, k, 1, '#8a9aa6', ticks=(1, 12, 24, 36, 48)); ptag(c, 'illustration: made-up numbers')
         else:
             p = .13 * ramp(t, self.H, 1.6, e_lin) + .74 * ramp(t, self.J - .1, self.L - self.J + .5, e_io) + .13 * ramp(t, self.L + .7, 1.4, e_io)
-            columns(c, X0, Y0, W_, H_, AU[:, 0], t, p, 1, DARK['Aurora'], ticks=(1, 6, 12, 24, 36, 48), hot=(49,), hotc='#b3541e', nums=(49,))
+            columns(c, X0, Y0, W_, H_, AU[:, 0], t, p, 1, DARK['Aurora'], ticks=(1, 6, 12, 24, 36, 49), hot=(49,), hotc='#b3541e', nums=(49,))
             ptag(c, FIG6 + ', out of 100  ·  the last column is the final page')
 
 
@@ -93,7 +93,7 @@ class Flipbook(Flip):
         for i, (x, s, rr) in enumerate(((130, 'one page', 'B'), (1010, 'another page', 'odd2'))):
             links(c, x, 370, 760, t, self.C + .5 + .25 * i, 1, .55, rr); text(c, s, x + 380, 352, 34, 600, 'ink', 1, 'center')
         k = ramp(t, self.H - .1, .5); big_score(c, 100, 420, 880, 130, 'f', k); text(c, 'the same answers', 540, 865, 38, 600, 'ink', k)
-        k = ramp(t, self.Z - .1, .5); big_score(c, 0, 1090, 880, 130, 'c', k); text(c, 'no better than', 1160, 845, 38, 600, 'ink', k); text(c, 'any two weather maps', 1160, 890, 38, 600, 'ink', k)
+        k = ramp(t, self.Z - .1, .5); big_score(c, 0, 1090, 880, 130, 'c', k); text(c, 'no better than', 1160, 845, 38, 600, 'ink', k); text(c, 'two unrelated maps might', 1160, 890, 38, 600, 'ink', k)
         ptag(c, 'illustration: the links are made up  ·  green: similar  ·  red: not')
 
 
@@ -128,7 +128,7 @@ class Jumps(Flip):
         s = 1 + 5 * ramp(t, self.A, self.S7 - self.A - .5, e_lin) if t < self.turns[0] else 7 + 9 * ramp(t, self.V7 + 1.9, max(.4, self.J - self.V7 - 1.5), e_lin) if t < self.turns[1] else 17 + 32 * ramp(t, self.F - .2, 2.6, e_lin); s = int(s)
         ai(c, 'Aurora', 235, 560, .72, t, a, (.7, -.1)); redrawn(c, 400, 300, 560, t, s, a); text(c, f'page {s}' if s < 49 else 'the final page', 1000, 350, 56, 700, 'ink', a, kind='hand'); text(c, 'of 48' if s < 49 else '', 1150 + (22 if s > 9 else 0), 350, 34, 500, 'muted', a)
         b = beside('Aurora'); x, y, w, h = 210, 650, 1540, 235; k = ramp(t, .6, .6); hot = [p for p in J_ if p <= s]
-        columns(c, x, y, w, h, b, t, (s - 1) / 48 if s > 1 else 0, k, DARK['Aurora'], first=2, ticks=(2, 7, 17, 33, 43, 48), hot=J_, nums=hot, size=44); text(c, 'compared with the page before', 1750, y - 24, 30, 600, 'ink', k, 'right')
+        columns(c, x, y, w, h, b, t, (s - 1) / 48 if s > 1 else 0, k, DARK['Aurora'], first=2, ticks=(2, 7, 17, 33, 43, 49), hot=J_, nums=hot, size=44); text(c, 'compared with the page before', 1750, y - 24, 30, 600, 'ink', k, 'right')
         for p, t0, v in ((7, self.V7, 22), (17, self.V17, 6)):
             q = window(t, t0 - .1, (self.V7 + 1.7 if p == 7 else self.F) - .1); big_score(c, v, 1240, 545, 210, 'c', q)
         q = ramp(t, self.C, .5); scrawl(c, 'a book with chapters', 1010, 500, 74, 'v', q); 
@@ -160,7 +160,7 @@ class Wire(Flip):
         header(c, t if t < self.turns[0] else 9, '03', 'the copy', 'A copy, *kept aside*'); a = ramp(t, .3, .8)
         if t < self.turns[0]:
             sh = stairs(c, 260, 610, 1400, t, 1, a, drop=120); x1, y1 = sh[0][1] - 14, sh[0][2]; x2 = sh[4][0] + 14
-            k = ramp(t, self.L, .5) * (1 - ramp(t, self.S, .4)); scrawl(c, 'the fine detail is lost down here', 960, 940, 46, 'c', k, 'center')
+            k = ramp(t, self.L, .5) * (1 - ramp(t, self.S, .4)); scrawl(c, 'fine detail can get lost down here', 960, 940, 46, 'c', k, 'center')
             q = ramp(t, self.S - .4, .5); u = ramp(t, self.H - .1, 1.8, e_io); ring(c, x1, y1 - 25, 34, t, w=7, colour='y', a=q, seed=9)
             pts = np.array([(lerp(x1, x2, v), y1 - 60 - 190 * math.sin(math.pi * v) ** .8) for v in np.linspace(0, 1, 40)]); ink(c, pts, t, 9, RUST, 1 if u > 0 else 0, 10, prog=u); p = end_point(pts, u)
             with layer(c, q):
@@ -168,11 +168,11 @@ class Wire(Flip):
             text(c, 'a copy of page 6', p[0] + (0 if u > .1 else 40), p[1] - 112, 36, 700, 'y', q, 'center')
             ptag(c, 'where the copy goes: Beylich et al. 2026, Fig. 2  ·  illustration', a); return
         h = redrawn(c, 200, 330, 880, t, 49); k = ramp(t, self.F - .1, .5)
-        text(c, 'the final page', 640, 312, 34, 600, 'ink', 1, 'center'); text(c, 'worked on', 420, 330 + h + 50, 38, 700, 'g', k, 'center'); text(c, 'the copy of page 6', 860, 330 + h + 50, 38, 700, 'v', k, 'center')
+        text(c, 'the final page', 640, 312, 34, 600, 'ink', 1, 'center'); text(c, 'half its numbers: worked on', 420, 330 + h + 50, 38, 700, 'g', k, 'center'); text(c, 'the copy of page 6', 890, 330 + h + 50, 38, 700, 'v', k, 'center')
         flat(c, 1230, 330, 480, t, ramp='B', seed=915); text(c, 'page 1', 1470, 312, 34, 600, 'ink', 1, 'center')
         k = ramp(t, self.N, .6); arrowink(c, 1225, 480, 1095, 480, t, 'y', k, 7, k); arrowink(c, 1095, 480, 1225, 480, t, 'y', k, 7, k)
         k = ramp(t, self.V + .2, .5); text(c, 'about', 1360, 760, 42, 500, 'muted', k, 'right'); big_score(c, 66, 1480, 780, 200, 'y', k, 'out of 100, last page against first')
-        ptag(c, FIG6 + '; the copy: Beylich et al. 2026, Fig. 2  ·  the maps are stand-ins')
+        ptag(c, FIG6 + '; the copy: Beylich et al. 2026, Fig. 2  ·  stand-in maps: the halves mix in every place')
 
 
 class OtherWire(Flip):

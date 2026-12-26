@@ -57,8 +57,8 @@ class BooksAsk(Scene):
         if s > 0:
             for i, w in enumerate(WHO):
                 ai(c, w, 125 + 235 * (i % 3), 262 + 235 * (i // 3), .52, t, clamp(s * ramp(t, self.S + .12 * i, .4, e_back)), (.75 * math.sin(.9 * t + 1.9 * i), .35 * math.cos(.7 * t + i)), .5)
-            k = window(t, self.L, self.M - .1); text(c, 'leave out:', 360, 545, 32, 600, 'muted', k, 'center'); scrawl(c, 'cold poles', 200, 610, 54, 'g', k, 'center'); scrawl(c, 'warm tropics', 520, 610, 54, 'c', k, 'center'); ink(c, [(100, 596), (300, 588)], t, 5, INK, ramp(t, self.L + 1.6, .4) * k, 4); ink(c, [(400, 596), (640, 588)], t, 5, INK, ramp(t, self.L + 2.2, .4) * k, 5)
-            k = ramp(t, self.M, .5); scrawl(c, 'only partly', 360, 600, 84, 'y', k, 'center')
+            k = window(t, self.L, self.M - .1); text(c, 'allow for the obvious:', 360, 545, 32, 600, 'muted', k, 'center'); scrawl(c, 'cold poles', 200, 610, 54, 'g', k, 'center'); scrawl(c, 'warm tropics', 520, 610, 54, 'c', k, 'center')
+            k = ramp(t, self.M, .5); scrawl(c, 'only partly', 360, 590, 84, 'y', k, 'center'); text(c, 'full video: Six AIs, One Sky', 360, 650, 32, 700, 'ink', ramp(t, self.H, .5), 'center')
         src(c, 'illustration: made-up pages and answers' if t < self.S else 'results: ' + SRC)
 
 
@@ -94,7 +94,7 @@ class JulyHook(Scene):
         if m > 0:
             flat(c, 130, 14, 460, t, '0705', a=m, warm=1 - .6 * b, cloud=1 - .5 * b); belt(c, 130, 14, 460, t, 60, 40, 'c', m * b)
             text(c, 'the whole world' if t < self.B else '40 to 60 degrees north', 360, 288, 32, 700, 'ink' if t < self.B else 'c', m, 'center')
-            k = m * (1 - b); months(c, 80, 330, 590, 270, 'all/AIFS-GCstd', t, ramp(t, self.W, 2.2, e_io), k, '#5b6f86') if k > .01 else None
+            k = m * (1 - b); months(c, 80, 330, 590, 270, 'all/AIFS-GCstd', t, ramp(t, self.S + 1.0, 3.5, e_io), k, '#5b6f86') if k > .01 else None
             months(c, 80, 330, 590, 270, 'north/AIFS-GCstd', t, ramp(t, self.B + .6, 2.4, e_io), m * b, '#c0392b', (6,)) if b > .01 else None
         src(c, SRC + ', Figs. 5, 15 · map: ERA5' if m > .5 else 'illustration · weather: ERA5')
 
@@ -109,7 +109,7 @@ class JulyWhy(Scene):
         g = window(t, self.Y - .2, self.S - .2); a = 1 - ramp(t, self.Y - .2, .5); s = ramp(t, self.S - .1, .5) * (1 - ramp(t, self.P - .1, .5)); p = ramp(t, self.P, .5)
         if a > 0:
             ai(c, 'AIFS', 220, 215, .5, t, a, (.7, .2)); ai(c, 'GCstd', 500, 215, .5, t, a, (-.7, .2)); text(c, '40 to 60 degrees north', 360, 268, 30, 700, 'ink', a, 'center')
-            pr = 2.05 / 11 * ramp(t, self.M - .8, .8) + (6.05 - 2.05) / 11 * ramp(t, self.J - .8, .9) + 5 / 11 * ramp(t, self.J + 1.2, 1.2); months(c, 80, 330, 590, 270, 'north/AIFS-GCstd', t, min(1, pr), a, '#c0392b', (2, 6), 56)
+            pr = 3.05 / 11 * ramp(t, self.M - .8, .8) + 4 / 11 * ramp(t, self.J - .8, .9) + 4 / 11 * ramp(t, self.J + 1.2, 1.2); months(c, 80, 330, 590, 270, 'north/AIFS-GCstd', t, min(1, pr), a, '#c0392b', (2, 6), 56)
         if g > 0:
             for i, (x, s_, key, t0) in enumerate(((20, 'winter', '0124', self.W), (375, 'summer', '0705', self.U))):
                 k = g * ramp(t, t0 - .1, .5); globe(c, x + 162, 235, 150, t, -40, 48, key, a=g); text(c, s_, x + 162, 440, 40, 700, 'g' if i == 0 else 'c', g, 'center')

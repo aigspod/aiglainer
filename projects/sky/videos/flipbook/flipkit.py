@@ -58,9 +58,9 @@ def edited(c, x, y, w, t, step, a=1.0, who='GCstd', seed=905):
 
 
 def redrawn(c, x, y, w, t, step, a=1.0, seed=905):
-    """Aurora's page `step` (1 to 48; 49 is the final page): the map, finer or coarser, with a coloring for each chapter. The final page is half page 6."""
+    """Aurora's page `step` (1 to 48; 49 is the final page): the map, finer or coarser, with a coloring for each chapter. The final page is half page 6: in every place, half the numbers are the copy, so the two colorings run in strips."""
     if step >= 49:
-        h = flat(c, x, y, w, t, ramp='blue', a=a, seed=seed); c.save(); c.clipRect(skia.Rect.MakeXYWH(x + w / 2, y - 8, w / 2 + 10, h + 16)); flat(c, x, y, w, t, ramp='B', a=a, seed=seed); c.restore(); ink(c, [(x + w / 2, y), (x + w / 2, y + h)], t, 5, INK, a, seed + 1); return h
+        h = flat(c, x, y, w, t, ramp='blue', a=a, seed=seed); p = skia.Path(); n = 16; [p.addRect(skia.Rect.MakeXYWH(x + w * i / n, y, w / n, h)) for i in range(1, n, 2)]; c.save(); c.clipPath(p, True); flat(c, x, y, w, t, ramp='B', a=a, seed=seed); c.restore(); return h
     k, (_, _, cell) = next((i, s) for i, s in enumerate(STAGE) if s[0] <= step <= s[1])
     return flat(c, x, y, w, t, ramp=('B', 'odd2', 'odd1', 'terra', 'blue')[k], a=a, cell=cell, seed=seed, coast=1 if cell < 12 else .5)
 
@@ -83,7 +83,7 @@ def columns(c, x, y, w, h, vals, t, prog=1.0, a=1.0, colour='#2f6690', hot=(), h
             tx = min(X(i), x + w - size * .45); rrect(c, tx - size * .56, y + h - hh - 16 - size * .8, size * 1.12, size * .92, 6, fill='#fdf7e6', fa=.86 * k, a=a)
             text(c, str(int(round(v))), tx, y + h - hh - 16, size, 700, cc, a * k, 'center')
     for p in ticks:
-        text(c, str(p), X(p - first), y + h + 36, lab, 500, 'muted', a, 'center')
+        text(c, str(p) if p < 49 else 'last', X(p - first), y + h + 36, lab, 500, 'muted', a, 'center')
     return X
 
 

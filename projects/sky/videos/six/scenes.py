@@ -141,7 +141,7 @@ class Trick(Scene):
 
 class Catch(Scene):
     dur = END['Catch']; chapter = 0
-    C = AT('Catch', 0, 'Any two'); W = AT('Catch', 0, 'and warm with'); E = AT('Catch', 1); T = AT('Catch', 2); S = AT('Catch', 2, 'until the storms'); Z = AT('Catch', 3); N = AT('Catch', 3, 'They called'); P = AT('Catch', 4)
+    C = AT('Catch', 0, 'Any two'); W = AT('Catch', 0, 'and warm with'); E = AT('Catch', 1); T = AT('Catch', 2); S = AT('Catch', 2, 'until the storms'); Z = AT('Catch', 3); N = AT('Catch', 3, 'and called that'); P = AT('Catch', 4)
     cues = [(0.2, 'whoosh'), (C, 'draw'), (T, 'sweep'), (Z, 'draw'), (N, 'stamp_soft'), (P, 'chime')]
 
     def draw(self, c, t):
@@ -158,7 +158,7 @@ class Catch(Scene):
         scrawl(c, 'turned', x + w + 170, 800, 66, 'v', window(t, self.T + .6, self.Z - .2)); arrowink(c, x + w + 350, 830, x + w + 180, 830, t, 'v', window(t, self.T + .6, self.Z - .2), 7)
         if g > 0:                                                # the new scale
             gx, y0, y1 = 1400, 830, 350; line(c, gx, y0, gx, y1, INK, g, 7)
-            k = ramp(t, self.Z, .6); rrect(c, gx - 46, y0 - 8, 92, 130, 8, fill=RUST, fa=.25 * k, a=k); hatch(c, gx - 46, y0 - 8, 92, 130, RUST, .8 * k, 14, 4); text(c, 'what still matches', gx + 70, y0 + 74, 34, 500, 'muted', k)
+            k = ramp(t, self.Z, .6); rrect(c, gx - 46, y0 - 8, 92, 130, 8, fill=RUST, fa=.25 * k, a=k); hatch(c, gx - 46, y0 - 8, 92, 130, RUST, .8 * k, 14, 4); text(c, 'the easy part', gx + 70, y0 + 74, 34, 500, 'muted', k)
             k = ramp(t, self.N + .3, .5); line(c, gx - 60, y0, gx + 60, y0, INK, k, 9); text(c, '0', gx - 84, y0 + 34, 110, 700, 'c', k, 'right')
             k = ramp(t, self.P + .3, .5); line(c, gx - 60, y1, gx + 60, y1, INK, k, 9); text(c, '100', gx - 84, y1 + 34, 110, 700, 'f', k, 'right'); text(c, 'a perfect match', gx + 84, y1 + 12, 38, 600, 'ink', k)
         tag(c, ERA + ', 1 June 2020, in made-up colorings  ·  the turn: ' + SRC, a=a)
@@ -194,10 +194,10 @@ class Strangers(Scene):
         for y, q, t0, tv, v, cc in ((595, 'AIFS', self.E - .3, self.V1, KEPT['aifs'], '#2f6690'), (945, 'Aurora', self.A, self.V2, KEPT['aurora'], '#6d4f96')):
             k = ramp(t, t0, .6); k0 = ramp(t, .5 if q == 'AIFS' else self.A, .6); ai(c, 'GCsmall', 220, y, .92, t, k0, (.8, 0)); ai(c, q, 460, y, .76, t, k, (-.8, 0))
             bar(c, x, y - 150, w, 96, v, v, cc, k, t, ramp(t, tv - .3, 1.0), size=110, label=('GraphCast and the European AI', 'GraphCast and Aurora')[q == 'Aurora'], seed=960 + y, num=t > tv - .2)
-        k = m
+        k = ramp(t, self.W + .5, .5)
         if k > 0:
-            lit = ramp(t, self.T, .8); h = flat(c, 1410, 360, 420, t, a=k, warm=1 - .75 * lit, cloud=1 - .8 * lit); text(c, 'the whole world: low', 1620, 342, 30, 600, 'muted', k * (1 - lit), 'center')
-            y0, y1 = (360 + (84 - q) / 360 * 420 for q in (10, -10)); box(c, 1404, y0, 432, y1 - y0, t, w=7, colour='c', a=k * lit, seed=71, fill=None); text(c, 'only the tropics', 1620, 342, 32, 700, 'c', k * lit, 'center')
+            lit = ramp(t, self.T, .8); h = flat(c, 1410, 360, 420, t, a=k, warm=1 - .75 * lit, cloud=1 - .8 * lit); text(c, 'the whole world: low', 1620, 342, 30, 600, 'muted', k * clamp(1 - 2 * lit), 'center')
+            y0, y1 = (360 + (84 - q) / 360 * 420 for q in (10, -10)); box(c, 1404, y0, 432, y1 - y0, t, w=7, colour='c', a=k * lit, seed=71, fill=None); text(c, 'only the tropics', 1620, 342, 32, 700, 'c', k * clamp(2 * lit - 1), 'center')
             kv = ramp(t, self.V3 - .3, .8); ink(c, [(1620, 565), (1620, 680)], t, 5, 'c', kv, 5, prog=kv); big_score(c, 60, 1620, 800, 150, 'v', kv); text(c, 'GraphCast and Aurora,', 1620, 855, 30, 600, 'ink', kv, 'center'); text(c, '10° south to 10° north', 1620, 893, 28, 500, 'muted', kv, 'center')
         stamp(c, 'NEVER ZERO', 960, 655, ramp(t, self.Z, .3, e_in), t, -4, 'f', 50)
         tag(c, 'measured: ' + SRC + ', Figs. 4 and 13 (GraphCast Small), 1 June 2020  ·  ' + ERA if t > self.W else 'measured: ' + SRC + ', Fig. 13 (GraphCast Small), out of 100', a=a)
@@ -209,7 +209,7 @@ class Blank(Scene):
     cues = [(0.2, 'whoosh'), (B, 'whoosh_soft'), (D + .8, 'drop'), (X, 'pop'), (K, 'chime')]
 
     def draw(self, c, t):
-        header(c, t, '02', 'who matches whom', 'Before they learned *anything*')
+        header(c, t, '02', 'who matches whom', 'Before they learned *anything*' if t < self.L else 'After they *learned*')
         a = ramp(t, .3, .8); bl = ramp(t, self.B - .2, 1.4) * (1 - ramp(t, self.L, 1.0)); d = ramp(t, self.D - .3, .8, e_io); e = ramp(t, self.X - .1, .7)
         for i, w in enumerate(WHO):
             hot = i >= 4; y = lerp(900, 545, d); ai(c, w, XS[i], y, lerp(1.05, .68, d), t, a * (1 - .0 * e), (0, -.2), .4, bl, dials=0)
@@ -218,7 +218,7 @@ class Blank(Scene):
             v1, v0 = pair(p, q)[1], pair(p, q, False)[1]; y = 625 + 96 * j; k = a * d; back = ramp(t, self.L + .2, 1.0, e_io); z = ramp(t, self.D + .5, 1.2, e_io) * (1 - back); v = lerp(v1, v0, z)
             text(c, s, 640, y + 40, 32, 600, 'ink', k, 'right'); bar(c, 670, y, 600, 54, v, v, cc, k, t, num=False, seed=970 + j); text(c, str(int(round(v))), 1296, y + 46, 56, 700, cc, k)
         k = d * ramp(t, self.D + 1.2, .5) * (1 - ramp(t, self.L, .4)); scrawl(c, 'about zero', 1420, 835, 64, 'c', k)
-        k = e * (1 - ramp(t, self.L, .4)); arc = [(XS[4], 560), ((XS[4] + XS[5]) / 2, 610), (XS[5], 560)]; ink(c, smooth(arc, False), t, 9, '#a8512a', k, 5, prog=k); text(c, 'these two: 18', XS[4] + 153, 660, 36, 700, '#a8512a', k, 'center'); text(c, 'a similar design', XS[4] + 153, 700, 28, 500, 'muted', k, 'center')
+        k = e * (1 - ramp(t, self.L, .4)); arc = [(XS[4], 560), ((XS[4] + XS[5]) / 2, 610), (XS[5], 560)]; ink(c, smooth(arc, False), t, 9, '#a8512a', k, 5, prog=k); text(c, 'Aurora and ArchesWeather: 18', XS[4] + 153, 660, 27, 700, '#a8512a', k, 'center'); text(c, 'a similar design', XS[4] + 153, 700, 28, 500, 'muted', k, 'center')
         scrawl(c, 'learned', 1430, 775, 90, 'f', ramp(t, self.K, .5))
         text(c, 'same designs, same weather, nothing learned', 960, 985, 36, 600, 'muted', window(t, self.S, self.D), 'center')
         tag(c, 'measured: ' + SRC + ', Figs. 13 and 25, out of 100', a=a * d)
@@ -247,7 +247,7 @@ class Rulers(Scene):
             k = ramp(t, self.A + .2 + .25 * i, .4); text(c, 'something in common', 730, y + 44, 36, 600, 'ink', k * (1 - ramp(t, self.S - .1, .3))); ink(c, [(1130, y + 30), (1148, y + 50), (1186, y + 4)], t, 9, 'f', k * (1 - ramp(t, self.S - .1, .3)), 9, prog=k)
             k = ramp(t, self.S + .1 + .15 * i, .4) * (1 - sp); text(c, 'siblings closest', 730, y + 44, 36, 600, 'ink', k); ink(c, [(1040, y + 30), (1058, y + 50), (1096, y + 4)], t, 9, 'f', k, 9)
             q = i < 3; k = ramp(t, (self.T if q else self.O) + .2 * (i if q else i - 3), .5); cc = '#2f6690' if q else '#6d4f96'
-            arrowink(c, 715, y + 32, 1290, 510 if q else 830, t, cc, k, 7, k, seed=i)
+            arrowink(c, 715, y + 32, 1290, 510 if q else 830, t, cc, k * (1 - .8 * ramp(t, self.Y, .5)), 7, k, seed=i)
         ai(c, 'AIFS', 1450, 620, .92, t, sp * a, (-.6, 0), .4 + .5 * ramp(t, self.T, .5)); ai(c, 'Aurora', 1450, 945, .84, t, sp * a, (-.6, 0), .4 + .5 * ramp(t, self.O, .5))
         text(c, 'GraphCast’s', 1572, 440, 28, 600, 'muted', sp); text(c, 'nearest stranger?', 1572, 478, 28, 600, 'muted', sp)
         text(c, '3', 1640, 610, 120, 700, 'g', ramp(t, self.T + .5, .5)); text(c, '2', 1640, 900, 120, 700, 'v', ramp(t, self.O + .5, .5))
@@ -273,7 +273,7 @@ class SameBook(Scene):
             for d in (-1, 1):
                 ink(c, [(x, y - 112), (x + 160 * d, y - 168), (x + 314 * d, y - 184), (x + 314 * d, y + 160), (x + 160 * d, y + 170), (x, y + 206)], t, 5, fill=PAPER, seed=6 + d, closed=True)
             flat(c, x - 288, y - 120, 250, t, ['0124', '0601', '0703', '0705', '0708'][int(t * 1.4) % 5], rot=1, rim=3); 
-            u = ramp(t, self.Y - .2, 2.2, e_io); text(c, str(int(1979 + 41 * u)), x + 160, y + 20, 92, 700, 'y', ramp(t, self.M, .5), 'center'); text(c, 'past weather,', x + 160, y - 70, 32, 500, 'muted', 1, 'center'); text(c, 'day by day', x + 160, y + 72, 32, 500, 'muted', 1, 'center')
+            u = ramp(t, self.Y - .2, 2.2, e_io); text(c, str(int(2015 - 36 * u)), x + 160, y + 20, 92, 700, 'y', ramp(t, self.M, .5), 'center'); text(c, 'past weather,', x + 160, y - 70, 32, 500, 'muted', 1, 'center'); text(c, 'day by day', x + 160, y + 72, 32, 500, 'muted', 1, 'center')
             for k in range(5):
                 line(c, x - 280, y + 40 + 24 * k, x - 50, y + 46 + 24 * k, INK, .3, 4)
         big(c, 'the same book', 1400, 858, 52, 'y', b, 'center')
@@ -315,7 +315,7 @@ class Payoff(Scene):
             thought(c, XS[i], 418, 98, t, RAMP[w], a * (1 - .9 * bl), -10 + 9 * t, (.12, 1), seed=950 + 9 * i); ai(c, w, XS[i], 898, .86, t, a, (.4 * math.sin(.5 * t + i), -.5), .5, bl)
         for k, x0, x1, lab, cc in ((s, XS[0] - 120, XS[2] + 120, 'mostly', 'f'), (q, XS[3] - 120, XS[5] + 120, 'only partly', 'y')):
             ink(c, [(x0, 914), (x0, 932), (x1, 932), (x1, 914)], t, 6, cc, k, 3, prog=k); scrawl(c, lab, (x0 + x1) / 2, 982, 56, cc, k, 'center')
-        kl = ramp(t, self.L, .5); scrawl(c, 'learned, not built in', 960, 246, 52, 'g', kl, 'center')
+        kl = ramp(t, self.L, .5); scrawl(c, 'mostly learned, not built in', 960, 246, 52, 'g', kl, 'center')
         tag(c, 'illustration  ·  ' + ERA, y=1018, a=a, size=20)
 
 
