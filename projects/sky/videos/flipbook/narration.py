@@ -14,7 +14,8 @@ VOICE = 'bella-nicole-heart'
 SPEED = 0.96
 PACE = dict(sentence=0.4, question=0.35, gap=0.5)
 LANG = 'a'
-SAY = {'ArchesWeather': 'Arches Weather'}
+SAY = {'ArchesWeather': 'Arches Weather',
+       "Aurora's": "[Aurora's](/ʌɹˈɔːɹəz/)"}     # on its own, Kokoro says "Arara's"
 
 SCENES = [
     dict(scene='ColdOpen', hold=0.9, beats=[
