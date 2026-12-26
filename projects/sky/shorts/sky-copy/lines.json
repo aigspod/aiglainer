@@ -1,0 +1,94 @@
+[
+ {
+  "scene": "CopyHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "This AI takes 48 steps to work out one forecast.",
+  "say": "This AI takes 48 steps to work out one forecast.",
+  "file": "cache/0441b9788aa76a53.wav",
+  "dur": 4.3,
+  "heard": "This AI takes 48 steps to work out one forecast.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CopyHook",
+  "i": 1,
+  "v": 0.5,
+  "text": "In the middle, its picture of the weather looks nothing like the one it started with.",
+  "say": "In the middle, its picture of the weather looks nothing like the one it started with.",
+  "file": "cache/008c4ce8bc5e5741.wav",
+  "dur": 5.075,
+  "heard": "In the middle, its picture of the weather looks nothing like the one it started with.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CopyHook",
+  "i": 2,
+  "v": 0.5,
+  "text": "But the last page looks a lot like the first again. How?",
+  "say": "But the last page looks a lot like the first again. How?",
+  "file": "cache/9212d069a284cb4f.wav",
+  "paced": true,
+  "dur": 4.277,
+  "heard": "But the last page looks a lot like the first again. Ow.",
+  "wer": 0.083
+ },
+ {
+  "scene": "CopyKept",
+  "i": 0,
+  "v": 0.5,
+  "text": "On the way, the AI shrinks its map of the world, twice. That loses the fine detail.",
+  "say": "On the way, the AI shrinks its map of the world, twice. That loses the fine detail.",
+  "file": "cache/e9edc13082ed0e64.wav",
+  "paced": true,
+  "dur": 6.239,
+  "heard": "On the way, the AI shrinks its map of the world, twice. That loses the fine detail.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CopyKept",
+  "i": 1,
+  "v": 0.5,
+  "text": "So it keeps a copy of page six, before the shrinking starts.",
+  "say": "So it keeps a copy of page six, before the shrinking starts.",
+  "file": "cache/27e33901a31c0cfa.wav",
+  "dur": 4.375,
+  "heard": "So it keeps a copy of page 6 before the shrinking starts.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CopyKept",
+  "i": 2,
+  "v": 0.5,
+  "text": "And at the very end, it joins that copy onto its last page. So half of the last page is page six.",
+  "say": "And at the very end, it joins that copy onto its last page. So half of the last page is page six.",
+  "file": "cache/88af62bb90877dd6.wav",
+  "paced": true,
+  "dur": 7.152,
+  "heard": "And at the very end, it joins that copy onto its last page, so half of the last page is page 6.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CopyKept",
+  "i": 3,
+  "v": 0.5,
+  "text": "Another AI does it differently. Its copy goes in a little earlier, and gets worked over. And its last page looks nothing like its first.",
+  "say": "Another AI does it differently. Its copy goes in a little earlier, and gets worked over. And its last page looks nothing like its first.",
+  "file": "cache/2ba37b85e3dd2389.wav",
+  "paced": true,
+  "dur": 9.069,
+  "heard": "Another AI does it differently. Its copy goes in a little earlier and gets worked over. And its last page looks nothing like its first.",
+  "wer": 0.0
+ },
+ {
+  "scene": "CopyKept",
+  "i": 4,
+  "v": 0.5,
+  "text": "Both of them are in the full video.",
+  "say": "Both of them are in the full video.",
+  "file": "cache/c2f6c15788c7eb43.wav",
+  "dur": 2.95,
+  "heard": "Both of them are in the full video.",
+  "wer": 0.0
+ }
+]

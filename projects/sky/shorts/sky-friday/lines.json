@@ -1,0 +1,84 @@
+[
+ {
+  "scene": "FridayHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "Here's how one AI pictures the world's weather on a Friday, at noon.",
+  "say": "Here's how one AI pictures the world's weather on a Friday, at noon.",
+  "file": "cache/1fad2ef27b852a47.wav",
+  "dur": 5.025,
+  "heard": "Here's how one AI pictures the world's weather on a Friday at noon.",
+  "wer": 0.0
+ },
+ {
+  "scene": "FridayHook",
+  "i": 1,
+  "v": 0.5,
+  "text": "Now compare that with its own picture a day later. Out of 100, about 30 is left.",
+  "say": "Now compare that with its own picture a day later. Out of 100, about 30 is left.",
+  "file": "cache/0259addfc0d7d5af.wav",
+  "paced": true,
+  "dur": 6.631,
+  "heard": "Now compare that with its own picture a day later. Out of 100, about 30 is left.",
+  "wer": 0.0
+ },
+ {
+  "scene": "FridayWeek",
+  "i": 0,
+  "v": 0.5,
+  "text": "Two days later, 20. By Wednesday, it's about 14, and there it stays, for weeks.",
+  "say": "Two days later, 20. By Wednesday, it's about 14, and there it stays, for weeks.",
+  "file": "cache/2a12dfa3e1fa9f19.wav",
+  "paced": true,
+  "dur": 6.511,
+  "heard": "Two days later, 20. By Wednesday, it's about 14, and there it stays for weeks.",
+  "wer": 0.0
+ },
+ {
+  "scene": "FridayWeek",
+  "i": 1,
+  "v": 0.5,
+  "text": "That's after taking out what's the same every day, like cold poles and warm tropics. It isn't the AI forgetting.",
+  "say": "That's after taking out what's the same every day, like cold poles and warm tropics. It isn't the AI forgetting.",
+  "file": "cache/d926f517ad37f7b2.wav",
+  "paced": true,
+  "dur": 7.776,
+  "heard": "That's after taking out what's the same every day, like cold poles and warm tropics. It isn't the AI forgetting.",
+  "wer": 0.0
+ },
+ {
+  "scene": "FridayWeek",
+  "i": 2,
+  "v": 0.5,
+  "text": "The weather itself moved on. Storms grow, travel, and die, and after five days or so, it's mostly a different set.",
+  "say": "The weather itself moved on. Storms grow, travel, and die, and after five days or so, it's mostly a different set.",
+  "file": "cache/a41b05c6617620a5.wav",
+  "paced": true,
+  "dur": 8.152,
+  "heard": "The weather itself moved on. Storms grow, travel, and die. And after five days or so, it's mostly a different set.",
+  "wer": 0.0
+ },
+ {
+  "scene": "FridayWeek",
+  "i": 3,
+  "v": 0.5,
+  "text": "So this is a good sign. For this AI, the score is following the weather, not just the map.",
+  "say": "So this is a good sign. For this AI, the score is following the weather, not just the map.",
+  "file": "cache/251d9659cf97efa0.wav",
+  "paced": true,
+  "dur": 6.143,
+  "heard": "So this is a good sign. For this AI, the score is following the weather, not just the map.",
+  "wer": 0.0
+ },
+ {
+  "scene": "FridayWeek",
+  "i": 4,
+  "v": 0.5,
+  "text": "How they took the map out is in the full video.",
+  "say": "How they took the map out is in the full video.",
+  "file": "cache/a421bc1fef89cb68.wav",
+  "dur": 3.375,
+  "heard": "How they took the map out is in the full video.",
+  "wer": 0.0
+ }
+]

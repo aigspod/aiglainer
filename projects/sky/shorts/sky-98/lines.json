@@ -1,0 +1,85 @@
+[
+ {
+  "scene": "BlankHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "Two weather AIs. No training at all. The settings inside them are random.",
+  "say": "Two weather AIs. No training at all. The settings inside them are random.",
+  "file": "cache/66df132892537354.wav",
+  "paced": true,
+  "dur": 5.805,
+  "heard": "Two weather AIs. No training at all. The settings inside them are random.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BlankHook",
+  "i": 1,
+  "v": 0.5,
+  "text": "Show them both the same weather, and score how alike they are inside. 98 out of 100.",
+  "say": "Show them both the same weather, and score how alike they are inside. 98 out of 100.",
+  "file": "cache/c39b1fbb2edc2cfb.wav",
+  "paced": true,
+  "dur": 6.799,
+  "heard": "Show them both the same weather and score how alike they are inside, 98 out of 100.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BlankSpin",
+  "i": 0,
+  "v": 0.5,
+  "text": "What are they agreeing about? That the poles are cold, and the tropics are warm.",
+  "say": "What are they agreeing about? That the poles are cold, and the tropics are warm.",
+  "file": "cache/767bda5e9d415b6a.wav",
+  "paced": true,
+  "dur": 5.789,
+  "heard": "What are they agreeing about? That the poles are cold and the tropics are warm.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BlankSpin",
+  "i": 1,
+  "v": 0.5,
+  "text": "You don't need to learn that. It comes in with the map. So researchers spun one of the globes. Cold still sits over cold. Warm over warm.",
+  "say": "You don't need to learn that. It comes in with the map. So researchers spun one of the globes. Cold still sits over cold. Warm over warm.",
+  "file": "cache/e01d1e4b1b52629c.wav",
+  "paced": true,
+  "dur": 9.577,
+  "heard": "You don't need to learn that. It comes in with a map. So researchers spun one of the globes. Cold still sits over cold. Warm over warm.",
+  "wer": 0.037
+ },
+ {
+  "scene": "BlankSpin",
+  "i": 2,
+  "v": 0.5,
+  "text": "But the storms don't line up anymore. Any score you still get is the easy part.",
+  "say": "But the storms don't line up anymore. Any score you still get is the easy part.",
+  "file": "cache/0be3fad461fc685c.wav",
+  "paced": true,
+  "dur": 5.675,
+  "heard": "But the storms don't line up anymore. Any score you still get is the easy part.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BlankSpin",
+  "i": 3,
+  "v": 0.5,
+  "text": "Take it away, and the two blank AIs go from 98 to zero.",
+  "say": "Take it away, and the two blank AIs go from 98 to zero.",
+  "file": "cache/c8c928898ff09a79.wav",
+  "dur": 5.05,
+  "heard": "Take it away, and the two blank AIs go from 98 to 0.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BlankSpin",
+  "i": 4,
+  "v": 0.5,
+  "text": "And the same two, after training? 81. The full test is in the longer video.",
+  "say": "And the same two, after training? 81. The full test is in the longer video.",
+  "file": "cache/2a15987e259f34bc.wav",
+  "paced": true,
+  "dur": 6.811,
+  "heard": "And the same, too, after training. 81. The full test is in the longer video.",
+  "wer": 0.062
+ }
+]

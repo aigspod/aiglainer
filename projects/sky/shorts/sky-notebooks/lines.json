@@ -1,0 +1,97 @@
+[
+ {
+  "scene": "BooksHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "Two AIs look at the same weather. Each one writes it down in its own made-up code.",
+  "say": "Two AIs look at the same weather. Each one writes it down in its own made-up code.",
+  "file": "cache/11943daf7a6263a5.wav",
+  "paced": true,
+  "dur": 5.6,
+  "heard": "Two AIs look at the same weather. Each one writes it down in its own made-up code.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BooksHook",
+  "i": 1,
+  "v": 0.5,
+  "text": "One uses about 500 numbers for each place on Earth. The other uses 4,000.",
+  "say": "One uses about 500 numbers for each place on Earth. The other uses 4,000.",
+  "file": "cache/93f5d4e9c291e6b4.wav",
+  "paced": true,
+  "dur": 6.773,
+  "heard": "One uses about 500 numbers for each place on Earth. The other uses 4,000.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BooksHook",
+  "i": 2,
+  "v": 0.5,
+  "text": "So how could you ever tell if they mean the same thing?",
+  "say": "So how could you ever tell if they mean the same thing?",
+  "file": "cache/01df460a58b18d02.wav",
+  "dur": 3.55,
+  "heard": "So how could you ever tell if they mean the same thing?",
+  "wer": 0.0
+ },
+ {
+  "scene": "BooksAsk",
+  "i": 0,
+  "v": 0.5,
+  "text": "You don't translate. You ask both of them the same question. Which places look alike to you?",
+  "say": "You don't translate. You ask both of them the same question. Which places look alike to you?",
+  "file": "cache/fb0e625e5917a8fe.wav",
+  "paced": true,
+  "dur": 6.297,
+  "heard": "You don't translate. You ask both of them the same question, which places look alike to you.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BooksAsk",
+  "i": 1,
+  "v": 0.5,
+  "text": "Is Paris like London? Is Paris like Cairo?",
+  "say": "Is Paris like London? Is Paris like Cairo?",
+  "file": "cache/d95c879198bb7d75.wav",
+  "paced": true,
+  "dur": 4.144,
+  "heard": "Is Paris like London? Is Paris like Cairo?",
+  "wer": 0.0
+ },
+ {
+  "scene": "BooksAsk",
+  "i": 2,
+  "v": 0.5,
+  "text": "Do that for thousands of places. If the answers keep matching, they've sorted the weather in the same way, without sharing a single word.",
+  "say": "Do that for thousands of places. If the answers keep matching, they've sorted the weather in the same way, without sharing a single word.",
+  "file": "cache/ef375e25cfb8f7e0.wav",
+  "paced": true,
+  "dur": 9.132,
+  "heard": "Do that for thousands of places. If the answers keep matching, they've sorted the weather in the same way, without sharing a single word.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BooksAsk",
+  "i": 3,
+  "v": 0.5,
+  "text": "Researchers in Munich tried it on six weather AIs. You have to leave out the obvious, like cold poles and warm tropics.",
+  "say": "Researchers in Munich tried it on six weather AIs. You have to leave out the obvious, like cold poles and warm tropics.",
+  "file": "cache/4307f199e7c14592.wav",
+  "paced": true,
+  "dur": 8.375,
+  "heard": "Researchers in Munich tried it on six weather AIs. You have to leave out the obvious, like cold poles and warm tropics.",
+  "wer": 0.0
+ },
+ {
+  "scene": "BooksAsk",
+  "i": 4,
+  "v": 0.5,
+  "text": "After that, AIs from different makers matched only partly. How much, and why, is in Six AIs, One Sky.",
+  "say": "After that, AIs from different makers matched only partly. How much, and why, is in Six AIs, One Sky.",
+  "file": "cache/6732ada10bed9e38.wav",
+  "paced": true,
+  "dur": 8.15,
+  "heard": "After that, AIs from different makers matched only partly. How much and why is in six AIs one sky?",
+  "wer": 0.0
+ }
+]

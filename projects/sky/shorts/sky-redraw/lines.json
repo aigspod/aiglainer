@@ -1,0 +1,109 @@
+[
+ {
+  "scene": "RedrawHook",
+  "i": 0,
+  "v": 0.5,
+  "text": "One changes smoothly. One jumps.",
+  "say": "One changes smoothly. One jumps.",
+  "file": "cache/b74029727a3f7c3c.wav",
+  "paced": true,
+  "dur": 3.424,
+  "heard": "One changes smoothly. One jumps.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RedrawHook",
+  "i": 1,
+  "v": 0.5,
+  "text": "These are two AIs, each working on a single weather forecast. Think of every step they take as a page in a flipbook.",
+  "say": "These are two AIs, each working on a single weather forecast. Think of every step they take as a page in a flipbook.",
+  "file": "cache/2a07f814d539c9bb.wav",
+  "paced": true,
+  "dur": 8.099,
+  "heard": "These are two AIs, each working on a single weather forecast. Think of every step they take as a page in a flipbook.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RedrawHook",
+  "i": 2,
+  "v": 0.5,
+  "text": "In the first AI, almost every page looks like the one before. 99 out of 100.",
+  "say": "In the first AI, almost every page looks like the one before. 99 out of 100.",
+  "file": "cache/d396363bc2e3cdb7.wav",
+  "paced": true,
+  "dur": 7.223,
+  "heard": "In the first AI, almost every page looks like the one before, 99 out of 100.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RedrawJump",
+  "i": 0,
+  "v": 0.5,
+  "text": "Now the second.",
+  "say": "Now the second.",
+  "file": "cache/d1d4d8f552309ca6.wav",
+  "dur": 1.825,
+  "heard": "Now the second.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RedrawJump",
+  "i": 1,
+  "v": 0.5,
+  "text": "Six calm pages. And then, a jump. The next page scores 22. Later on, there's one that scores 6.",
+  "say": "Six calm pages. And then, a jump. The next page scores 22. Later on, there's one that scores 6.",
+  "file": "cache/de6fa07199818a12.wav",
+  "paced": true,
+  "dur": 8.214,
+  "heard": "Six calm pages, and then a jump. The next page scores 22. Later on, there's one that scores six.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RedrawJump",
+  "i": 2,
+  "v": 0.5,
+  "text": "What happened? Nothing in the weather.",
+  "say": "What happened? Nothing in the weather.",
+  "file": "cache/5628b57e15e9f8be.wav",
+  "paced": true,
+  "dur": 3.459,
+  "heard": "What happened? Nothing in the weather.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RedrawJump",
+  "i": 3,
+  "v": 0.5,
+  "text": "That's where this AI shrinks its map of the world, to work on the bigger picture. Later, it blows the map up again, and you get two more jumps.",
+  "say": "That's where this AI shrinks its map of the world, to work on the bigger picture. Later, it blows the map up again, and you get two more jumps.",
+  "file": "cache/b1791b91666f73d6.wav",
+  "paced": true,
+  "dur": 9.446,
+  "heard": "That's where this AI shrinks its map of the world, to work on the bigger picture. Later, it blows the map up again, and you get two more jumps.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RedrawJump",
+  "i": 4,
+  "v": 0.5,
+  "text": "The first one is GraphCast. The second is Aurora.",
+  "say": "The first one is GraphCast. The second is Aurora.",
+  "file": "cache/dac9d748c6af4e88.wav",
+  "paced": true,
+  "dur": 4.168,
+  "heard": "The first one is GraphCast. The second is Aurora.",
+  "wer": 0.0
+ },
+ {
+  "scene": "RedrawJump",
+  "i": 5,
+  "v": 0.5,
+  "text": "And its last page has a surprise. That's in the full video.",
+  "say": "And its last page has a surprise. That's in the full video.",
+  "file": "cache/2572725b0a3aefff.wav",
+  "paced": true,
+  "dur": 4.425,
+  "heard": "And its last page has a surprise. That's in the full video.",
+  "wer": 0.0
+ }
+]
