@@ -153,7 +153,7 @@ SEGMENTS = [
         ('H', "There are two possible reasons, and I can't tell you which one is right. It could be both."),
         ('H', "The first is the exciting one. There's only one atmosphere, and it works in one way. If you study it hard enough, you end up finding what's really there. Two people who've never met can both find out that the Earth is round. The same group in Munich has suggested something like that, that these AIs may be closing in on one shared description of the atmosphere."),
         ('H', "The second one is more ordinary. They all went to the same school. Most of these AIs learned from the same record of past weather, starting in 1979. It's a very good record. But it isn't the weather itself. It's one center's best reconstruction of it, and it has its own habits. So if two students make the same choices, it may be the world. Or it may be the textbook."),
-        ('H', "This study can't separate those two. It shows that the shared part came with the training. It doesn't show which half of the training it came from, the world, or the textbook."),
+        ('H', "This study can't separate those two. It shows that most of the shared part came with the training. It doesn't show what in the training it came from, the world, or the textbook."),
         ('H', "To find out, I suppose you'd want forecasters that learned from different records, and then you'd do the test again. I'd like to hear about that one."),
     ]),
 

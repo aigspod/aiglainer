@@ -70,7 +70,7 @@ SCENES = [
     dict(scene='Handwriting', beats=[
         (0.5, "But when a page changes, is it really the picture that changed, or only the handwriting?"),
         (7.1, "For each page, the team had a kind of translator, trained to rewrite it in the style of the last page."),
-        (14.8, "After that, all of GraphCast's pages match at more than 80. Aurora's, at close to 60 or more."),
+        (14.8, "After that, all of GraphCast's pages match at more than 80. Aurora's, at about 60 or more."),
         (22.5, "You'd expect some of that, since it's what the translators were trained for."),
         (27.6, "But it does mean that, for these two, a good part of the change was handwriting. Not all of it."),
     ]),
