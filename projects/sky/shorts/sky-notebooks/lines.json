@@ -19,7 +19,7 @@
   "say": "One uses about 500 numbers for each place on Earth. The other uses 4,000.",
   "file": "cache/93f5d4e9c291e6b4.wav",
   "paced": true,
-  "dur": 6.773,
+  "dur": 6.775,
   "heard": "One uses about 500 numbers for each place on Earth. The other uses 4,000.",
   "wer": 0.0
  },
@@ -78,19 +78,19 @@
   "say": "Researchers in Munich tried it on six weather AIs. You have to allow for the obvious, like cold poles and warm tropics.",
   "file": "cache/e536ea2b3e004f1f.wav",
   "paced": true,
-  "dur": 8.522,
+  "dur": 8.524,
   "heard": "Researchers in Munich tried it on six weather AIs. You have to allow for the obvious, like cold poles and warm tropics.",
   "wer": 0.0
  },
  {
   "scene": "BooksAsk",
   "i": 4,
-  "v": 30.0,
+  "v": 30.1,
   "text": "After that, AIs from different makers matched only partly. How much, and why, is in Six AIs, One Sky.",
   "say": "After that, AIs from different makers matched only partly. How much, and why, is in Six AIs, One Sky.",
   "file": "cache/6732ada10bed9e38.wav",
   "paced": true,
-  "dur": 8.15,
+  "dur": 8.149,
   "heard": "After that, AIs from different makers matched only partly. How much and why is in six AIs one sky?",
   "wer": 0.0
  }

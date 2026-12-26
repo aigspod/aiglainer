@@ -7,7 +7,7 @@
   "say": "These two AIs were built to forecast the weather. They're two sizes of one design. But they haven't learned anything yet. The settings inside them are random.",
   "file": "cache/80fcfbf3741b8260.wav",
   "paced": true,
-  "dur": 10.528,
+  "dur": 10.527,
   "heard": "These two AIs were built to forecast the weather. They're two sizes of one design, but they haven't learned anything yet. The settings inside them are random.",
   "wer": 0.0
  },
@@ -147,7 +147,7 @@
   "say": "Put two cold places into a machine with random settings, and you'll usually get two similar lists out. So both blank AIs say: the poles go together, and the tropics go together.",
   "file": "cache/430bb5e4ba29e591.wav",
   "paced": true,
-  "dur": 12.332,
+  "dur": 12.356,
   "heard": "Put two cold places into a machine with random settings, and you'll usually get two similar lists out. So both blank AIs say, the poles go together and the tropics go together.",
   "wer": 0.0
  },
@@ -252,7 +252,7 @@
   "file": "cache/f1be780cb5d349f9.wav",
   "paced": true,
   "dur": 12.597,
-  "heard": "and that became the new zero it doesn't mean they share nothing it means they do no better than a lucky spin every pair gets its own zero and a perfect match still counts as one hundred",
+  "heard": "and that became the new zero. It doesn't mean they share nothing. It means they do no better than a lucky spin. Every pair gets its own zero, and a perfect match still counts as 100.",
   "wer": 0.0
  },
  {
@@ -263,7 +263,7 @@
   "say": "So, back to the two blank AIs. They had 98.",
   "file": "cache/d485ae5277d0e0ae.wav",
   "paced": true,
-  "dur": 4.173,
+  "dur": 4.167,
   "heard": "So back to the two blank AIs. They had 98.",
   "wer": 0.0
  },
@@ -368,7 +368,7 @@
   "say": "Now do the globe test. The first pair keeps 29. The second keeps 10.",
   "file": "cache/749a324629dea0f9.wav",
   "paced": true,
-  "dur": 5.999,
+  "dur": 6.0,
   "heard": "Now do the globe test. The first pair keeps 29. The second keeps 10.",
   "wer": 0.0
  },
@@ -414,13 +414,13 @@
   "file": "cache/216e40aba90fa08b.wav",
   "paced": true,
   "dur": 11.511,
-  "heard": "Then there's Arches Weather, an AI that gave an odd result. The team compared its picture of the weather over a few days with its picture of a few other days, months away.",
+  "heard": "Then there's Arch's weather, an AI that gave an odd result. The team compared its picture of the weather over a few days with its picture of a few other days, months away.",
   "wer": 0.0
  },
  {
   "scene": "Limits",
   "i": 3,
-  "v": 24.2,
+  "v": 24.4,
   "text": "The storms are all different by then, so there should be almost nothing left. It still got about 75.",
   "say": "The storms are all different by then, so there should be almost nothing left. It still got about 75.",
   "file": "cache/12f3be551ec9aa27.wav",
@@ -432,12 +432,12 @@
  {
   "scene": "Limits",
   "i": 4,
-  "v": 31.9,
+  "v": 32.1,
   "text": "Maybe it holds on to something that hardly changes. Maybe the spin misses something. The team doesn't know.",
   "say": "Maybe it holds on to something that hardly changes. Maybe the spin misses something. The team doesn't know.",
   "file": "cache/812804ae9f2e0747.wav",
   "paced": true,
-  "dur": 7.501,
+  "dur": 7.498,
   "heard": "Maybe it holds on to something that hardly changes. Maybe the spin misses something. The team doesn't know.",
   "wer": 0.0
  },

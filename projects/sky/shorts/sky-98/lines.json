@@ -31,7 +31,7 @@
   "say": "What are they agreeing about? That the poles are cold, and the tropics are warm.",
   "file": "cache/767bda5e9d415b6a.wav",
   "paced": true,
-  "dur": 5.789,
+  "dur": 5.788,
   "heard": "What are they agreeing about? That the poles are cold and the tropics are warm.",
   "wer": 0.0
  },
@@ -62,7 +62,7 @@
  {
   "scene": "BlankSpin",
   "i": 3,
-  "v": 22.8,
+  "v": 23.3,
   "text": "Take it away, and the two blank AIs go from 98 to zero.",
   "say": "Take it away, and the two blank AIs go from 98 to zero.",
   "file": "cache/c8c928898ff09a79.wav",
@@ -73,7 +73,7 @@
  {
   "scene": "BlankSpin",
   "i": 4,
-  "v": 28.2,
+  "v": 28.8,
   "text": "And the same two designs, after training? 81. The full test is in the longer video.",
   "say": "And the same two designs, after training? 81. The full test is in the longer video.",
   "file": "cache/fe568c30ff0d524f.wav",

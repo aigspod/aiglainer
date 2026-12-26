@@ -66,7 +66,7 @@
   "say": "In December 2026, a team in Munich posted a study that looks inside. It hasn't been peer reviewed yet.",
   "file": "cache/c9749284623ab770.wav",
   "paced": true,
-  "dur": 8.389,
+  "dur": 8.379,
   "heard": "In December 2026, a team in Munich posted a study that looks inside. It hasn't been peer-reviewed yet.",
   "wer": 0.0
  },
@@ -136,7 +136,7 @@
   "say": "Open the first one. Is the page for Paris like the page for London? Very. Is it like the page for Cairo? Not much.",
   "file": "cache/cc6bbd72a4779c37.wav",
   "paced": true,
-  "dur": 9.855,
+  "dur": 9.856,
   "heard": "Open the first one. Is the page for Paris like the page for London? Very. Is it like the page for Cairo? Not much.",
   "wer": 0.0
  },
@@ -160,7 +160,7 @@
   "say": "Even if neither could read a word of the other.",
   "file": "cache/c251dd078da48566.wav",
   "dur": 3.3,
-  "heard": "Even if neither could read a word of the other.",
+  "heard": "even if neither could read a word of the other.",
   "wer": 0.0
  },
  {
@@ -184,7 +184,7 @@
   "file": "cache/1949772078a4b83e.wav",
   "paced": true,
   "dur": 5.397,
-  "heard": "That's true every day of the year. It tells you nothing about today's storms.",
+  "heard": "That's true, every day of the year. It tells you nothing about today's storms.",
   "wer": 0.0
  },
  {
@@ -213,7 +213,7 @@
  {
   "scene": "Catch",
   "i": 4,
-  "v": 27.7,
+  "v": 32.4,
   "text": "A perfect match is 100.",
   "say": "A perfect match is 100.",
   "file": "cache/1ea2cdf52bd8996d.wav",
@@ -229,7 +229,7 @@
   "say": "First, three versions of the same AI. GraphCast, from Google DeepMind.",
   "file": "cache/9b79f297986012e6.wav",
   "paced": true,
-  "dur": 5.856,
+  "dur": 5.857,
   "heard": "First, three versions of the same AI. GraphCast from Google DeepMind.",
   "wer": 0.0
  },
@@ -254,7 +254,7 @@
   "file": "cache/db1e805a726fb937.wav",
   "paced": true,
   "dur": 7.505,
-  "heard": "Now the strangers, Graphcast, next to an AI from the European Weather Center, about 30.",
+  "heard": "Now the strangers, GraphCast, next to an AI from the European Weather Center, about 30.",
   "wer": 0.0
  },
  {
@@ -276,7 +276,7 @@
   "say": "Those are low scores. But that's for the whole world at once. Look only at the tropics, and Aurora and GraphCast get to about 60.",
   "file": "cache/1ea8a15f3f5e3f84.wav",
   "paced": true,
-  "dur": 9.243,
+  "dur": 9.245,
   "heard": "Those are low scores, but that's for the whole world at once. Look only at the tropics, and Aurora and GraphCast get to about 60.",
   "wer": 0.0
  },
@@ -334,13 +334,13 @@
   "file": "cache/500b2cfc41835e22.wav",
   "paced": true,
   "dur": 7.724,
-  "heard": "There was one exception, Aurora and a research A.I. called Archesweather. Their designs are very similar.",
-  "wer": 0.125
+  "heard": "There was one exception, Aurora, and a research AI called Archesweather. Their designs are very similar.",
+  "wer": 0.0
  },
  {
   "scene": "Blank",
   "i": 4,
-  "v": 21.7,
+  "v": 24.9,
   "text": "So, most of what these AIs have in common, they learned.",
   "say": "So, most of what these AIs have in common, they learned.",
   "file": "cache/27fb54f4fb8de684.wav",
@@ -379,7 +379,7 @@
   "say": "But for the whole world, they split on the strangers. On three of them, GraphCast's nearest stranger is the European AI. On the other two, it's Aurora.",
   "file": "cache/40baf83c7889325b.wav",
   "paced": true,
-  "dur": 10.429,
+  "dur": 10.43,
   "heard": "But for the whole world, they split on the strangers. On three of them, GraphCast's nearest stranger is the European AI. On the other two, it's Aurora.",
   "wer": 0.0
  },
@@ -447,7 +447,7 @@
   "say": "And here's where it could matter. When several forecasts agree, we trust them more.",
   "file": "cache/9140b07eba6a92e1.wav",
   "paced": true,
-  "dur": 5.712,
+  "dur": 5.711,
   "heard": "And here's where it could matter. When several forecasts agree, we trust them more.",
   "wer": 0.0
  },

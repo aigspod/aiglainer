@@ -49,19 +49,19 @@
  {
   "scene": "FridayWeek",
   "i": 2,
-  "v": 15.6,
+  "v": 16.1,
   "text": "The weather itself moved on. Storms grow, travel, and die, and after five days or so, it's mostly a different set.",
   "say": "The weather itself moved on. Storms grow, travel, and die, and after five days or so, it's mostly a different set.",
   "file": "cache/a41b05c6617620a5.wav",
   "paced": true,
-  "dur": 8.152,
+  "dur": 8.151,
   "heard": "The weather itself moved on. Storms grow, travel, and die. And after five days or so, it's mostly a different set.",
   "wer": 0.0
  },
  {
   "scene": "FridayWeek",
   "i": 3,
-  "v": 24.2,
+  "v": 24.7,
   "text": "So this is a good sign. For this AI, the score is following the weather, not just the map.",
   "say": "So this is a good sign. For this AI, the score is following the weather, not just the map.",
   "file": "cache/251d9659cf97efa0.wav",
@@ -73,7 +73,7 @@
  {
   "scene": "FridayWeek",
   "i": 4,
-  "v": 30.7,
+  "v": 31.2,
   "text": "How they took the map out is in the full video.",
   "say": "How they took the map out is in the full video.",
   "file": "cache/a421bc1fef89cb68.wav",

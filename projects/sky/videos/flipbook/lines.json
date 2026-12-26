@@ -30,7 +30,7 @@
   "say": "But it hardly changes at first. Then it jumps.",
   "file": "cache/29b38fcbaa50c7cd.wav",
   "paced": true,
-  "dur": 3.877,
+  "dur": 3.876,
   "heard": "But it hardly changes at first. Then it jumps.",
   "wer": 0.0
  },
@@ -53,7 +53,7 @@
   "say": "AIs like this are starting to be used for real forecasts. And even the people who build them can't fully say what goes on in between.",
   "file": "cache/8bf1dd3892bfa5a9.wav",
   "paced": true,
-  "dur": 9.338,
+  "dur": 9.335,
   "heard": "AIs like this are starting to be used for real forecasts. And even the people who build them can't fully say what goes on in between.",
   "wer": 0.0
  },
@@ -102,7 +102,7 @@
   "file": "cache/d1c84f89ede2ec1f.wav",
   "paced": true,
   "dur": 5.902,
-  "heard": "And on each page, there's a drawing of the world's weather. Only it's drawn in numbers.",
+  "heard": "And on each page, there's a drawing of the world's weather, only it's drawn in numbers.",
   "wer": 0.0
  },
  {
@@ -136,7 +136,7 @@
   "say": "Start with an easy one. GraphCast, from Google DeepMind. 16 steps.",
   "file": "cache/08fb2994698a9f5c.wav",
   "paced": true,
-  "dur": 6.153,
+  "dur": 6.152,
   "heard": "Start with an easy one. GraphCast from Google DeepMind. 16 steps.",
   "wer": 0.0
  },
@@ -206,7 +206,7 @@
   "say": "Then page seven. Compared with page six, it scores 22.",
   "file": "cache/aff14dcc93537ef6.wav",
   "paced": true,
-  "dur": 5.192,
+  "dur": 5.191,
   "heard": "Then page 7. Compared with page 6, it scores 22.",
   "wer": 0.0
  },
@@ -241,7 +241,7 @@
   "say": "So what happens at a jump? Nothing in the weather. It's how the AI is built.",
   "file": "cache/3da6cac5c45db51e.wav",
   "paced": true,
-  "dur": 5.954,
+  "dur": 5.953,
   "heard": "So what happens at a jump? Nothing in the weather. It's how the AI is built.",
   "wer": 0.0
  },
@@ -304,7 +304,7 @@
  {
   "scene": "Wire",
   "i": 2,
-  "v": 9.7,
+  "v": 9.9,
   "text": "The last page of chapter one is saved, and handed over to the last chapter.",
   "say": "The last page of chapter one is saved, and handed over to the last chapter.",
   "file": "cache/219189de6a7917d4.wav",
@@ -315,7 +315,7 @@
  {
   "scene": "Wire",
   "i": 3,
-  "v": 15.7,
+  "v": 15.9,
   "text": "Then at the very end, it's joined on once more. Half of the last page is that copy.",
   "say": "Then at the very end, it's joined on once more. Half of the last page is that copy.",
   "file": "cache/def9cb62c16b8adf.wav",
@@ -327,7 +327,7 @@
  {
   "scene": "Wire",
   "i": 4,
-  "v": 22.3,
+  "v": 22.5,
   "text": "That could be why it looks like the beginning. It scores about 66.",
   "say": "That could be why it looks like the beginning. It scores about 66.",
   "file": "cache/e5ccf76350ebcf3b.wav",
@@ -355,7 +355,7 @@
   "say": "It also shrinks its map, and blows it up again. It hands a copy across, too.",
   "file": "cache/6e6abeb6f106e41e.wav",
   "paced": true,
-  "dur": 5.847,
+  "dur": 5.823,
   "heard": "It also shrinks its map and blows it up again. It hands a copy across, too.",
   "wer": 0.0
  },
@@ -424,13 +424,13 @@
   "file": "cache/794f8b195529c2c3.wav",
   "paced": true,
   "dur": 7.196,
-  "heard": "After that, all of Graphcast's pages match at more than 80. Arara's, at close to 60 or more.",
+  "heard": "After that, all of GraphCast's pages match at more than 80. Arara's, at close to 60 or more.",
   "wer": 0.056
  },
  {
   "scene": "Handwriting",
   "i": 3,
-  "v": 21.9,
+  "v": 22.5,
   "text": "You'd expect some of that, since it's what the translators were trained for.",
   "say": "You'd expect some of that, since it's what the translators were trained for.",
   "file": "cache/f0f0045f25dc1eab.wav",
@@ -441,12 +441,12 @@
  {
   "scene": "Handwriting",
   "i": 4,
-  "v": 27.0,
+  "v": 27.6,
   "text": "But it does mean that, for these two, a good part of the change was handwriting. Not all of it.",
   "say": "But it does mean that, for these two, a good part of the change was handwriting. Not all of it.",
   "file": "cache/e511579158d0b236.wav",
   "paced": true,
-  "dur": 6.644,
+  "dur": 6.648,
   "heard": "But it does mean that, for these two, a good part of the change was handwriting. Not all of it.",
   "wer": 0.0
  },
@@ -458,7 +458,7 @@
   "say": "So what happens to the weather inside? It depends on how the AI was built.",
   "file": "cache/184f25d67a16cd68.wav",
   "paced": true,
-  "dur": 5.744,
+  "dur": 5.745,
   "heard": "So what happens to the weather inside? It depends on how the AI was built.",
   "wer": 0.0
  },
@@ -470,7 +470,7 @@
   "say": "GraphCast keeps editing one drawing. Aurora redraws it at different sizes, and keeps an early sketch.",
   "file": "cache/6d3ac4e3d1fa39c1.wav",
   "paced": true,
-  "dur": 7.218,
+  "dur": 7.219,
   "heard": "GraphCast keeps editing one drawing. Aurora redraws it at different sizes and keeps an early sketch.",
   "wer": 0.0
  },
