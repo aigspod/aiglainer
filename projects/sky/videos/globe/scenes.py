@@ -223,6 +223,7 @@ class Turn(Scene):
             ka = a * ramp(t, .6, .6); yo = Y(v0 * ramp(t, .6, 1.4, e_io)); ink(c, [(xa, Y(v0)), (xb, Y(v1))], t, 10, cc, 1 if k > 0 else 0, 4, 1, prog=k, step=60)
             circle(c, xa, yo, 17, fill=PAL[cc], stroke=INK, sw=4, a=ka); text(c, str(v0), xa - 44, yo + 26 + dy, 84, 700, cc, ka, 'right'); text(c, s, xa - 190, yo + 18 + dy, 36, 600, cc, ka, 'right')
             kb = ramp(t, self.N + 1.4, .5); circle(c, xb, Y(v1), 17, fill=PAL[cc], stroke=INK, sw=4, a=kb); text(c, str(v1), xb + 44, Y(v1) + 26, 104, 700, cc, kb)
+        ring(c, xa, Y(b0), 36, t, w=7, colour='c', a=ramp(t, self.F + 1.2, .4) * (1 - k), seed=5)
         scrawl(c, 'learned', 1470, Y(t1) + 20, 74, 'f', ramp(t, self.L, .5)); scrawl(c, 'came with the map', 1400, Y(b1) + 16, 60, 'c', ramp(t, self.L + .4, .5))
         tag(c, 'measured: ' + SRC + ', Figs. 13 and 25 (GraphCast Small and Standard)', a=a)
 
