@@ -50,7 +50,7 @@ Notes
 • The paper doesn't say which data AIFS-CRPS was trained on, so we say "most of them" learned from the same record (ERA5, from 1979).
 • The notebooks, the handwriting and the characters are our pictures. How we take out the easy part is in The Spinning Globe Test.
 • The weather on our maps is real: ERA5, 1.5-degree grid, from WeatherBench 2. Contains modified Copernicus Climate Change Service information, 2020. Coastlines: Natural Earth.
-• Script reviewed by AI tools (Claude and GPT). Our voice and script are made with AI tools, including Claude.
+• Script reviewed by AI tools (Claude, GPT and Gemini). Our voice and script are made with AI tools, including Claude.
 {voice}• An unofficial explainer, not produced by the authors. Score: original, in the style 'daylight'.
 """
 

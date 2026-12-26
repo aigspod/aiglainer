@@ -47,7 +47,7 @@ Notes
 • Where Aurora's copy goes: Beylich et al. 2026, https://arxiv.org/abs/2610.24110 (Fig. 2). That the different routes explain the different last pages is our reading, not a claim of the paper.
 • The flipbook is our picture. The maps on its pages are real weather, drawn coarser or finer to show the size of the squares; they are not what is inside the AI.
 • The weather on our maps is real: ERA5, 1.5-degree grid, from WeatherBench 2. Contains modified Copernicus Climate Change Service information, 2020. Coastlines: Natural Earth.
-• Script reviewed by AI tools (Claude and GPT). Our voice and script are made with AI tools, including Claude.
+• Script reviewed by AI tools (Claude, GPT and Gemini). Our voice and script are made with AI tools, including Claude.
 {voice}• An unofficial explainer, not produced by the authors. Score: original, in the style 'berceuse'.
 """
 

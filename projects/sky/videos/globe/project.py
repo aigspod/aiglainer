@@ -35,7 +35,7 @@ CHAPTER_TITLES = {
 
 DESCRIPTION = """The Spinning Globe Test. A motion-graphics explainer.
 
-Two AIs that have learned nothing about weather score 98 out of 100 for being alike inside. After training, the same two score 90. So what were the blank ones agreeing about? A team in Munich has a way to find out, and all you need is a globe.
+Two AIs that have learned nothing about weather score 98 out of 100 for being alike inside. After training, the same two designs score 90. So what were the blank ones agreeing about? A team in Munich has a way to find out, and all you need is a globe.
 
 Paper: Kirsten I. Tempest, Matthias Beylich, Luis Peralt, George C. Craig (LMU Munich). Representational Similarity Across AI Weather Models. arXiv:2612.30599, December 2026 (a preprint, not yet peer reviewed). https://arxiv.org/abs/2612.30599
 
@@ -48,7 +48,7 @@ Notes
 • The spin: 200 turns in longitude, of 2 to 180 degrees either way. The new zero is the score that about one turn in twenty beats. The idea builds on Groeger et al. 2026, https://arxiv.org/abs/2602.14486
 • London over Winnipeg, and one globe inside another, are our pictures. The dots and numbers inside the AIs are illustration.
 • The weather on our maps is real: ERA5, 1.5-degree grid, from WeatherBench 2. Contains modified Copernicus Climate Change Service information, 2020. Coastlines: Natural Earth.
-• Script reviewed by AI tools (Claude and GPT). Our voice and script are made with AI tools, including Claude.
+• Script reviewed by AI tools (Claude, GPT and Gemini). Our voice and script are made with AI tools, including Claude.
 {voice}• An unofficial explainer, not produced by the authors. Score: original, in the style 'nuit'.
 """
 
