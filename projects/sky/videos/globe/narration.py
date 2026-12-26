@@ -49,7 +49,7 @@ SCENES = [
     dict(scene='NewZero', beats=[
         (0.5, "The team did that 200 times, with a different spin each time."),
         (5.9, "Then they took one of the best scores that spinning could get. Only about one spin in twenty beats it."),
-        (12.9, "And that became the new zero. It doesn't mean they share nothing. It means they do no better than a lucky spin."),
+        (12.9, "And that became the new zero. It doesn't mean they share nothing. It means they do no better than a lucky spin. Every pair gets its own zero, and a perfect match still counts as 100."),
     ]),
     dict(scene='Guess', smax=1.0, hold=0.9, beats=[
         (0.5, "So, back to the two blank AIs. They had 98."),
@@ -71,9 +71,9 @@ SCENES = [
     dict(scene='Limits', beats=[
         (0.5, "The test isn't perfect."),
         (3.2, "Mountains and coastlines don't move from day to day, so two AIs can still pick up a few points by knowing where the land is."),
-        (12.4, "And one AI, called ArchesWeather, gave an odd result. The team compared its picture of the weather over a few days with its picture of a few other days, months away."),
-        (24.2, "The storms are all different by then, so there should be almost nothing left. It still got about 75."),
-        (31.9, "Maybe it holds on to something that hardly changes. Maybe the spin misses something. The team doesn't know."),
+        (12.4, "Then there's ArchesWeather, an AI that gave an odd result. The team compared its picture of the weather over a few days with its picture of a few other days, months away."),
+        (24.4, "The storms are all different by then, so there should be almost nothing left. It still got about 75."),
+        (32.1, "Maybe it holds on to something that hardly changes. Maybe the spin misses something. The team doesn't know."),
     ]),
     dict(scene='Payoff', hold=1.4, beats=[
         (0.5, "You already know this problem. Two friends tell you that July will be warmer than January. They agree, and you've learned nothing about either of them."),

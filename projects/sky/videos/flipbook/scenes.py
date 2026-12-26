@@ -105,7 +105,7 @@ class Edits(Flip):
 
     def page(self, c, t):
         header(c, t, '01', 'a flipbook', 'One that *edits*'); a = ramp(t, .3, .8); late = t >= self.turns[0]
-        u = ramp(t, self.S, 1.6, e_lin) if t < self.N else ramp(t, self.N, self.V - self.N + 1.2, e_lin) if not late else ramp(t, self.B + .2, self.D - self.B + .2, e_io)
+        u = ramp(t, self.S, 1.6, e_lin) if t < self.N else ramp(t, self.N, self.V - self.N + 1.2, e_lin) if not late else ramp(t, self.B + .2, self.L - self.B + .9, e_io)
         s = max(1, int(round(16 * u))) if t > self.S else 1
         ai(c, 'GCstd', 250, 950, .8, t, a, (.7, -.5)); edited(c, 390, 330, 560, t, s, a); text(c, f'page {s} of 16', 670, 650, 48, 700, 'ink', a, 'center', kind='hand')
         x, y, w, h = 1110, 350, 620, 430
@@ -157,7 +157,7 @@ class Wire(Flip):
     cues = [(0.2, 'whoosh'), (K, 'pop'), (H, 'draw'), (E - .3, 'whoosh_soft'), (F, 'chime'), (V + .3, 'impact_soft')]
 
     def page(self, c, t):
-        header(c, t if t < self.turns[0] else 9, '03', 'the copy', 'A copy, *kept aside*'); a = ramp(t, .3, .8)
+        header(c, t if t < self.turns[0] else 9, '03', 'the last page', 'A copy, *kept aside*'); a = ramp(t, .3, .8)
         if t < self.turns[0]:
             sh = stairs(c, 260, 610, 1400, t, 1, a, drop=120); x1, y1 = sh[0][1] - 14, sh[0][2]; x2 = sh[4][0] + 14
             k = ramp(t, self.L, .5) * (1 - ramp(t, self.S, .4)); scrawl(c, 'fine detail can get lost down here', 960, 940, 46, 'c', k, 'center')
@@ -181,7 +181,7 @@ class OtherWire(Flip):
     cues = [(0.2, 'whoosh'), (S, 'draw'), (C, 'draw'), (W, 'count'), (V + 1.2, 'impact_soft'), (P, 'drop')]
 
     def page(self, c, t):
-        header(c, t, '03', 'the copy', 'Another AI’s *copy*'); a = ramp(t, .3, .8); ai(c, 'Arches', 250, 900, 1.05, t, a, (.7, -.1), label='ArchesWeather')
+        header(c, t, '03', 'the last page', 'Another AI’s *copy*'); a = ramp(t, .3, .8); ai(c, 'Arches', 250, 900, 1.05, t, a, (.7, -.1), label='ArchesWeather')
         k = ramp(t, self.S - .1, .8); X, Y, W_ = 480, 560, 1230; g = 26; u = (W_ - 2 * g) / 32; sh = ((X, 4, 0), (X + 4 * u + g, 24, 1), (X + 28 * u + 2 * g, 4, 0)); w = ramp(t, self.W, 1.2)
         for i, (x, n, l) in enumerate(sh):
             y = Y + 130 * l; ink(c, [(x, y), (x + n * u, y)], t, 9, DARK['Arches'], k, 20 + i)
@@ -207,7 +207,7 @@ class Handwriting(Flip):
             text(c, q[:int(math.ceil(len(q) * clamp(prog * 2 - i)))], x, y + s * 1.35 * i, s, 600, colour, a, kind=kind)
 
     def page(self, c, t):
-        header(c, t if t < self.turns[0] else 9, '03', 'the copy', 'New picture, or new *handwriting?*'); a = ramp(t, .3, .8)
+        header(c, t if t < self.turns[0] else 9, '03', 'the last page', 'New picture, or new *handwriting?*'); a = ramp(t, .3, .8)
         if t < self.turns[0]:
             for i, (x, kd, cc, t0) in enumerate(((230, 'hand', 'ink', .4), (1010, 'mono', 'v', 1.1))):
                 k = ramp(t, t0, .6); box(c, x, 400, 680, 330, t, w=5, fill='#fffdf4', a=k, seed=5 + i); self.words(c, x + 60, 540, 72 if i == 0 else 54, kd, cc, k, (t - t0) / 1.6)

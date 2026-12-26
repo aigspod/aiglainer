@@ -157,17 +157,18 @@ LINE = float(np.sort(R200)[-11:-9].mean())                                    # 
 
 class NewZero(Scene):
     dur = END['NewZero']; chapter = 1
-    B = AT('NewZero', 1); O = AT('NewZero', 1, 'Only about one'); Z = AT('NewZero', 2)
-    cues = [(0.2, 'whoosh'), (1.0, 'count'), (B + .5, 'draw'), (Z + .6, 'stamp_soft')]
+    B = AT('NewZero', 1); O = AT('NewZero', 1, 'Only about one'); Z = AT('NewZero', 2); M = AT('NewZero', 2, "It doesn't"); E = AT('NewZero', 2, 'Every pair')
+    cues = [(0.2, 'whoosh'), (1.0, 'count'), (B + .5, 'draw'), (Z + .6, 'stamp_soft'), (E + .3, 'draw')]
 
     def draw(self, c, t):
         header(c, t, '02', 'the spin', 'Two hundred *spins*')
         a = ramp(t, .3, .8); u = ramp(t, .8, self.B - .6, e_io); n = int(200 * u); turn = 0 if n < 1 else float(np.random.default_rng(n // 4).uniform(-180, 180))
-        nested(c, 420, 610, 235, t, turn, a); text(c, f'spin {max(1, n)}', 420, 920, 38, 600, 'ink', a, 'center')
+        turn += 14 * max(0, t - self.B); nested(c, 420, 610, 235, t, turn, a); text(c, f'spin {max(1, n)}', 420, 920, 38, 600, 'ink', a, 'center')
         x0, w, base = 860, 900, 860; fx = lambda v: x0 + w * v / 100
         ink(c, [(x0, base), (x0 + w, base)], t, 5, a=a, seed=3, step=70)
         for q in (0, 50, 100):
-            text(c, str(q), fx(q), base + 44, 30, 500, 'muted', a, 'center')
+            text(c, str(q), fx(q), base + 44, 30, 500, 'muted', a * (1 - ramp(t, self.E, .5)), 'center')
+        s = ramp(t, self.E, .8, e_io); rrect(c, fx(LINE), base - 14, (100 - LINE) / 100 * w * s, 28, 4, fill='#2f7a68', fa=.35 * s, a=s); text(c, '0', fx(LINE), base + 52, 48, 700, 'c', s, 'center'); text(c, '100', fx(100), base + 52, 48, 700, 'f', s, 'center')
         text(c, 'score after a spin', x0 + w / 2, base + 88, 30, 600, 'muted', a, 'center')
         cnt = {}
         for i in range(n):
@@ -240,7 +241,7 @@ class Tie(Scene):
             k = ramp(t, t0, .6); ka = ramp(t, .5 if q == 'GCsmall' else 1.6, .6); ai(c, p, 220, y, .76, t, ka, (.8, 0)); ai(c, q, 460, y, .76 if q == 'Aurora' else .92, t, ka, (-.8, 0)); r0, r1 = pair(p, q)
             bar(c, 660, y - 150, 860, 96, r0, r1, cc, k, t, ramp(t, v - .2, .9), ramp(t, kt + .3, 1.2, e_io), size=110, label=f"{NAME[p]} and {'GraphCast' if q == 'GCsmall' else q}", seed=960 + y, num=t > v - .1)
         k = window(t, self.L, self.G); scrawl(c, 'a tie?', 1290, 690, 80, 'c', k, 'center'); lx = 660 + 860 * .54; line(c, lx, 446, lx, 905, '#c0392b', .8 * k, 5, dash=[12, 10])
-        g = window(t, self.G, self.X); nested(c, 1330, 652, 98, t, 97 * ramp(t, self.G + .3, 2.0, e_io), g)
+        g = window(t, self.G + .4, self.X); nested(c, 1330, 652, 98, t, 97 * ramp(t, self.G + .3, 2.0, e_io), g)
         stamp(c, 'NOT A TIE', 1330, 672, ramp(t, self.X + .3, .3, e_in), t, -5, 'c', 58)
         tag(c, 'measured: ' + SRC + ', Fig. 13 (AIFS-CRPS with GraphCast Small, and with Aurora), 1 June 2020', a=a)
 

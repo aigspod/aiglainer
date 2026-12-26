@@ -15,7 +15,7 @@ from aiglainer.audio import SR, stereo
 HOSTS = {'H': 'bella-nicole-heart'}
 SPEED = 0.96
 PACE = dict(same=0.5, turn=0.3, segment=1.3, question=0.35, rest=0.9)   # no 'sentence' key: lines are voiced whole
-SAY = {'Peralt': '[Peralt](/pəɹˈɑlt/)', 'Beylich': '[Beylich](/bˈIlɪk/)', 'Matthias': '[Matthias](/mətˈiəs/)'}
+SAY = {'preprint': '[preprint](/pɹˈipɹˌɪnt/)', 'Peralt': '[Peralt](/pəɹˈɑlt/)', 'Beylich': '[Beylich](/bˈIlɪk/)', 'Matthias': '[Matthias](/mətˈiəs/)'}
 
 
 # ---- sound motif: original, synthesized here (no samples). One tune on two music boxes: in step, and with the second box slid along. ----
@@ -108,7 +108,7 @@ SEGMENTS = [
         ('H', "The beat still fits. The notes don't. So whatever still goes together now, that was only the beat."),
         ('H', "The team did the same thing, with the Earth. Imagine each captain's pages laid out on a globe, every page in its own place. Now take one of the two globes, and turn it. Say, until its London sits where the other one has Winnipeg. Those two cities are about as far north as each other. So cold is still on top of cold, and the tropics are still on top of the tropics. That's the beat. But the storms don't line up anymore. Those are the notes."),
         ('H', "Then you work out the score again. And whatever you get now, that's mostly the easy part."),
-        ('H', "They did that 200 times, with a different turn each time. They took one of the best scores that turning could get, one that only about one turn in twenty beats, and said, this is our new zero. Only what's above that counts."),
+        ('H', "They did that 200 times, with a different turn each time. They took one of the best scores that turning could get, so good that only about one turn in twenty does better. And they said, this is our new zero. Every pair of books gets its own. Only what's above it counts, and a perfect match is still a hundred."),
         ('H', "So. Our two blank forecasters, who had 98.", 0.5),
         ('H', "They have nothing left. Zero.", 0.7),
         ('H', "And the trained ones, who had 90, come out at 81 on this new scale."),
@@ -119,7 +119,7 @@ SEGMENTS = [
         ('H', "Now we can do what we came for."),
         ('H', "There are six forecasters. Three of them are siblings. They're versions of an AI called GraphCast, from Google DeepMind. Then there's one from the European weather center. There's Aurora, from Microsoft. And there's a smaller research project, called ArchesWeather, which was made to be cheap to train."),
         ('H', "Start with the siblings. They score more than 80 with each other. Good. If they hadn't, we'd have wondered about the method."),
-        ('H', "Then the strangers. The European one and GraphCast, about 30. Aurora and GraphCast, a little more than 10. ArchesWeather isn't very close to anybody."),
+        ('H', "Then the strangers. The European one and GraphCast, about 30. Aurora and GraphCast, a little more than 10. ArchesWeather gets about that with GraphCast, and less with the others."),
         ('H', "So those aren't big numbers. If you were hoping to hear that every AI finds the same secret picture of the weather, this isn't that."),
         ('H', "But it isn't nothing, either. Every pair came out above zero. And that's for the whole world at once, which is a hard test. If you only look at one part of it, most of the scores go up. In the tropics, Aurora and GraphCast get to about 60. So they do share something there, a lot more than you'd think from the first number."),
         ('H', "And they did the whole thing again for another day, in January, and it looked much the same."),
@@ -153,7 +153,7 @@ SEGMENTS = [
         ('H', "There are two possible reasons, and I can't tell you which one is right. It could be both."),
         ('H', "The first is the exciting one. There's only one atmosphere, and it works in one way. If you study it hard enough, you end up finding what's really there. Two people who've never met can both find out that the Earth is round. The same group in Munich has suggested something like that, that these AIs may be closing in on one shared description of the atmosphere."),
         ('H', "The second one is more ordinary. They all went to the same school. Most of these AIs learned from the same record of past weather, starting in 1979. It's a very good record. But it isn't the weather itself. It's one center's best reconstruction of it, and it has its own habits. So if two students make the same choices, it may be the world. Or it may be the textbook."),
-        ('H', "This study can't separate those two. It shows that the shared part came with the training. It doesn't show which half of the training it came from, the world, or the book."),
+        ('H', "This study can't separate those two. It shows that the shared part came with the training. It doesn't show which half of the training it came from, the world, or the textbook."),
         ('H', "To find out, I suppose you'd want forecasters that learned from different records, and then you'd do the test again. I'd like to hear about that one."),
     ]),
 
@@ -170,7 +170,7 @@ SEGMENTS = [
 
     dict(title='Handwriting', music='sting', lines=[
         ('H', "There's a doubt in all of this. When a draft changes, is it what it says that changed? Or is it only the handwriting?"),
-        ('H', "Because you could write the same thing down in two ways, and this score might be fooled by some of that."),
+        ('H', "The score doesn't care which code a book is in. But it isn't blind to every change of style. So two drafts that say the same thing could still come out looking different."),
         ('H', "The team had a tool for it, from earlier work. A kind of translator, one for each draft, that had been trained to rewrite it in the style of the final one. And when they used it, the drafts became much more alike. With GraphCast, they all matched at more than 80."),
         ('H', "Now, a part of that is no surprise. That's what the translators were trained for. But it does tell you that, for GraphCast and Aurora, a good deal of the change was only in how it was written."),
         ('H', "And still, something was left over. You could still see the jumps in Aurora."),
@@ -187,7 +187,7 @@ SEGMENTS = [
     dict(title='How sure are we?', music='sting', lines=[
         ('H', "So how sure can we be about the rest of it?"),
         ('H', "It's six AIs, and three of them are siblings. It's one year, 2020. For many of the tests, it's one day, and then a second one to check."),
-        ('H', "The spinning trick has its limits, too. If you turn a globe, the mountains and the coastlines turn with it. So two forecasters can still pick up a few points, just because both of them know where the land is. The team thinks that it's a small effect, and they have a way to check. They compare an AI with itself, months apart. The storms are all different by then, so whatever's left is probably something that hardly ever changes. For most of them, that's very little."),
+        ('H', "The spinning trick has its limits, too. When you turn a globe, its mountains and coastlines move out of line too, just like the storms. So the trick can't take them out, and two forecasters can still pick up a few points, just because both of them know where the land is. The team thinks that it's a small effect, and they have a way to check. They compare an AI with itself, months apart. The storms are all different by then, so whatever's left is probably something that hardly ever changes. For most of them, that's very little."),
         ('H', "But not for ArchesWeather. With itself, months apart, it still gets about 75. Either it writes a lot in its book that has nothing to do with the day, or the trick doesn't work on it. They don't know which, and they say so."),
         ('H', "And one more thing. Two forecasters can have the same picture, and still do something different with it. The score only looks at the page. It doesn't look at what they do next."),
     ]),
@@ -195,7 +195,7 @@ SEGMENTS = [
     dict(title='Back to the logbooks', music='sting', lines=[
         ('H', "So. Two logbooks. Two codes that nobody can read. Did they see the same sky?"),
         ('H', "You can find out. You don't have to read them. You ask which pages are alike. And then you have to do the part that's easy to forget. You turn one of the globes, and you ask how much they'd agree anyway."),
-        ('H', "When you do that with these AIs, the answer isn't yes, and it isn't no. They share a part of it. And most of that, nobody built in. They had to learn it. But we don't know yet if they learned it from the sky, or from the same book about the sky."),
+        ('H', "When you do that with these AIs, the answer isn't yes, and it isn't no. They share a part of it. And most of that, nobody built in. They had to learn it. But we don't know yet if they learned it from the sky, or from the same textbook about the sky."),
         ('H', "I think I'll keep the trick, though. It's useful for more than weather. Whenever two people agree, there's an easy part. The poles are cold. The tropics are warm. It's nice to agree on that. But it's not why you asked two of them."),
         ('~', 'chime'),
         ('H?', "Here's a question to think about. Who do you go to for a second opinion? And how much of what they'd tell you did the two of you learn in the same place?", 0.6),

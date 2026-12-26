@@ -6,8 +6,8 @@ HUD = 'sky  ·  an explainer'
 OUTPUT_NAME = 'the_last_page_looks_like_the_first.mp4'
 TITLE = 'The Last Page Looks Like the First'
 
-CHAPTERS = ['A flipbook', 'The jumps', 'The copy']
-STEPS = ['a flipbook', 'the jumps', 'the copy']
+CHAPTERS = ['A flipbook', 'The jumps', 'The last page']
+STEPS = ['a flipbook', 'the jumps', 'the last page']
 CHAPTER_STEPS = {0: (0,), 1: (1,), 2: (2,)}
 SCENE_MODULES = ['scenes']
 SOURCES = ['sky/videos/globe', 'owl/videos/numbers', 'inference/videos/note']
