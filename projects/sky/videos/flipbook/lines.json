@@ -419,13 +419,13 @@
   "scene": "Handwriting",
   "i": 2,
   "v": 14.8,
-  "text": "After that, all of GraphCast's pages match at more than 80. Aurora's, at close to 60 or more.",
-  "say": "After that, all of GraphCast's pages match at more than 80. Aurora's, at close to 60 or more.",
-  "file": "cache/794f8b195529c2c3.wav",
+  "text": "After that, all of GraphCast's pages match at more than 80. Aurora's, at about 60 or more.",
+  "say": "After that, all of GraphCast's pages match at more than 80. [Aurora's](/\u028c\u0279\u02c8\u0254\u02d0\u0279\u0259z/), at about 60 or more.",
+  "file": "cache/6a67e99f6af43d34.wav",
   "paced": true,
-  "dur": 7.196,
-  "heard": "After that, all of GraphCast's pages match at more than 80. Arara's, at close to 60 or more.",
-  "wer": 0.056
+  "dur": 7.012,
+  "heard": "After that, all of GraphCast's pages match at more than 80. Aurora's at about 60 or more.",
+  "wer": 0.0
  },
  {
   "scene": "Handwriting",
