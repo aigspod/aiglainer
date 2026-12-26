@@ -2,7 +2,7 @@
 VOICE = 'bella-nicole-heart'
 SPEED = 0.96
 PACE = dict(sentence=0.35, question=0.3, gap=0.4)
-SAY = {}
+SAY = {'How': '[How](/hˈW/)'}
 
 SCENES = [
     dict(scene='CopyHook', headline='Back to *the start*', hold=0.3, beats=[
