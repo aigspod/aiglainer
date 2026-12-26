@@ -15,7 +15,7 @@ from aiglainer.audio import SR, stereo
 HOSTS = {'H': 'bella-nicole-heart'}
 SPEED = 0.96
 PACE = dict(same=0.5, turn=0.3, segment=1.3, question=0.35, rest=0.9)   # no 'sentence' key: lines are voiced whole
-SAY = {'ArchesWeather': 'Arches Weather', 'Beylich': '[Beylich](/bˈIlɪk/)', 'Matthias': '[Matthias](/mətˈiəs/)'}
+SAY = {'Peralt': '[Peralt](/pəɹˈɑlt/)', 'Beylich': '[Beylich](/bˈIlɪk/)', 'Matthias': '[Matthias](/mətˈiəs/)'}
 
 
 # ---- sound motif: original, synthesized here (no samples). One tune on two music boxes: in step, and with the second box slid along. ----
