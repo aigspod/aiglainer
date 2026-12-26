@@ -80,8 +80,8 @@ def columns(c, x, y, w, h, vals, t, prog=1.0, a=1.0, colour='#2f6690', hot=(), h
         p = i + first; cc = hotc if p in hot else colour; hh = max(3, h * v / 100 * k)
         rrect(c, X(i) - g * .36, y + h - hh, g * .72, hh, 2, fill=cc, fa=(.75 if p in hot else .5) * a, a=a); line(c, X(i) - g * .36, y + h - hh, X(i) + g * .36, y + h - hh, cc, a, 5)
         if p in nums:
-            rrect(c, X(i) - size * .56, y + h - hh - 16 - size * .8, size * 1.12, size * .92, 6, fill='#fdf7e6', fa=.86 * k, a=a)
-            text(c, str(int(round(v))), X(i), y + h - hh - 16, size, 700, cc, a * k, 'center')
+            tx = min(X(i), x + w - size * .45); rrect(c, tx - size * .56, y + h - hh - 16 - size * .8, size * 1.12, size * .92, 6, fill='#fdf7e6', fa=.86 * k, a=a)
+            text(c, str(int(round(v))), tx, y + h - hh - 16, size, 700, cc, a * k, 'center')
     for p in ticks:
         text(c, str(p), X(p - first), y + h + 36, lab, 500, 'muted', a, 'center')
     return X

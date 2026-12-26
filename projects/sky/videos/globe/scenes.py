@@ -36,7 +36,7 @@ class ColdOpen(Scene):
         big_score(c, 98, x, 800, 250 * z, 'c', k1); text(c, 'never trained', x, 870, 32, 600, 'muted', k1, 'center')
         big_score(c, 90, 1095, 800, 180, 'f', k2); text(c, 'after training', 1095, 870, 32, 600, 'muted', k2, 'center')
         scrawl(c, 'agreeing about what?', 960, 625, 62, 'c', ramp(t, self.Q + .5, .5), 'center')
-        tag(c, 'measured: ' + SRC + ', Figs. 13 and 25 (GraphCast Small and Standard)  ·  ' + ERA if t > self.S else 'illustration', a=a)
+        tag(c, 'measured: ' + SRC + ', Figs. 13 and 25 (GraphCast Small, Standard)  ·  map: ERA5' if t > self.S else 'illustration', a=a)
 
 
 class Title(Scene):
@@ -66,7 +66,7 @@ class Score(Scene):
         a = ramp(t, .3, .8); q = ramp(t, self.Q - .2, .9, e_io); p = a * (1 - q)
         if p > 0:                                                   # one place, one list, in each AI
             globe(c, 960, 640, 235, t, 5, 30, a=p); px, py, _ = spot(960, 640, 235, *PIN['London'], 5, 30); pin(c, px, py, 'London', p, size=34)
-            for i, (w, x, tx, l) in enumerate((('GCsmall', 250, 430, .8), ('AIFS', 1670, 1330, -.8))):
+            for i, (w, x, tx, l) in enumerate((('GCsmall', 235, 430, .8), ('AIFS', 1690, 1320, -.8))):
                 k = p * ramp(t, self.I - .2 + .2 * i, .6); ai(c, w, x, 930, 1.35, t, k, (l, 0), act=window(t, self.I, self.D))
                 kl = p * ramp(t, self.L - .2 + .5 * i, .5)
                 box(c, tx, 330, 170, 560, t, w=5, fill=PAPER, a=kl, seed=20 + i)
@@ -216,11 +216,11 @@ class Turn(Scene):
     def draw(self, c, t):
         header(c, t, '02', 'the spin', 'The answer *flips*')
         a = ramp(t, .3, .8); y0, h = 880, 520; Y = lambda v: y0 - h * v / 100; xa, xb = 640, 1240; (b0, b1), (t0, t1) = pair('GCsmall', 'GCstd', False), pair('GCsmall', 'GCstd')
-        for x, s, k in ((xa, 'first score', a), (xb, 'after the globe test', a * ramp(t, self.N - .3, .5))):
+        for x, s, k in ((xa, 'first score', a), (xb, 'after the globe test', a * ramp(t, self.F + 1.6, .8))):
             line(c, x, y0, x, Y(100), INK, .5 * k, 4); text(c, s, x, y0 + 72, 36, 600, 'ink', k, 'center')
         k = ramp(t, self.N, 1.6, e_io)
         for v0, v1, cc, s, dy in ((b0, b1, 'c', 'never trained', -12), (t0, t1, 'f', 'trained', 34)):
-            ka = a * ramp(t, .6, .6); yo = Y(v0 * ramp(t, .6, 1.4, e_io)); ink(c, [(xa, Y(v0)), (xb, Y(v1))], t, 10, cc, 1 if k > 0 else 0, 4, 1, prog=k, step=60)
+            ka = a * ramp(t, .6, .6); yo = Y(v0); ink(c, [(xa, Y(v0)), (xb, Y(v1))], t, 10, cc, 1 if k > 0 else 0, 4, 1, prog=k, step=60)
             circle(c, xa, yo, 17, fill=PAL[cc], stroke=INK, sw=4, a=ka); text(c, str(v0), xa - 44, yo + 26 + dy, 84, 700, cc, ka, 'right'); text(c, s, xa - 190, yo + 18 + dy, 36, 600, cc, ka, 'right')
             kb = ramp(t, self.N + 1.4, .5); circle(c, xb, Y(v1), 17, fill=PAL[cc], stroke=INK, sw=4, a=kb); text(c, str(v1), xb + 44, Y(v1) + 26, 104, 700, cc, kb)
         ring(c, xa, Y(b0), 36, t, w=7, colour='c', a=ramp(t, self.F + 1.2, .4) * (1 - k), seed=5)
@@ -239,7 +239,7 @@ class Tie(Scene):
         for y, (p, q), t0, v, kt, cc in ((595, ('AIFS', 'GCsmall'), self.A1, self.V1, self.K1, '#2f7a68'), (945, ('AIFS', 'Aurora'), self.A2, self.V2, self.K2, '#6d4f96')):
             k = ramp(t, t0, .6); ka = ramp(t, .5 if q == 'GCsmall' else 1.6, .6); ai(c, p, 220, y, .76, t, ka, (.8, 0)); ai(c, q, 460, y, .76 if q == 'Aurora' else .92, t, ka, (-.8, 0)); r0, r1 = pair(p, q)
             bar(c, 660, y - 150, 860, 96, r0, r1, cc, k, t, ramp(t, v - .2, .9), ramp(t, kt + .3, 1.2, e_io), size=110, label=f"{NAME[p]} and {'GraphCast' if q == 'GCsmall' else q}", seed=960 + y, num=t > v - .1)
-        k = window(t, self.L, self.G); scrawl(c, 'a tie?', 1290, 690, 80, 'c', k, 'center'); lx = 660 + 860 * .54; line(c, lx, 425, lx, 905, '#c0392b', .8 * k, 5, dash=[12, 10])
+        k = window(t, self.L, self.G); scrawl(c, 'a tie?', 1290, 690, 80, 'c', k, 'center'); lx = 660 + 860 * .54; line(c, lx, 446, lx, 905, '#c0392b', .8 * k, 5, dash=[12, 10])
         g = window(t, self.G, self.X); nested(c, 1330, 652, 98, t, 97 * ramp(t, self.G + .3, 2.0, e_io), g)
         stamp(c, 'NOT A TIE', 1330, 672, ramp(t, self.X + .3, .3, e_in), t, -5, 'c', 58)
         tag(c, 'measured: ' + SRC + ', Fig. 13 (AIFS-CRPS with GraphCast Small, and with Aurora), 1 June 2020', a=a)
@@ -263,7 +263,7 @@ class Limits(Scene):
             k = window(t, self.W, self.V + .2); scrawl(c, 'different storms: almost nothing left?', 1125, 780, 60, 'ink', k, 'center')
             k = ramp(t, self.V + .5, .5); big_score(c, 75, 1000, 900, 200, 'c', k); text(c, 'out of 100,', 1150, 835, 36, 500, 'muted', k); text(c, 'after the spin', 1150, 880, 36, 500, 'muted', k)
             scrawl(c, 'why?', 1530, 880, 110, 'c', ramp(t, self.H, .5), 'center')
-        tag(c, 'measured: ' + SRC + ', Fig. 3 (about 75)  ·  maps: ERA5, two different days' if t > self.A else 'illustration  ·  ' + ERA, a=a)
+        tag(c, 'measured: ' + SRC + ', Fig. 3 (about 75)  ·  maps: ERA5, a day from each week' if t > self.A else 'illustration  ·  ' + ERA, a=a)
 
 
 def sun(c, x, y, r, t, a=1.0):

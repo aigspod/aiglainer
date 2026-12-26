@@ -328,12 +328,12 @@
   "scene": "Wire",
   "i": 4,
   "v": 0.5,
-  "text": "No wonder that it looks like the beginning. It scores about 65.",
-  "say": "No wonder that it looks like the beginning. It scores about 65.",
+  "text": "No wonder that it looks like the beginning. It scores about 66.",
+  "say": "No wonder that it looks like the beginning. It scores about 66.",
   "file": "cache/417d6da7e180fc20.wav",
   "paced": true,
   "dur": 5.176,
-  "heard": "No wonder that it looks like the beginning. It scores about 65.",
+  "heard": "No wonder that it looks like the beginning. It scores about 66.",
   "wer": 0.0
  },
  {

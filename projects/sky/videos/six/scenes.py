@@ -44,8 +44,8 @@ class ColdOpen(Scene):
             k = ramp(t, .2 + .16 * i, .5, e_back); ai(c, w, XS[i], 940, .9, t, clamp(k), (.3 * math.sin(.6 * t + i), -.6 * max(g, d)), .5, act=window(t, self.G + .8, self.N))
             slip(c, XS[i], 512, 172, t, ramp(t, self.N + .15 * i, .4) * (1 - ramp(t, self.D - .3, .5)), True, (-3, 2, -1, 3, -2, 1)[i], i)
             thought(c, XS[i], 400, 98, t, RAMP[w], ramp(t, self.D + .22 * i, .5), -10 + 9 * t, (.12, 1), seed=950 + 9 * i)
-        flat(c, 700, 110, 520, t, a=g * (1 - ramp(t, self.W, .6)), label='today’s weather')
-        text(c, 'tomorrow, says each of them', 960, 428, 34, 600, 'muted', window(t, self.N + .8, self.D - .4), 'center')
+        flat(c, 720, 90, 480, t, a=g, label='today’s weather')
+        text(c, 'tomorrow, says each of them', 960, 422, 34, 600, 'muted', window(t, self.N + .8, self.D - .4), 'center')
         big(c, 'The same sky?', 960, 190, 104, 'y', q, 'center')
         tag(c, 'illustration  ·  ' + ERA, a=a)
 
@@ -130,7 +130,7 @@ class Trick(Scene):
         if m > 0:                                                # place after place, two lists of answers side by side
             r = np.random.default_rng(3); L = ('Oslo, London', 'Oslo, Lima', 'Lima, Nairobi', 'Cairo, Oslo', 'Paris, Oslo', 'London, Lima', 'Cairo, Paris', 'Lima, Paris')
             for i, (w, x) in enumerate((('GCstd', 520), ('Aurora', 1400))):
-                ai(c, w, x - 290 if i == 0 else x + 290, 900, 1.1, t, m, ((.7, -.7)[i], 0)); box(c, x - 140, 320, 280, 610, t, r=8, w=5, fill=PAPER, a=m, seed=41 + i)
+                ai(c, w, x - 305 if i == 0 else x + 305, 900, 1.1, t, m, ((.7, -.7)[i], 0)); box(c, x - 140, 320, 280, 610, t, r=8, w=5, fill=PAPER, a=m, seed=41 + i)
             for j, s in enumerate(L):
                 k = m * ramp(t, self.K + .2 + .32 * j, .3); y = 385 + 70 * j; ok = j in (0, 2, 4); text(c, s, 960, y, 36, 600, 'ink', k, 'center')
                 for x in (520, 1400):
@@ -249,7 +249,7 @@ class Rulers(Scene):
             q = i < 3; k = ramp(t, (self.T if q else self.O) + .2 * (i if q else i - 3), .5); cc = '#2f6690' if q else '#6d4f96'
             arrowink(c, 715, y + 32, 1290, 510 if q else 830, t, cc, k, 7, k, seed=i)
         ai(c, 'AIFS', 1450, 620, .92, t, sp * a, (-.6, 0), .4 + .5 * ramp(t, self.T, .5)); ai(c, 'Aurora', 1450, 945, .84, t, sp * a, (-.6, 0), .4 + .5 * ramp(t, self.O, .5))
-        text(c, 'GraphCast’s', 1590, 440, 34, 600, 'muted', sp); text(c, 'nearest stranger?', 1590, 482, 34, 600, 'muted', sp)
+        text(c, 'GraphCast’s', 1572, 440, 28, 600, 'muted', sp); text(c, 'nearest stranger?', 1572, 478, 28, 600, 'muted', sp)
         text(c, '3', 1640, 610, 120, 700, 'g', ramp(t, self.T + .5, .5)); text(c, '2', 1640, 900, 120, 700, 'v', ramp(t, self.O + .5, .5))
         for i, w in enumerate(('GCsmall', 'GCstd', 'GCop')):
             ai(c, w, 1330 + 190 * i, 900, .72, t, window(t, self.S, self.W - .2), (0, 0), 1)
@@ -279,7 +279,7 @@ class SameBook(Scene):
         big(c, 'the same book', 1400, 858, 52, 'y', b, 'center')
         for i, q in enumerate(('GCsmall', 'GCstd', 'GCop', 'Aurora', 'Arches')):
             ai(c, q, 1310 + 108 * i, 990, .3, t, b * ramp(t, self.M + .15 * i, .4), (0, -.9), .6)
-        k = ramp(t, self.N, .5); text(c, 'or', 920, 600, 80, 400, 'muted', b * (1 - k), 'center', kind='italic'); scrawl(c, 'can’t tell', 915, 600, 84, 'c', k, 'center'); ink(c, [(760, 630), (1050, 624)], t, 6, 'c', k, 3)
+        k = ramp(t, self.N, .5); text(c, 'or', 920, 600, 80, 400, 'muted', b * (1 - k), 'center', kind='italic'); scrawl(c, 'can’t tell', 888, 600, 76, 'c', k, 'center'); ink(c, [(752, 630), (1022, 624)], t, 6, 'c', k, 3)
         tag(c, 'our question  ·  the record: ERA5; the paper doesn’t say for the European AI', a=a)
 
 
@@ -298,7 +298,7 @@ class WhyCare(Scene):
             thought(c, x, 400, 62, t, RAMP[w], ramp(t, self.W + .1 * i, .5), -10, (.05, 1), seed=950 + 9 * i)
         person(c, 1640, 940, 1.2, t, a * ramp(t, 1, .6), '#e0b04a', '#2f6690', -.7, .8 - 1.6 * r)
         raincloud(c, 1640, 400, 1.7, t, r)
-        stamp(c, 'NOT TESTED YET', 800, 770, ramp(t, self.N + .4, .3, e_in), t, -5, 'c', 74)
+        stamp(c, 'NOT TESTED YET', 712, 612, ramp(t, self.N + .4, .3, e_in), t, -5, 'c', 74)
         tag(c, 'illustration: a possibility the authors raise, not a result', a=a)
 
 
@@ -309,12 +309,12 @@ class Payoff(Scene):
 
     def draw(self, c, t):
         a = ramp(t, .2, .8); s = ramp(t, self.S, .6); q = ramp(t, self.T, .6)
-        big(c, 'The same sky?', 960, 190, 92, 'ink', a, 'center')
+        big(c, 'The same sky?', 960, 172, 92, 'ink', a, 'center')
         bl = window(t, self.B, self.L + .2, .8, .9)
         for i, w in enumerate(WHO):
             thought(c, XS[i], 418, 98, t, RAMP[w], a * (1 - .9 * bl), -10 + 9 * t, (.12, 1), seed=950 + 9 * i); ai(c, w, XS[i], 898, .86, t, a, (.4 * math.sin(.5 * t + i), -.5), .5, bl)
         for k, x0, x1, lab, cc in ((s, XS[0] - 120, XS[2] + 120, 'mostly', 'f'), (q, XS[3] - 120, XS[5] + 120, 'only partly', 'y')):
-            ink(c, [(x0, 914), (x0, 932), (x1, 932), (x1, 914)], t, 6, cc, k, 3, prog=k); scrawl(c, lab, (x0 + x1) / 2, 986, 60, cc, k, 'center')
+            ink(c, [(x0, 914), (x0, 932), (x1, 932), (x1, 914)], t, 6, cc, k, 3, prog=k); scrawl(c, lab, (x0 + x1) / 2, 982, 56, cc, k, 'center')
         kl = ramp(t, self.L, .5); scrawl(c, 'learned, not built in', 960, 258, 62, 'g', kl, 'center')
         tag(c, 'illustration  ·  ' + ERA, y=1018, a=a, size=20)
 

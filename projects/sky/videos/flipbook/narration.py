@@ -58,7 +58,7 @@ SCENES = [
         (3.7, "When you shrink a map, you lose the fine detail. So it helps to keep a copy."),
         (9.7, "The last page of chapter one is saved, and handed over to the last chapter."),
         (15.7, "Then at the very end, it's joined on once more. Half of the last page is that copy."),
-        (22.3, "No wonder that it looks like the beginning. It scores about 65."),
+        (22.3, "No wonder that it looks like the beginning. It scores about 66."),
     ]),
     dict(scene='OtherWire', beats=[
         (0.5, "Now compare that with another AI, ArchesWeather."),
