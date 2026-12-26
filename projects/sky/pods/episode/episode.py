@@ -173,7 +173,7 @@ SEGMENTS = [
         ('H', "Because you could write the same thing down in two ways, and this score might be fooled by some of that."),
         ('H', "The team had a tool for it, from earlier work. A kind of translator, one for each draft, that had been trained to rewrite it in the style of the final one. And when they used it, the drafts became much more alike. With GraphCast, they all matched at more than 80."),
         ('H', "Now, a part of that is no surprise. That's what the translators were trained for. But it does tell you that, for GraphCast and Aurora, a good deal of the change was only in how it was written."),
-        ('H', "And still, something was left over. In Aurora, you could still see the jumps."),
+        ('H', "And still, something was left over. You could still see the jumps in Aurora."),
     ]),
 
     dict(title='So what if they agree?', music='sting', lines=[

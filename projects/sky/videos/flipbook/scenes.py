@@ -160,7 +160,7 @@ class Wire(Flip):
         header(c, t if t < self.turns[0] else 9, '03', 'the copy', 'A copy, *kept aside*'); a = ramp(t, .3, .8)
         if t < self.turns[0]:
             sh = stairs(c, 260, 610, 1400, t, 1, a, drop=120); x1, y1 = sh[0][1] - 14, sh[0][2]; x2 = sh[4][0] + 14
-            k = ramp(t, self.L, .5) * (1 - ramp(t, self.S, .4)); scrawl(c, 'the fine detail is lost down here', 960, 928, 54, 'c', k, 'center')
+            k = ramp(t, self.L, .5) * (1 - ramp(t, self.S, .4)); scrawl(c, 'the fine detail is lost down here', 960, 940, 46, 'c', k, 'center')
             q = ramp(t, self.S - .4, .5); u = ramp(t, self.H - .1, 1.8, e_io); ring(c, x1, y1 - 25, 34, t, w=7, colour='y', a=q, seed=9)
             pts = np.array([(lerp(x1, x2, v), y1 - 60 - 190 * math.sin(math.pi * v) ** .8) for v in np.linspace(0, 1, 40)]); ink(c, pts, t, 9, RUST, 1 if u > 0 else 0, 10, prog=u); p = end_point(pts, u)
             with layer(c, q):

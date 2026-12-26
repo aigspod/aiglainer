@@ -110,7 +110,7 @@ class CopyKept(VFlip):
                 flat(c, clamp(p[0] - 90, 20, 510), max(82, p[1] - 118), 180, t, ramp='B', rim=4)
             text(c, 'a copy of page 6', 360, 64, 44, 700, 'y', q * (1 - h), 'center')
             if h > 0:
-                redrawn(c, 484, 428, 206, t, 49, h); text(c, 'the last page:', 586, 574, 32, 700, 'y', h, 'center'); text(c, 'half is the copy', 586, 612, 32, 700, 'y', h, 'center')
+                redrawn(c, 484, 428, 206, t, 49, h); text(c, 'the last page:', 580, 574, 28, 700, 'y', h, 'center'); text(c, 'half is the copy', 580, 610, 28, 700, 'y', h, 'center')
         elif t < self.turns[1]:
             ai(c, 'Arches', 120, 270, .66, t, 1, (.7, 0)); text(c, 'ArchesWeather', 260, 80, 40, 700, 'ink'); text(c, '32 pages', 260, 124, 32, 500, 'muted')
             X, Y = 40, 385; g = 18; u = (630 - 2 * g) / 32; w = ramp(t, self.W, 1.0); S = ((X, 4, 0), (X + 4 * u + g, 24, 1), (X + 28 * u + 2 * g, 4, 0))

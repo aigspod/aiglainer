@@ -278,7 +278,7 @@ class SameBook(Scene):
                 line(c, x - 280, y + 40 + 24 * k, x - 50, y + 46 + 24 * k, INK, .3, 4)
         big(c, 'the same book', 1400, 858, 52, 'y', b, 'center')
         for i, q in enumerate(('GCsmall', 'GCstd', 'GCop', 'Aurora', 'Arches')):
-            ai(c, q, 1310 + 108 * i, 990, .3, t, b * ramp(t, self.M + .15 * i, .4), (0, -.9), .6)
+            ai(c, q, 1345 + 102 * i, 990, .29, t, b * ramp(t, self.M + .15 * i, .4), (0, -.9), .6)
         k = ramp(t, self.N, .5); text(c, 'or', 920, 600, 80, 400, 'muted', b * (1 - k), 'center', kind='italic'); scrawl(c, 'can’t tell', 888, 600, 76, 'c', k, 'center'); ink(c, [(752, 630), (1022, 624)], t, 6, 'c', k, 3)
         tag(c, 'our question  ·  the record: ERA5; the paper doesn’t say for the European AI', a=a)
 
@@ -315,7 +315,7 @@ class Payoff(Scene):
             thought(c, XS[i], 418, 98, t, RAMP[w], a * (1 - .9 * bl), -10 + 9 * t, (.12, 1), seed=950 + 9 * i); ai(c, w, XS[i], 898, .86, t, a, (.4 * math.sin(.5 * t + i), -.5), .5, bl)
         for k, x0, x1, lab, cc in ((s, XS[0] - 120, XS[2] + 120, 'mostly', 'f'), (q, XS[3] - 120, XS[5] + 120, 'only partly', 'y')):
             ink(c, [(x0, 914), (x0, 932), (x1, 932), (x1, 914)], t, 6, cc, k, 3, prog=k); scrawl(c, lab, (x0 + x1) / 2, 982, 56, cc, k, 'center')
-        kl = ramp(t, self.L, .5); scrawl(c, 'learned, not built in', 960, 258, 62, 'g', kl, 'center')
+        kl = ramp(t, self.L, .5); scrawl(c, 'learned, not built in', 960, 246, 52, 'g', kl, 'center')
         tag(c, 'illustration  ·  ' + ERA, y=1018, a=a, size=20)
 
 
