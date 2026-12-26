@@ -72,7 +72,7 @@ Small disturbances fail to grow, largely whatever the design (Selz & Craig 2026,
 "Representation / latent" = "notebook", "page", "picture"; "null calibration" = "the globe test"; "untrained" = "blank", "hasn't learned anything"; "skip connection" = "a copy handed across"; "CKA", "latent", "embedding", "architecture", "null": not in narration.
 Ours, not the paper's: the notebooks, the logbooks, London over Winnipeg, the flipbook, the music boxes.
 
-## The set (Dec 26, 2026; scripts only)
+## The set (Dec 26, 2026)
 
 | piece | question | one experiment |
 |---|---|---|
@@ -82,4 +82,8 @@ Ours, not the paper's: the notebooks, the logbooks, London over Winnipeg, the fl
 | `pods/episode` | How would you find out if two strangers had seen the same sky? | a tune against itself, in step and then slid along |
 | `shorts/*` | one idea each, two per video | |
 
-Voice for all: `bella-nicole-heart`. Reviews so far: cold read by Claude Sonnet, fact-check by Claude Opus, both applied. Not done: Astra, Neon, any build, any listening.
+Voice for all: `bella-nicole-heart`.
+
+## Reviews
+
+Cold read of all ten scripts by Claude Sonnet and fact-check by Claude Opus, both applied (Dec 25, 2026). Not done: GPT (Astra), Gemini (Neon), any listening by a person.
